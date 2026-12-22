@@ -76,7 +76,7 @@ export default async function ServiceDetailPage({
       >
         <div className="mt-8 flex flex-wrap gap-3">
           <Button href="/quote/">Request a quotation</Button>
-          <Button href="/contact/" variant="outline">
+          <Button href="/contact/" variant="secondary">
             Request a consultation
           </Button>
         </div>

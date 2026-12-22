@@ -9,6 +9,7 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceIcon } from "@/components/icons/ServiceIcon";
 import { CtaBand } from "@/components/sections/CtaBand";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 export const metadata = createMetadata({
   title: "IT Company in Saudi Arabia | Software Development & IT Consulting",
@@ -37,7 +38,8 @@ export default function HomePage() {
         <div className="absolute -right-24 top-10 h-72 w-72 rounded-full bg-gold/10 blur-3xl" />
         <Container className="relative grid gap-12 py-20 lg:grid-cols-[1.15fr_0.85fr] lg:py-28">
           <div className="reveal">
-            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-gold">
+            <Breadcrumbs items={[{ name: "Home" }]} light />
+            <p className="mt-6 text-xs font-semibold uppercase tracking-[0.24em] text-gold">
               Saudi Arabia · GCC
             </p>
             <h1 className="mt-5 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">

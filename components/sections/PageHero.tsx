@@ -16,18 +16,19 @@ export function PageHero({
   children?: ReactNode;
 }) {
   return (
-    <section className="border-b border-line bg-sand/60">
-      <Container className="py-12 sm:py-16">
-        <Breadcrumbs items={breadcrumbs} />
+    <section className="relative overflow-hidden bg-navy text-white">
+      <div className="pattern-grid absolute inset-0 opacity-70" />
+      <Container className="relative py-12 sm:py-16">
+        <Breadcrumbs items={breadcrumbs} light />
         {eyebrow ? (
-          <p className="mt-6 text-xs font-semibold uppercase tracking-[0.22em] text-gold-deep">
+          <p className="mt-6 text-xs font-semibold uppercase tracking-[0.22em] text-gold">
             {eyebrow}
           </p>
         ) : null}
-        <h1 className="mt-3 max-w-4xl font-display text-4xl leading-tight text-navy sm:text-5xl">
+        <h1 className="mt-3 max-w-4xl font-display text-4xl leading-tight text-white sm:text-5xl">
           {title}
         </h1>
-        <p className="mt-5 max-w-3xl text-base leading-7 text-muted sm:text-lg">
+        <p className="mt-5 max-w-3xl text-base leading-7 text-sand/80 sm:text-lg">
           {description}
         </p>
         {children}

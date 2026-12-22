@@ -14,15 +14,15 @@ export function Header() {
   const copy = ui.en;
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line/80 bg-cream/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-navy/95 backdrop-blur-md">
       <Container className="flex min-h-16 items-center justify-between gap-4 py-3">
-        <Logo />
+        <Logo light />
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
           {primaryNav.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-ink/80 transition hover:text-navy"
+              className="text-sm font-medium text-sand/85 transition hover:text-white"
             >
               {item.label}
             </Link>
@@ -30,7 +30,7 @@ export function Header() {
         </nav>
         <div className="hidden items-center gap-3 lg:flex">
           <span
-            className="rounded-full border border-line px-3 py-1.5 text-xs font-medium text-muted"
+            className="rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium text-sand/80"
             title={copy.arabicComingSoon}
           >
             EN
@@ -39,7 +39,7 @@ export function Header() {
         </div>
         <button
           type="button"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-line text-navy lg:hidden"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           onClick={() => setOpen((value) => !value)}
@@ -49,19 +49,19 @@ export function Header() {
         </button>
       </Container>
       {open ? (
-        <div id="mobile-nav" className="border-t border-line bg-cream lg:hidden">
+        <div id="mobile-nav" className="border-t border-white/10 bg-navy lg:hidden">
           <Container className="flex flex-col gap-3 py-4">
             {primaryNav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className="rounded-xl px-3 py-2 text-base font-medium text-navy hover:bg-sand"
+                className="rounded-xl px-3 py-2 text-base font-medium text-white hover:bg-white/10"
                 onClick={() => setOpen(false)}
               >
                 {item.label}
               </Link>
             ))}
-            <p className="px-3 text-xs text-muted">EN · {copy.arabicComingSoon}</p>
+            <p className="px-3 text-xs text-sand/70">EN · {copy.arabicComingSoon}</p>
             <Button href="/quote/" className="mt-1">
               {copy.requestQuote}
             </Button>

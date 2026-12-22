@@ -59,13 +59,17 @@ export function organizationJsonLd() {
     name: siteConfig.name,
     url: siteConfig.url,
     email: siteConfig.email,
+    telephone: siteConfig.phones.map((phone) => phone.tel),
     logo: `${siteConfig.url}/logo.png`,
     description: siteConfig.description,
-    address: {
+    address: siteConfig.offices.map((office) => ({
       "@type": "PostalAddress",
-      addressLocality: siteConfig.office.city,
+      name: office.name,
+      streetAddress: office.streetAddress,
+      addressLocality: office.city,
+      postalCode: office.postalCode,
       addressCountry: "SA",
-    },
+    })),
     areaServed: siteConfig.areaServed.map((name) => ({
       "@type": "Place",
       name,

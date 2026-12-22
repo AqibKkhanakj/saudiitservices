@@ -1,6 +1,6 @@
 # Earthscape Digital
 
-Marketing website for Earthscape Digital (`earthscapedigital.com`): a Saudi-registered IT and software development company with a regional focus, providing services in Saudi Arabia and worldwide. The office is in Al Khobar, Saudi Arabia.
+Marketing website for Earthscape Digital (`earthscapedigital.com`): a Saudi-registered IT and software development company with a regional focus, providing services in Saudi Arabia and worldwide. The head office is in Riyadh, and the Eastern Province operations office is in Al Khobar.
 
 This project is a static Next.js site. It does not require a dedicated backend, database, or paid hosting. After review, it is intended for Cloudflare Pages.
 
@@ -44,7 +44,7 @@ The production files are written to `out/`. Preview them with any static file se
 
 The site currently publishes in English. Layout, fonts, and locale helpers are prepared for Arabic and RTL. Arabic pages and hreflang pairs should be added when translated content is ready.
 
-The published office location is Al Khobar, Saudi Arabia. Do not add an invented street address, certifications, client logos, testimonials, or project claims. Location-specific city pages are not part of this website.
+Published offices are the Riyadh head office and the Al Khobar operations office. Do not add certifications, client logos, testimonials, or project claims. Location-specific city pages are not part of this website.
 
 ## Hosting on any public IP or domain
 

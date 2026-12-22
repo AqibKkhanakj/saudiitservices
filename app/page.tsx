@@ -39,7 +39,7 @@ export default function HomePage() {
           <div className="reveal">
             <Breadcrumbs items={[{ name: "Home" }]} light />
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.24em] text-gold">
-              Saudi-registered IT company
+              Providing IT Services
             </p>
             <h1 className="mt-5 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">
               Software development and IT services
@@ -109,7 +109,7 @@ export default function HomePage() {
         <Container className="grid gap-10 lg:grid-cols-2">
           <SectionHeading
             eyebrow="Where we work"
-            title="A Saudi-registered IT company with regional focus and worldwide reach"
+            title="IT company with regional focus and worldwide reach"
             description="We are registered in Saudi Arabia and focused on the region. As an IT company, we also deliver software and consulting for clients in the Kingdom and internationally."
           />
           <div className="grid gap-4 sm:grid-cols-2">

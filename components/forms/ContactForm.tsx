@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { ChevronDown } from "lucide-react";
 import { services } from "@/data/services";
 
 type Status = "idle" | "submitting" | "success" | "error";
@@ -73,20 +74,26 @@ export function ContactForm({
       </div>
       <label className="block text-sm font-medium text-navy">
         Service of interest
-        <select
-          name="service"
-          className="mt-2 w-full rounded-xl border border-line bg-cream px-3 py-3 text-sm text-ink outline-none ring-gold focus:ring-2"
-          defaultValue=""
-        >
-          <option value="">Select a service</option>
-          {services.map((service) => (
-            <option key={service.slug} value={service.title}>
-              {service.title}
-            </option>
-          ))}
-          <option value="Multiple services">Multiple services</option>
-          <option value="Not sure yet">Not sure yet</option>
-        </select>
+        <span className="relative mt-2 block">
+          <select
+            name="service"
+            className="w-full appearance-none rounded-xl border border-line bg-cream py-3 pl-3 pr-10 text-sm text-ink outline-none ring-gold focus:ring-2"
+            defaultValue=""
+          >
+            <option value="">Select a service</option>
+            {services.map((service) => (
+              <option key={service.slug} value={service.title}>
+                {service.title}
+              </option>
+            ))}
+            <option value="Multiple services">Multiple services</option>
+            <option value="Not sure yet">Not sure yet</option>
+          </select>
+          <ChevronDown
+            className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted"
+            aria-hidden="true"
+          />
+        </span>
       </label>
       <label className="block text-sm font-medium text-navy">
         City

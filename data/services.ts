@@ -167,7 +167,7 @@ export const services: Service[] = [
       {
         question: "Do you build websites for companies in Saudi Arabia and internationally?",
         answer:
-          "Yes. We are a Saudi-registered IT company and work with organisations in Saudi Arabia, across the region, and worldwide. Delivery is structured around workshops, reviews, and documented requirements.",
+          "Yes. We are a registered IT company and work with organisations in Saudi Arabia, across the region, and worldwide. Delivery is structured around workshops, reviews, and documented requirements.",
       },
       {
         question: "Can the website support Arabic later?",

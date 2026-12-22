@@ -3,6 +3,7 @@ import { IBM_Plex_Sans_Arabic, Plus_Jakarta_Sans, Source_Serif_4 } from "next/fo
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { assetPath } from "@/lib/asset";
 import { defaultLocale, getDirection, localeMeta, ui } from "@/lib/i18n";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -67,7 +68,7 @@ export const metadata: Metadata = {
     images: ["/og.png"],
   },
   icons: {
-    icon: "/favicon.png",
+    icon: assetPath("/favicon.png"),
   },
   robots: {
     index: true,

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { assetPath } from "@/lib/asset";
 import { siteConfig } from "@/lib/site";
 
 export function Logo({ compact = false }: { compact?: boolean }) {
@@ -14,7 +15,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
       aria-label={`${siteConfig.name} home`}
     >
       <Image
-        src="/logo.png"
+        src={assetPath("/logo.png")}
         alt={siteConfig.name}
         width={961}
         height={317}

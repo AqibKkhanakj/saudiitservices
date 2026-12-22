@@ -1,0 +1,121 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { getIndustry, industries } from "@/data/industries";
+import { getService } from "@/data/services";
+import { breadcrumbJsonLd, createMetadata } from "@/lib/seo";
+import { Container } from "@/components/ui/Container";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { PageHero } from "@/components/sections/PageHero";
+import { CtaBand } from "@/components/sections/CtaBand";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return industries.map((industry) => ({ slug: industry.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const industry = getIndustry(slug);
+  if (!industry) return {};
+
+  return createMetadata({
+    title: industry.seoTitle,
+    description: industry.seoDescription,
+    path: `/industries/${industry.slug}/`,
+  });
+}
+
+export default async function IndustryDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const industry = getIndustry(slug);
+  if (!industry) notFound();
+
+  const related = industry.relatedServices
+    .map((serviceSlug) => getService(serviceSlug))
+    .filter((item) => Boolean(item));
+
+  return (
+    <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Industries", path: "/industries/" },
+          { name: industry.title, path: `/industries/${industry.slug}/` },
+        ])}
+      />
+      <PageHero
+        eyebrow="Industry"
+        title={`${industry.title} IT solutions in Saudi Arabia`}
+        description={industry.summary}
+        breadcrumbs={[
+          { name: "Home", href: "/" },
+          { name: "Industries", href: "/industries/" },
+          { name: industry.title },
+        ]}
+      />
+      <section className="py-16">
+        <Container className="max-w-3xl space-y-5 text-base leading-7 text-muted">
+          {industry.intro.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </Container>
+      </section>
+      <section className="bg-sand/70 py-16">
+        <Container>
+          <SectionHeading title="Common operating challenges" />
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            {industry.challenges.map((item) => (
+              <article key={item.title} className="rounded-3xl border border-line bg-white p-6">
+                <h3 className="font-semibold text-navy">{item.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-muted">{item.description}</p>
+              </article>
+            ))}
+          </div>
+        </Container>
+      </section>
+      <section className="py-16">
+        <Container>
+          <SectionHeading title="How technology can help" />
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            {industry.solutions.map((item) => (
+              <article key={item.title} className="rounded-3xl border border-line bg-white p-6">
+                <h3 className="font-semibold text-navy">{item.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-muted">{item.description}</p>
+              </article>
+            ))}
+          </div>
+        </Container>
+      </section>
+      <section className="pb-16">
+        <Container>
+          <SectionHeading title="Relevant services" />
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            {related.map((service) =>
+              service ? (
+                <Link
+                  key={service.slug}
+                  href={`/services/${service.slug}/`}
+                  className="rounded-2xl border border-line bg-white p-5 hover:border-gold/50"
+                >
+                  <h3 className="font-semibold text-navy">{service.title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-muted">{service.summary}</p>
+                </Link>
+              ) : null,
+            )}
+          </div>
+        </Container>
+      </section>
+      <CtaBand title={`Discuss ${industry.title.toLowerCase()} systems for your organisation`} />
+    </>
+  );
+}

@@ -1,0 +1,133 @@
+import type { Metadata } from "next";
+import { absoluteUrl, siteConfig } from "@/lib/site";
+
+type PageSeo = {
+  title: string;
+  description: string;
+  path: string;
+  keywords?: string[];
+};
+
+export function createMetadata({
+  title,
+  description,
+  path,
+  keywords,
+}: PageSeo): Metadata {
+  const url = absoluteUrl(path);
+
+  return {
+    title,
+    description,
+    keywords,
+    alternates: {
+      canonical: url,
+      languages: {
+        en: url,
+        "x-default": url,
+      },
+    },
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: siteConfig.name,
+      locale: siteConfig.locale,
+      type: "website",
+      images: [
+        {
+          url: "/og.svg",
+          width: 1200,
+          height: 630,
+          alt: `${siteConfig.name} — IT services in Saudi Arabia`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/og.svg"],
+    },
+  };
+}
+
+export function organizationJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: siteConfig.name,
+    url: siteConfig.url,
+    email: siteConfig.email,
+    description: siteConfig.description,
+    areaServed: siteConfig.areaServed.map((name) => ({
+      "@type": "Place",
+      name,
+    })),
+    knowsAbout: [
+      "Web development",
+      "Mobile app development",
+      "Custom software development",
+      "ERP",
+      "CRM",
+      "Business process automation",
+      "Business intelligence",
+      "Digital transformation",
+      "IT consulting",
+    ],
+  };
+}
+
+export function websiteJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: siteConfig.name,
+    url: siteConfig.url,
+    inLanguage: "en",
+    description: siteConfig.description,
+    publisher: {
+      "@type": "Organization",
+      name: siteConfig.name,
+    },
+  };
+}
+
+export function breadcrumbJsonLd(
+  items: { name: string; path: string }[],
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: absoluteUrl(item.path),
+    })),
+  };
+}
+
+export function serviceJsonLd(input: {
+  name: string;
+  description: string;
+  path: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: input.name,
+    description: input.description,
+    url: absoluteUrl(input.path),
+    provider: {
+      "@type": "Organization",
+      name: siteConfig.name,
+      url: siteConfig.url,
+    },
+    areaServed: {
+      "@type": "Country",
+      name: "Saudi Arabia",
+    },
+    serviceType: input.name,
+  };
+}

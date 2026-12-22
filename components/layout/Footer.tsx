@@ -10,11 +10,11 @@ export function Footer() {
     <footer className="mt-auto bg-navy text-sand">
       <Container className="grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-1">
-          <Logo light />
+          <Logo />
           <p className="mt-4 max-w-xs text-sm leading-6 text-sand/75">
-            IT services and software development for organisations in Saudi Arabia
-            and the wider GCC. Consultations, quotations, and project enquiries
-            are welcome.
+            A Saudi-registered IT company providing software development and IT
+            services in the Kingdom, across the region, and worldwide.
+            Consultations, quotations, and project enquiries are welcome.
           </p>
         </div>
         <div>
@@ -65,8 +65,8 @@ export function Footer() {
                 {siteConfig.email}
               </a>
             </li>
-            <li>Serving businesses across Saudi Arabia</li>
-            <li>Riyadh, Jeddah, Dammam, and the wider GCC</li>
+            <li>{siteConfig.office.label}</li>
+            <li>Serving clients in Saudi Arabia and worldwide</li>
           </ul>
           <ul className="mt-6 space-y-2 text-sm">
             {footerNav.legal.map((item) => (

@@ -127,7 +127,7 @@ export default async function ServiceDetailPage({
         </Container>
       </section>
 
-      <InfoGrid title="Saudi business use cases" items={service.useCases} tone="sand" />
+      <InfoGrid title="Business use cases" items={service.useCases} tone="sand" />
 
       <section className="py-16">
         <Container>

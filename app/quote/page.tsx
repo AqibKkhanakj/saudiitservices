@@ -23,7 +23,7 @@ export default function QuotePage() {
       <PageHero
         eyebrow="Quotation"
         title="Request a quotation for your project"
-        description="Share the service you need, the cities or teams involved, and any systems already in use. A useful quotation depends on a clear problem statement."
+        description="Share the service you need, the teams involved, and any systems already in use. A useful quotation depends on a clear problem statement."
         breadcrumbs={[
           { name: "Home", href: "/" },
           { name: "Request a quotation" },

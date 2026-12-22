@@ -1,19 +1,30 @@
+import Image from "next/image";
 import Link from "next/link";
+import { siteConfig } from "@/lib/site";
 
-export function Logo({ light = false }: { light?: boolean }) {
+export function Logo({ compact = false }: { compact?: boolean }) {
   return (
-    <Link href="/" className="flex items-center gap-3" aria-label="Saudi IT Services home">
-      <span className={`flex h-10 w-10 items-center justify-center rounded-xl text-sm font-semibold tracking-wide text-gold ring-1 ring-gold/40 ${light ? "bg-navy-mid" : "bg-navy"}`}>
-        SI
-      </span>
-      <span className="leading-tight">
-        <span className={`block text-sm font-semibold ${light ? "text-white" : "text-navy"}`}>
-          Saudi IT Services
-        </span>
-        <span className={`block text-xs ${light ? "text-sand/70" : "text-muted"}`}>
-          Software & digital systems
-        </span>
-      </span>
+    <Link
+      href="/"
+      className={
+        compact
+          ? "flex min-w-0 max-w-[calc(100vw-7.25rem)] items-center"
+          : "inline-flex items-center"
+      }
+      aria-label={`${siteConfig.name} home`}
+    >
+      <Image
+        src="/logo.png"
+        alt={siteConfig.name}
+        width={961}
+        height={317}
+        className={
+          compact
+            ? "h-12 w-auto max-w-full object-contain object-left sm:h-14 lg:h-16"
+            : "h-14 w-auto sm:h-16"
+        }
+        preload={compact}
+      />
     </Link>
   );
 }

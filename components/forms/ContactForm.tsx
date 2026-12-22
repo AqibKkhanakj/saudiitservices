@@ -34,7 +34,7 @@ export function ContactForm({
     setStatus("submitting");
     setMessage("");
     formData.append("access_key", accessKey);
-    formData.append("from_name", "Saudi IT Services website");
+    formData.append("from_name", "Earthscape Digital website");
     formData.append("subject", `Website ${intent} request`);
 
     try {
@@ -93,7 +93,7 @@ export function ContactForm({
         <input
           name="city"
           className="mt-2 w-full rounded-xl border border-line bg-cream px-3 py-3 text-sm text-ink outline-none ring-gold focus:ring-2"
-          placeholder="Riyadh, Jeddah, Dammam..."
+          placeholder="City or country"
         />
       </label>
       <label className="block text-sm font-medium text-navy">

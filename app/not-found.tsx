@@ -24,8 +24,8 @@ export default function NotFound() {
       <section className="py-16">
         <Container className="max-w-2xl">
           <p className="text-base leading-7 text-muted">
-            Use the main navigation to open services, industries, locations,
-            contact, or quotation pages.
+            Use the main navigation to open services, industries, contact, or
+            quotation pages.
           </p>
         </Container>
       </section>

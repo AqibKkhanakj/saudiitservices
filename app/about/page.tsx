@@ -6,9 +6,9 @@ import { PageHero } from "@/components/sections/PageHero";
 import { CtaBand } from "@/components/sections/CtaBand";
 
 export const metadata = createMetadata({
-  title: "About Saudi IT Services | Software and IT Consulting in KSA",
+  title: "About Earthscape Digital | Software and IT Consulting in KSA",
   description:
-    "Learn how Saudi IT Services approaches software development, IT consulting, and digital transformation for organisations in Saudi Arabia and the GCC.",
+    "Learn how Earthscape Digital, a Saudi-registered IT company, approaches software development, IT consulting, and digital transformation for organisations in Saudi Arabia and worldwide.",
   path: "/about/",
 });
 
@@ -24,7 +24,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About"
         title="An IT services partner focused on useful systems, not inflated claims"
-        description="Saudi IT Services designs and delivers software, systems, and consulting for organisations in Saudi Arabia and the wider GCC. Published information stays limited to what can be stated accurately."
+        description="Earthscape Digital is a Saudi-registered IT company. We design and deliver software, systems, and consulting for organisations in Saudi Arabia, across the region, and worldwide. Published information stays limited to what can be stated accurately."
         breadcrumbs={[
           { name: "Home", href: "/" },
           { name: "About" },
@@ -34,10 +34,11 @@ export default function AboutPage() {
         <Container className="grid gap-10 lg:grid-cols-2">
           <div className="space-y-5 text-base leading-7 text-muted">
             <p>
-              Organisations in Saudi Arabia are investing in digital channels,
-              operational systems, and data. The useful question is not whether
-              to “go digital”, but which processes, customer journeys, and
-              management decisions need better software.
+              Organisations are investing in digital channels, operational
+              systems, and data. The useful question is not whether to “go
+              digital”, but which processes, customer journeys, and management
+              decisions need better software. Our office is in Al Khobar, Saudi
+              Arabia.
             </p>
             <p>
               Our work covers web and mobile development, custom software, CRM
@@ -54,7 +55,7 @@ export default function AboutPage() {
           <div className="grid gap-4">
             {[
               ["Clarity before build", "Requirements, scope, and success measures are agreed before delivery expands."],
-              ["Fit to Saudi operations", "Solutions consider multi-city teams, bilingual readiness, and commercial buying processes."],
+              ["Fit to how organisations operate", "Solutions consider distributed teams, bilingual readiness, and commercial buying processes."],
               ["Direct communication", "Recommendations, scope, and commercial terms are written clearly before work starts."],
               ["Maintainable technology", "Architecture is chosen so the organisation can support and extend the system later."],
             ].map(([title, text]) => (
@@ -70,7 +71,7 @@ export default function AboutPage() {
         <Container>
           <SectionHeading
             title="Who this website is for"
-            description="The primary audience is decision-makers in Saudi SMEs, startups, and enterprises who need a capable IT partner for software, systems, or transformation work."
+            description="The primary audience is decision-makers in SMEs, startups, and enterprises who need a capable IT partner for software, systems, or transformation work in Saudi Arabia, the region, or internationally."
           />
         </Container>
       </section>

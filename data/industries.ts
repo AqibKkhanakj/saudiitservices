@@ -15,7 +15,7 @@ export const industries: Industry[] = [
     slug: "retail",
     title: "Retail",
     summary:
-      "Digital channels, inventory visibility, and customer systems for retailers operating in Saudi cities and online.",
+      "Digital channels, inventory visibility, and customer systems for retailers operating in stores and online.",
     seoTitle: "IT Solutions for Retail Businesses in Saudi Arabia",
     seoDescription:
       "Software, e-commerce, CRM, and analytics for retail companies in Saudi Arabia. Practical IT solutions for stores, catalogues, and omnichannel operations.",
@@ -72,7 +72,7 @@ export const industries: Industry[] = [
     seoDescription:
       "Logistics software, mobile operations apps, and system integration for transport and supply-chain companies in Saudi Arabia.",
     intro: [
-      "Logistics performance depends on timely information: job status, proof of delivery, exceptions, and customer communication. Manual dispatch updates do not scale across cities such as Riyadh, Jeddah, Dammam, and Jubail.",
+      "Logistics performance depends on timely information: job status, proof of delivery, exceptions, and customer communication. Manual dispatch updates do not scale across multiple operating sites.",
       "We help logistics operators connect customer requests, field activity, and back-office systems so operations managers can see work as it happens.",
     ],
     challenges: [
@@ -176,7 +176,7 @@ export const industries: Industry[] = [
     seoDescription:
       "Hospitality software, booking websites, guest apps, and operations systems for hotels and hospitality businesses in Saudi Arabia.",
     intro: [
-      "Hospitality in Makkah, Madinah, Jeddah, Riyadh, and other destinations depends on timely guest communication and coordinated operations. Demand can change quickly around seasons, events, and weekends.",
+      "Hospitality operations depend on timely guest communication and coordinated service. Demand can change quickly around seasons, events, and weekends.",
       "We support hospitality teams with websites, booking journeys, guest-service tools, and reporting that helps managers prepare for occupancy peaks.",
     ],
     challenges: [
@@ -281,7 +281,7 @@ export const industries: Industry[] = [
       "CRM, project systems, client portals, and websites for professional services firms in Saudi Arabia, including consultancies and B2B practices.",
     intro: [
       "Professional services firms sell expertise and delivery capacity. Their systems need to support opportunity management, proposal quality, project control, time or milestone tracking, and a credible digital presence.",
-      "We help firms in Riyadh and across Saudi Arabia present their services clearly and run client work with better commercial and delivery visibility.",
+      "We help professional firms present their services clearly and run client work with better commercial and delivery visibility.",
     ],
     challenges: [
       {

@@ -36,7 +36,7 @@ export function createMetadata({
       type: "website",
       images: [
         {
-          url: "/og.svg",
+          url: "/og.png",
           width: 1200,
           height: 630,
           alt: `${siteConfig.name} — IT services in Saudi Arabia`,
@@ -47,7 +47,7 @@ export function createMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: ["/og.svg"],
+      images: ["/og.png"],
     },
   };
 }
@@ -59,7 +59,13 @@ export function organizationJsonLd() {
     name: siteConfig.name,
     url: siteConfig.url,
     email: siteConfig.email,
+    logo: `${siteConfig.url}/logo.png`,
     description: siteConfig.description,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: siteConfig.office.city,
+      addressCountry: "SA",
+    },
     areaServed: siteConfig.areaServed.map((name) => ({
       "@type": "Place",
       name,
@@ -124,10 +130,10 @@ export function serviceJsonLd(input: {
       name: siteConfig.name,
       url: siteConfig.url,
     },
-    areaServed: {
-      "@type": "Country",
-      name: "Saudi Arabia",
-    },
+    areaServed: siteConfig.areaServed.map((name) => ({
+      "@type": "Place",
+      name,
+    })),
     serviceType: input.name,
   };
 }

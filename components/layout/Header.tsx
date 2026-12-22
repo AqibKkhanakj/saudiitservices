@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { primaryNav } from "@/data/navigation";
 import { ui } from "@/lib/i18n";
@@ -9,24 +10,36 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Logo } from "@/components/layout/Logo";
 
+function isActivePath(pathname: string, href: string) {
+  const current = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  return current === href || current.startsWith(href);
+}
+
 export function Header() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
   const copy = ui.en;
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-navy/95 backdrop-blur-md">
-      <Container className="flex min-h-16 items-center justify-between gap-4 py-3">
-        <Logo light />
+      <Container className="flex h-[4.5rem] items-center justify-between gap-4 lg:h-20">
+        <Logo compact />
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
-          {primaryNav.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="text-sm font-medium text-sand/85 transition hover:text-white"
-            >
-              {item.label}
-            </Link>
-          ))}
+          {primaryNav.map((item) => {
+            const active = isActivePath(pathname, item.href);
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                aria-current={active ? "page" : undefined}
+                className={`text-sm font-medium transition ${
+                  active ? "text-[#c6a15b]" : "text-sand/85 hover:text-white"
+                }`}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
         </nav>
         <div className="hidden items-center gap-3 lg:flex">
           <span
@@ -39,7 +52,7 @@ export function Header() {
         </div>
         <button
           type="button"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white lg:hidden"
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/15 text-white lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           onClick={() => setOpen((value) => !value)}
@@ -51,16 +64,22 @@ export function Header() {
       {open ? (
         <div id="mobile-nav" className="border-t border-white/10 bg-navy lg:hidden">
           <Container className="flex flex-col gap-3 py-4">
-            {primaryNav.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="rounded-xl px-3 py-2 text-base font-medium text-white hover:bg-white/10"
-                onClick={() => setOpen(false)}
-              >
-                {item.label}
-              </Link>
-            ))}
+            {primaryNav.map((item) => {
+              const active = isActivePath(pathname, item.href);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  aria-current={active ? "page" : undefined}
+                  className={`rounded-xl px-3 py-2 text-base font-medium hover:bg-white/10 ${
+                    active ? "text-[#c6a15b]" : "text-white"
+                  }`}
+                  onClick={() => setOpen(false)}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
             <p className="px-3 text-xs text-sand/70">EN · {copy.arabicComingSoon}</p>
             <Button href="/quote/" className="mt-1">
               {copy.requestQuote}

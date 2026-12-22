@@ -1,30 +1,20 @@
 export const siteConfig = {
-  name: "Saudi IT Services",
-  legalName: "Saudi IT Services",
-  shortName: "SaudiITServices",
-  tagline: "Software, systems, and digital transformation for Saudi businesses",
+  name: "Earthscape Digital",
+  legalName: "Earthscape Digital",
+  shortName: "EarthscapeDigital",
+  tagline: "Software development and IT services",
   description:
-    "Saudi IT Services is an IT company serving Saudi Arabia and the GCC with web development, mobile apps, custom software, ERP, CRM, automation, analytics, and digital transformation consulting.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://saudiitservices.com",
+    "Earthscape Digital is a Saudi-registered IT company providing web development, mobile apps, custom software, ERP, CRM, automation, analytics, and digital transformation consulting in Saudi Arabia, across the region, and worldwide.",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://earthscapedigital.com",
   locale: "en_SA",
   language: "en",
-  email: "hello@saudiitservices.com",
-  areaServed: [
-    "Saudi Arabia",
-    "Riyadh",
-    "Jeddah",
-    "Dammam",
-    "Al Khobar",
-    "Dhahran",
-    "Makkah",
-    "Madinah",
-    "Jubail",
-    "United Arab Emirates",
-    "Qatar",
-    "Kuwait",
-    "Bahrain",
-    "Oman",
-  ],
+  email: "hello@earthscapedigital.com",
+  office: {
+    city: "Al Khobar",
+    country: "Saudi Arabia",
+    label: "Al Khobar, Saudi Arabia",
+  },
+  areaServed: ["Saudi Arabia", "GCC", "Worldwide"],
 } as const;
 
 export function absoluteUrl(path = "/"): string {

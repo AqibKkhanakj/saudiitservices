@@ -46,23 +46,23 @@ export const services: Service[] = [
     icon: "globe",
     summary:
       "Corporate websites, customer portals, and web applications built for Saudi organisations that need speed, credibility, and measurable enquiry flow.",
-    seoTitle: "Web Development Company in Riyadh & Saudi Arabia",
+    seoTitle: "Web Development Company in Saudi Arabia",
     seoDescription:
-      "Professional web development company in Saudi Arabia. Corporate websites, portals, and web applications for businesses in Riyadh, Jeddah, Dammam, and across KSA.",
+      "Professional web development company in Saudi Arabia. Corporate websites, portals, and web applications for businesses in the Kingdom and worldwide.",
     keywords: [
-      "web development company in Riyadh",
       "web development company in Saudi Arabia",
       "corporate website development KSA",
+      "web application development",
     ],
     intro: [
       "A business website in Saudi Arabia has to do more than look current. It must load quickly on mobile networks, present a trustworthy corporate identity, support Arabic-ready layouts, and convert visitors into consultations, quotations, and qualified enquiries.",
-      "Saudi IT Services designs and develops websites and web applications for SMEs, startups, and enterprises. Work typically covers marketing sites, service catalogues, client portals, booking flows, and internal web tools that sit alongside existing business systems.",
+      "Earthscape Digital designs and develops websites and web applications for SMEs, startups, and enterprises. Work typically covers marketing sites, service catalogues, client portals, booking flows, and internal web tools that sit alongside existing business systems.",
     ],
     capabilities: [
       {
         title: "Corporate and service websites",
         description:
-          "Structured pages for services, industries, locations, and contact journeys, written for commercial search intent in the Saudi market.",
+          "Structured pages for services, industries, and contact journeys, written for commercial search intent.",
       },
       {
         title: "Customer and partner portals",
@@ -148,26 +148,26 @@ export const services: Service[] = [
     ],
     useCases: [
       {
-        title: "Riyadh professional services firm",
+        title: "Professional services firm",
         description:
           "A bilingual-ready corporate site with service pages, consultation forms, and clear positioning for enterprise buyers.",
       },
       {
-        title: "Jeddah retail or hospitality brand",
+        title: "Retail or hospitality brand",
         description:
           "A fast mobile website for offers, locations, bookings, and customer enquiries during peak seasons.",
       },
       {
-        title: "Eastern Province industrial supplier",
+        title: "Industrial supplier",
         description:
           "A catalogue and quotation portal that helps procurement teams request specifications and follow up online.",
       },
     ],
     faqs: [
       {
-        question: "Do you build websites for companies in Riyadh and other Saudi cities?",
+        question: "Do you build websites for companies in Saudi Arabia and internationally?",
         answer:
-          "Yes. We work with organisations across Saudi Arabia, including Riyadh, Jeddah, Dammam, Al Khobar, and other commercial centres. Delivery is structured around workshops, reviews, and documented requirements.",
+          "Yes. We are a Saudi-registered IT company and work with organisations in Saudi Arabia, across the region, and worldwide. Delivery is structured around workshops, reviews, and documented requirements.",
       },
       {
         question: "Can the website support Arabic later?",
@@ -194,7 +194,7 @@ export const services: Service[] = [
     keywords: [
       "mobile app development company in Saudi Arabia",
       "iOS Android app development KSA",
-      "mobile app development Riyadh",
+      "mobile app development worldwide",
     ],
     intro: [
       "Mobile usage is central to how customers, employees, and field teams operate in Saudi Arabia. A useful app must be reliable on local networks, simple in Arabic and English contexts, and connected to the systems that already run the business.",
@@ -290,12 +290,12 @@ export const services: Service[] = [
     ],
     useCases: [
       {
-        title: "Hospitality operator in Makkah or Jeddah",
+        title: "Hospitality operator",
         description:
           "A guest app for bookings, service requests, and timely notifications during high-occupancy periods.",
       },
       {
-        title: "Logistics company in Dammam or Jubail",
+        title: "Logistics company",
         description:
           "A driver and dispatcher app for job assignment, proof of delivery, and exception reporting.",
       },
@@ -340,7 +340,7 @@ export const services: Service[] = [
     ],
     intro: [
       "Many Saudi businesses reach a point where spreadsheets, generic SaaS tools, and disconnected departmental systems slow decisions. Custom software is appropriate when the operating model, approval chain, or customer journey is specific enough that configuration alone is not enough.",
-      "Saudi IT Services designs business applications around real workflows: quoting, contracting, service delivery, compliance records, inventory movements, and management reporting. The goal is software that staff will actually use.",
+      "Earthscape Digital designs business applications around real workflows: quoting, contracting, service delivery, compliance records, inventory movements, and management reporting. The goal is software that staff will actually use.",
     ],
     capabilities: [
       {
@@ -432,12 +432,12 @@ export const services: Service[] = [
     ],
     useCases: [
       {
-        title: "Contracting company in Al Khobar",
+        title: "Contracting company",
         description:
           "A project and variation system that tracks site progress, commercial changes, and client reporting.",
       },
       {
-        title: "Distributor serving multiple Saudi cities",
+        title: "Distributor serving multiple branches",
         description:
           "Order, credit, and delivery software that reflects branch-level operations.",
       },
@@ -478,7 +478,7 @@ export const services: Service[] = [
     keywords: [
       "business automation solutions in Saudi Arabia",
       "workflow automation KSA",
-      "business process automation Riyadh",
+      "business process automation",
     ],
     intro: [
       "Growth in Saudi organisations often exposes manual work: quotation follow-up, invoice checks, onboarding packs, service tickets, and management reports assembled by hand. Automation is most valuable when it removes delay and error from a process that already has a clear owner.",
@@ -573,7 +573,7 @@ export const services: Service[] = [
     ],
     useCases: [
       {
-        title: "SME finance team in Riyadh",
+        title: "SME finance team",
         description:
           "Automate invoice intake, matching, and approval reminders before payment runs.",
       },
@@ -619,7 +619,7 @@ export const services: Service[] = [
     keywords: [
       "CRM development company in Saudi Arabia",
       "custom CRM Saudi Arabia",
-      "CRM software Riyadh",
+      "CRM software",
     ],
     intro: [
       "A CRM is useful only if it matches how the commercial team actually sells and serves customers. In Saudi B2B markets, that often means longer cycles, multiple stakeholders, Arabic and English communication, and a need to coordinate sales with delivery.",
@@ -764,7 +764,7 @@ export const services: Service[] = [
     ],
     intro: [
       "ERP programmes succeed when finance, operations, and management agree on the processes the system must support. Saudi companies often need inventory control, procurement, project costing, multi-branch reporting, and integration with commercial or industry tools.",
-      "Saudi IT Services helps organisations select, implement, extend, and integrate ERP capabilities. We do not claim to be a substitute for every vendor’s licensed implementation partner. We focus on requirements, process fit, custom modules, data migration support, and the surrounding systems that make ERP useful day to day.",
+      "Earthscape Digital helps organisations select, implement, extend, and integrate ERP capabilities. We do not claim to be a substitute for every vendor’s licensed implementation partner. We focus on requirements, process fit, custom modules, data migration support, and the surrounding systems that make ERP useful day to day.",
     ],
     capabilities: [
       {
@@ -855,14 +855,14 @@ export const services: Service[] = [
     ],
     useCases: [
       {
-        title: "Manufacturing business in Jubail",
+        title: "Manufacturing business",
         description:
           "Connect production, inventory, procurement, and costing so plant and finance teams share the same numbers.",
       },
       {
         title: "Multi-branch trading company",
         description:
-          "Standardise purchasing, stock, and sales order processing across Riyadh, Jeddah, and Dammam.",
+          "Standardise purchasing, stock, and sales order processing across branches.",
       },
       {
         title: "Project-based contractor",
@@ -901,7 +901,7 @@ export const services: Service[] = [
     keywords: [
       "business intelligence services in Saudi Arabia",
       "data analytics KSA",
-      "BI dashboards Riyadh",
+      "BI dashboards",
     ],
     intro: [
       "Leaders cannot manage what they cannot see. Many organisations in Saudi Arabia still assemble weekly reports from spreadsheets, ERP exports, and departmental files. Business intelligence turns those sources into consistent indicators for sales, operations, finance, and service quality.",
@@ -998,7 +998,7 @@ export const services: Service[] = [
       {
         title: "Retail group",
         description:
-          "Compare branch sales, stock turns, and promotion performance across Saudi cities.",
+          "Compare branch sales, stock turns, and promotion performance across locations.",
       },
       {
         title: "Healthcare administrator",
@@ -1183,7 +1183,7 @@ export const services: Service[] = [
     keywords: [
       "IT business analysis Saudi Arabia",
       "business analyst IT consulting KSA",
-      "requirements analysis Riyadh",
+      "requirements analysis",
     ],
     intro: [
       "Technology projects fail more often from unclear requirements than from coding difficulty. Business analysis creates a shared understanding of the problem, the users, the constraints, and the outcome the organisation is willing to fund.",
@@ -1319,11 +1319,11 @@ export const services: Service[] = [
       "Delivery leadership for software, infrastructure, and digital programmes so scope, risk, vendors, and stakeholders stay aligned.",
     seoTitle: "IT Project Management Services in Saudi Arabia",
     seoDescription:
-      "IT project management services in Saudi Arabia. Plan, govern, and deliver software and digital projects for organisations in Riyadh and across KSA.",
+      "IT project management services in Saudi Arabia. Plan, govern, and deliver software and digital projects for organisations in KSA and worldwide.",
     keywords: [
       "IT project management Saudi Arabia",
       "software project management KSA",
-      "IT project manager Riyadh",
+      "IT project manager",
     ],
     intro: [
       "IT projects involve more than a delivery team. Sponsors, vendors, operations, security, and end users all affect whether a system is adopted. Project management provides the cadence, decisions, and transparency required to keep that group moving.",
@@ -1429,7 +1429,7 @@ export const services: Service[] = [
       {
         title: "Branch rollout",
         description:
-          "Sequence training and cutover across Riyadh, Jeddah, and Eastern Province sites.",
+          "Sequence training and cutover across multiple sites.",
       },
     ],
     faqs: [
@@ -1463,7 +1463,7 @@ export const services: Service[] = [
     keywords: [
       "product management Saudi Arabia",
       "digital product management KSA",
-      "software product owner Riyadh",
+      "software product owner",
     ],
     intro: [
       "A product is not finished at launch. Customer expectations, operations feedback, and commercial priorities continue to change. Product management keeps a digital service focused on the outcomes that matter, rather than on an unprioritised list of features.",
@@ -1603,7 +1603,7 @@ export const services: Service[] = [
     keywords: [
       "API development Saudi Arabia",
       "system integration company KSA",
-      "ERP CRM integration Riyadh",
+      "ERP CRM integration",
     ],
     intro: [
       "Most organisations already own several systems. The cost appears when staff copy data between them, or when customers wait because a website cannot see inventory, pricing, or order status. Integration turns those systems into a working landscape.",
@@ -1738,17 +1738,17 @@ export const services: Service[] = [
     icon: "compass",
     summary:
       "Practical IT consulting and digital transformation support aligned with operational goals and Saudi Arabia’s wider digital economy agenda.",
-    seoTitle: "IT Consulting Company in Riyadh & Digital Transformation KSA",
+    seoTitle: "IT Consulting Company in Saudi Arabia & Digital Transformation",
     seoDescription:
-      "IT consulting company in Riyadh and digital transformation services in Saudi Arabia. Roadmaps, architecture, and delivery guidance for SMEs and enterprises in KSA.",
+      "IT consulting company in Saudi Arabia and digital transformation services. Roadmaps, architecture, and delivery guidance for SMEs and enterprises in KSA and worldwide.",
     keywords: [
-      "IT consulting company in Riyadh",
+      "IT consulting company in Saudi Arabia",
       "digital transformation services in Saudi Arabia",
       "IT company in Saudi Arabia",
     ],
     intro: [
       "Digital transformation is useful when it improves a specific operating result: shorter service cycles, better control, new revenue channels, or more reliable reporting. In Saudi Arabia, many organisations are also aligning technology investment with growth, localisation of capability, and the broader direction of Vision 2030.",
-      "Saudi IT Services provides IT consulting that stays close to delivery. We help leadership assess the current landscape, choose a realistic sequence of initiatives, and connect strategy to the software, data, and process work required to execute it.",
+      "Earthscape Digital provides IT consulting that stays close to delivery. We help leadership assess the current landscape, choose a realistic sequence of initiatives, and connect strategy to the software, data, and process work required to execute it.",
     ],
     capabilities: [
       {
@@ -1838,7 +1838,7 @@ export const services: Service[] = [
     ],
     useCases: [
       {
-        title: "Growing SME in Riyadh",
+        title: "Growing SME",
         description:
           "Replace spreadsheet-led operations with a sequenced plan for CRM, finance visibility, and customer channels.",
       },

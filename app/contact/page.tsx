@@ -6,9 +6,9 @@ import { PageHero } from "@/components/sections/PageHero";
 import { ContactForm } from "@/components/forms/ContactForm";
 
 export const metadata = createMetadata({
-  title: "Contact Saudi IT Services | Consultation and Project Enquiries",
+  title: "Contact Earthscape Digital | Consultation and Project Enquiries",
   description:
-    "Contact Saudi IT Services for consultations, software project enquiries, and IT discussions covering Saudi Arabia and the GCC.",
+    "Contact Earthscape Digital for consultations, software project enquiries, and IT discussions. Office in Al Khobar, Saudi Arabia.",
   path: "/contact/",
 });
 
@@ -38,6 +38,10 @@ export default function ContactPage() {
               <a className="font-semibold text-navy" href={`mailto:${siteConfig.email}`}>
                 {siteConfig.email}
               </a>
+            </p>
+            <p>
+              Office:{" "}
+              <span className="font-semibold text-navy">{siteConfig.office.label}</span>
             </p>
             <p>
               Typical enquiries include new websites, mobile apps, custom

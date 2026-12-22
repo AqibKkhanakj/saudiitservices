@@ -1,6 +1,6 @@
-# Saudi IT Services
+# Earthscape Digital
 
-Marketing website for Saudi IT Services: an IT and software development company website focused on Saudi Arabia, with secondary GCC coverage.
+Marketing website for Earthscape Digital (`earthscapedigital.com`): a Saudi-registered IT and software development company with a regional focus, providing services in Saudi Arabia and worldwide. The office is in Al Khobar, Saudi Arabia.
 
 This project is a static Next.js site. It does not require a dedicated backend, database, or paid hosting. After review, it is intended for Cloudflare Pages.
 
@@ -44,7 +44,7 @@ The production files are written to `out/`. Preview them with any static file se
 
 The site currently publishes in English. Layout, fonts, and locale helpers are prepared for Arabic and RTL. Arabic pages and hreflang pairs should be added when translated content is ready.
 
-Do not add invented office addresses, certifications, client logos, testimonials, or project claims.
+The published office location is Al Khobar, Saudi Arabia. Do not add an invented street address, certifications, client logos, testimonials, or project claims. Location-specific city pages are not part of this website.
 
 ## Hosting on any public IP or domain
 
@@ -57,7 +57,7 @@ npm start
 
 `npm start` serves `out/` on all network interfaces at port `4173`.
 
-Canonical tags, the sitemap, and Open Graph URLs use `NEXT_PUBLIC_SITE_URL`. Set that to the public address before building if the live host is not `https://saudiitservices.com`.
+Canonical tags, the sitemap, and Open Graph URLs use `NEXT_PUBLIC_SITE_URL`. Set that to the public address before building if the live host is not `https://earthscapedigital.com`.
 
 ## Deployment
 

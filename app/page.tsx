@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { services } from "@/data/services";
 import { industries } from "@/data/industries";
-import { primaryLocations } from "@/data/locations";
 import { createMetadata } from "@/lib/seo";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
@@ -14,12 +13,12 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 export const metadata = createMetadata({
   title: "IT Company in Saudi Arabia | Software Development & IT Consulting",
   description:
-    "Saudi IT Services is an IT company in Saudi Arabia providing software development, web and mobile apps, ERP, CRM, automation, analytics, and digital transformation consulting.",
+    "Earthscape Digital is an IT company in Saudi Arabia providing software development, web and mobile apps, ERP, CRM, automation, analytics, and digital transformation consulting.",
   path: "/",
   keywords: [
     "IT company in Saudi Arabia",
     "software development company in Saudi Arabia",
-    "IT consulting company in Riyadh",
+    "IT consulting company in Saudi Arabia",
   ],
 });
 
@@ -40,16 +39,17 @@ export default function HomePage() {
           <div className="reveal">
             <Breadcrumbs items={[{ name: "Home" }]} light />
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.24em] text-gold">
-              Saudi Arabia
+              Saudi-registered IT company
             </p>
             <h1 className="mt-5 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">
               Software development and IT services
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-sand/80">
-              Saudi IT Services helps SMEs, startups, and enterprises design,
+              Earthscape Digital helps SMEs, startups, and enterprises design,
               build, and improve the systems behind growth: websites, mobile
               apps, custom software, ERP, CRM, automation, data platforms, and
-              IT consulting.
+              IT consulting. We serve organisations in Saudi Arabia, across the
+              region, and worldwide.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button href="/quote/">Request a quotation</Button>
@@ -81,7 +81,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Services"
             title="IT services built around commercial outcomes"
-            description="Each service has a dedicated page covering capabilities, process, technologies, and Saudi business use cases."
+            description="Each service has a dedicated page covering capabilities, process, technologies, and practical business use cases."
           />
           <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {services.map((service) => (
@@ -108,15 +108,20 @@ export default function HomePage() {
       <section className="bg-sand/70 py-20">
         <Container className="grid gap-10 lg:grid-cols-2">
           <SectionHeading
-            eyebrow="Saudi market focus"
-            title="Built for organisations operating in the Kingdom"
-            description="Content, architecture, and delivery conversations are oriented to Saudi commercial realities: multi-city operations, bilingual readiness, Vision 2030 digital priorities, and the need for systems that staff will adopt."
+            eyebrow="Where we work"
+            title="A Saudi-registered IT company with regional focus and worldwide reach"
+            description="We are registered in Saudi Arabia and focused on the region. As an IT company, we also deliver software and consulting for clients in the Kingdom and internationally."
           />
           <div className="grid gap-4 sm:grid-cols-2">
-            {primaryLocations.slice(0, 6).map((location) => (
-              <div key={location.name} className="rounded-2xl border border-line bg-white p-5">
-                <h3 className="font-semibold text-navy">{location.name}</h3>
-                <p className="mt-2 text-sm leading-6 text-muted">{location.region}</p>
+            {[
+              ["Saudi-registered", "A company registered in Saudi Arabia, delivering IT and software services from the Kingdom."],
+              ["Regional focus", "Our primary commercial focus is Saudi Arabia and the wider region."],
+              ["In-country delivery", "We support organisations operating in Saudi Arabia with software, systems, and consulting."],
+              ["Worldwide services", "The same delivery approach is available to clients outside the Kingdom."],
+            ].map(([title, text]) => (
+              <div key={title} className="rounded-2xl border border-line bg-white p-5">
+                <h3 className="font-semibold text-navy">{title}</h3>
+                <p className="mt-2 text-sm leading-6 text-muted">{text}</p>
               </div>
             ))}
           </div>
@@ -127,7 +132,7 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Industries"
-            title="Industry context for Saudi SMEs, startups, and enterprises"
+            title="Industry context for SMEs, startups, and enterprises"
             description="Retail, logistics, healthcare, hospitality, manufacturing, and professional services each have distinct operating pressures. The website treats those differences seriously."
           />
           <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">

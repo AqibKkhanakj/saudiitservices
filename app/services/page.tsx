@@ -26,8 +26,8 @@ export default function ServicesPage() {
       />
       <PageHero
         eyebrow="Services"
-        title="Software development and IT services for Saudi organisations"
-        description="From a commercial website to ERP, CRM, data platforms, and consulting, each service is documented so buyers can assess fit before requesting a quotation."
+        title="Software development and IT services"
+        description="We deliver secure, scalable software development and IT consulting services in Saudi Arabia, across the region, and worldwide, specializing in web and mobile app development, custom software, ERP, CRM, business process automation, data analytics, and digital transformation to drive business growth and operational efficiency."
         breadcrumbs={[
           { name: "Home", href: "/" },
           { name: "Services" },

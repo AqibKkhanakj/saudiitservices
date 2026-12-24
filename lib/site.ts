@@ -9,11 +9,7 @@ export const siteConfig = {
   locale: "en_SA",
   language: "en",
   email: "info@earthscapesaudiaitsolutions.com",
-  phones: [
-    { display: "+966 55 679 8661", tel: "+966556798661" },
-    { display: "+966 53 875 9468", tel: "+966538759468" },
-    { display: "+966 58 288 4362", tel: "+966582884362" },
-  ],
+  phones: [{ display: "+966 56 853 2603", tel: "+966568532603" }],
   offices: [
     {
       name: "Head Office – Riyadh",

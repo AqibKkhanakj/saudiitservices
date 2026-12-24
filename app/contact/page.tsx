@@ -5,9 +5,9 @@ import { PageHero } from "@/components/sections/PageHero";
 import { ContactForm } from "@/components/forms/ContactForm";
 
 export const metadata = createMetadata({
-  title: "Contact Earthscape Digital | Consultation and Project Enquiries",
+  title: "Contact Earthscape Saudia IT Solutions | Consultation and Project Enquiries",
   description:
-    "Contact Earthscape Digital for consultations, software project enquiries, and IT discussions. Head office in Riyadh and operations office in Al Khobar, Saudi Arabia.",
+    "Contact Earthscape Saudia IT Solutions for consultations, software project enquiries, and IT discussions. Head office in Riyadh and operations office in Al Khobar, Saudi Arabia.",
   path: "/contact/",
 });
 

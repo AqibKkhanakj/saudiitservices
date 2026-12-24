@@ -5,7 +5,7 @@ import { PageHero } from "@/components/sections/PageHero";
 
 export const metadata = createMetadata({
   title: "Privacy Policy",
-  description: "Privacy policy for the Earthscape Digital website and enquiry forms.",
+  description: "Privacy policy for the Earthscape Saudia IT Solutions website and enquiry forms.",
   path: "/privacy/",
 });
 

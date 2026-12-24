@@ -1,14 +1,14 @@
 export const siteConfig = {
-  name: "Earthscape Digital",
-  legalName: "Earthscape Digital",
-  shortName: "EarthscapeDigital",
+  name: "Earthscape Saudia IT Solutions",
+  legalName: "Earthscape Saudia IT Solutions",
+  shortName: "EarthscapeSaudiaITSolutions",
   tagline: "Software development and IT services",
   description:
-    "Earthscape Digital is an IT company providing web development, mobile apps, custom software, ERP, CRM, automation, analytics, and digital transformation consulting in Saudi Arabia, across the region, and worldwide.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://earthscapedigital.com",
+    "Earthscape Saudia IT Solutions is an IT company providing web development, mobile apps, custom software, ERP, CRM, automation, analytics, and digital transformation consulting in Saudi Arabia, across the region, and worldwide.",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://earthscapesaudiaitsolutions.com",
   locale: "en_SA",
   language: "en",
-  email: "info@earthscapedigital.com",
+  email: "info@earthscapesaudiaitsolutions.com",
   phones: [
     { display: "+966 55 679 8661", tel: "+966556798661" },
     { display: "+966 53 875 9468", tel: "+966538759468" },

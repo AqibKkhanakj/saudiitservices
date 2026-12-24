@@ -35,7 +35,7 @@ export function ContactForm({
     setStatus("submitting");
     setMessage("");
     formData.append("access_key", accessKey);
-    formData.append("from_name", "Earthscape Digital website");
+    formData.append("from_name", "Earthscape Saudia IT Solutions website");
     formData.append("subject", `Website ${intent} request`);
 
     try {

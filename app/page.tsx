@@ -13,7 +13,7 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 export const metadata = createMetadata({
   title: "IT Company in Saudi Arabia | Software Development & IT Consulting",
   description:
-    "Earthscape Digital is an IT company in Saudi Arabia providing software development, web and mobile apps, ERP, CRM, automation, analytics, and digital transformation consulting.",
+    "Earthscape Saudia IT Solutions is an IT company in Saudi Arabia providing software development, web and mobile apps, ERP, CRM, automation, analytics, and digital transformation consulting.",
   path: "/",
   keywords: [
     "IT company in Saudi Arabia",
@@ -45,7 +45,7 @@ export default function HomePage() {
               Software development and IT services
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-sand/80">
-              Earthscape Digital helps SMEs, startups, and enterprises design,
+              Earthscape Saudia IT Solutions helps SMEs, startups, and enterprises design,
               build, and improve the systems behind growth: websites, mobile
               apps, custom software, ERP, CRM, automation, data platforms, and
               IT consulting. We serve organisations in Saudi Arabia, across the

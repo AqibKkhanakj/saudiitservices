@@ -1,6 +1,6 @@
-# Earthscape Digital
+# Earthscape Saudia IT Solutions
 
-Marketing website for Earthscape Digital (`earthscapedigital.com`): a Saudi-registered IT and software development company with a regional focus, providing services in Saudi Arabia and worldwide. The head office is in Riyadh, and the Eastern Province operations office is in Al Khobar.
+Marketing website for Earthscape Saudia IT Solutions (`earthscapesaudiaitsolutions.com`): a Saudi-registered IT and software development company with a regional focus, providing services in Saudi Arabia and worldwide. The head office is in Riyadh, and the Eastern Province operations office is in Al Khobar.
 
 This project is a static Next.js site. It does not require a dedicated backend, database, or paid hosting. After review, it is intended for Cloudflare Pages.
 
@@ -57,10 +57,19 @@ npm start
 
 `npm start` serves `out/` on all network interfaces at port `4173`.
 
-Canonical tags, the sitemap, and Open Graph URLs use `NEXT_PUBLIC_SITE_URL`. Set that to the public address before building if the live host is not `https://earthscapedigital.com`.
+Canonical tags, the sitemap, and Open Graph URLs use `NEXT_PUBLIC_SITE_URL`. Set that to the public address before building. Until the domain is connected, use the Cloudflare Pages URL.
 
 ## Deployment
 
-Cloudflare Pages remains the intended long-term host. The build command is `npm run build` and the output directory is `out`.
+Cloudflare Pages is the live host. The build command is `npm run build` and the output directory is `out`. Do not set `GITHUB_PAGES=true` for Cloudflare Pages.
+
+Pushes to `main` run `.github/workflows/cloudflare-pages.yml`. That workflow builds the site and deploys it to `https://earthscapesaudiaitsolutions.pages.dev`.
+
+GitHub Actions needs these repository secrets:
+
+- `CLOUDFLARE_API_TOKEN`
+- `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`
+
+The free Cloudflare address is `https://earthscapesaudiaitsolutions.pages.dev`. After `earthscapesaudiaitsolutions.com` is purchased, connect it in Cloudflare Pages custom domains and update `NEXT_PUBLIC_SITE_URL` in the Cloudflare workflow.
 
 A free GitHub Pages preview is also configured. That preview is published at `https://aqibkkhanakj.github.io/saudiitservices/` and is built with `GITHUB_PAGES=true` so asset and page links include the `/saudiitservices` path.

@@ -4,7 +4,7 @@ export const siteConfig = {
   shortName: "EarthscapeSaudiaITSolutions",
   tagline: "Software development and IT services",
   description:
-    "Earthscape Saudia IT Solutions is an IT company providing web development, mobile apps, custom software, ERP, CRM, automation, analytics, and digital transformation consulting in Saudi Arabia, across the region, and worldwide.",
+    "Earthscape Saudia IT Solutions is a Saudi-registered IT company providing web development, mobile apps, custom software, ERP, CRM, automation, analytics, API integration, and digital transformation consulting for organisations locally, across the region, and worldwide.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://earthscapesaudiaitsolutions.com",
   locale: "en_SA",
   language: "en",

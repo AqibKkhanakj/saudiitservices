@@ -1,3 +1,5 @@
+import { serviceDepth } from "@/data/service-depth";
+
 export type ServiceIconName =
   | "globe"
   | "smartphone"
@@ -18,12 +20,32 @@ export type ServiceItem = {
   description: string;
 };
 
+export type ServiceStackLayer = {
+  name: string;
+  purpose: string;
+  tools: string[];
+};
+
+export type ServiceExample = {
+  title: string;
+  context: string;
+  output: string;
+  benefit: string;
+};
+
+export type ServiceOutcomeBar = {
+  label: string;
+  before: number;
+  after: number;
+};
+
 export type Service = {
   slug: string;
   title: string;
   shortTitle: string;
   icon: ServiceIconName;
   summary: string;
+  h1: string;
   seoTitle: string;
   seoDescription: string;
   keywords: string[];
@@ -32,30 +54,54 @@ export type Service = {
   solutions: ServiceItem[];
   benefits: ServiceItem[];
   technologies: string[];
+  stack: ServiceStackLayer[];
+  deliverables: ServiceItem[];
+  industryFit: ServiceItem[];
+  examples: ServiceExample[];
+  outcomeBars: ServiceOutcomeBar[];
   process: ServiceItem[];
   useCases: ServiceItem[];
   faqs: { question: string; answer: string }[];
   related: string[];
 };
 
-export const services: Service[] = [
+export type ServiceDepth = {
+  h1: string;
+  seoTitle: string;
+  seoDescription: string;
+  keywords: string[];
+  introExtra: string[];
+  stack: ServiceStackLayer[];
+  deliverables: ServiceItem[];
+  industryFit: ServiceItem[];
+  examples: ServiceExample[];
+  outcomeBars: ServiceOutcomeBar[];
+  faqsExtra: { question: string; answer: string }[];
+};
+
+type BaseService = Omit<
+  Service,
+  "h1" | "stack" | "deliverables" | "industryFit" | "examples" | "outcomeBars"
+>;
+
+const serviceRecords: BaseService[] = [
   {
     slug: "web-development",
     title: "Web Development",
     shortTitle: "Web Development",
     icon: "globe",
     summary:
-      "Corporate websites, customer portals, and web applications built for Saudi organisations that need speed, credibility, and measurable enquiry flow.",
-    seoTitle: "Web Development Company in Saudi Arabia",
+      "Corporate websites, customer portals, and web applications built for organisations that need speed, credibility, and measurable enquiry flow.",
+    seoTitle: "Web Development Company",
     seoDescription:
-      "Professional web development company in Saudi Arabia. Corporate websites, portals, and web applications for businesses in the Kingdom and worldwide.",
+      "Professional web development company. Corporate websites, portals, and web applications for businesses locally and worldwide.",
     keywords: [
-      "web development company in Saudi Arabia",
-      "corporate website development KSA",
+      "web development company",
+      "corporate website development",
       "web application development",
     ],
     intro: [
-      "A business website in Saudi Arabia has to do more than look current. It must load quickly on mobile networks, present a trustworthy corporate identity, support Arabic-ready layouts, and convert visitors into consultations, quotations, and qualified enquiries.",
+      "A business website has to do more than look current. It must load quickly on mobile networks, present a trustworthy corporate identity, support Arabic-ready layouts, and convert visitors into consultations, quotations, and qualified enquiries.",
       "Earthscape Saudia IT Solutions designs and develops websites and web applications for SMEs, startups, and enterprises. Work typically covers marketing sites, service catalogues, client portals, booking flows, and internal web tools that sit alongside existing business systems.",
     ],
     capabilities: [
@@ -101,7 +147,7 @@ export const services: Service[] = [
       {
         title: "Stronger commercial presence",
         description:
-          "A premium, consistent website helps Saudi buyers evaluate capability before the first meeting.",
+          "A premium, consistent website helps buyers evaluate capability before the first meeting.",
       },
       {
         title: "Faster enquiry handling",
@@ -165,9 +211,10 @@ export const services: Service[] = [
     ],
     faqs: [
       {
-        question: "Do you build websites for companies in Saudi Arabia and internationally?",
+        question:
+          "Do you build websites for companies locally and internationally?",
         answer:
-          "Yes. We are a registered IT company and work with organisations in Saudi Arabia, across the region, and worldwide. Delivery is structured around workshops, reviews, and documented requirements.",
+          "Yes. We work with organisations locally, across the region, and worldwide. Delivery is structured around workshops, reviews, and documented requirements.",
       },
       {
         question: "Can the website support Arabic later?",
@@ -187,17 +234,17 @@ export const services: Service[] = [
     shortTitle: "Mobile Apps",
     icon: "smartphone",
     summary:
-      "iOS and Android applications for customer engagement, field operations, and internal teams serving the Saudi market.",
-    seoTitle: "Mobile App Development Company in Saudi Arabia",
+      "iOS and Android applications for customer engagement, field operations, and internal teams.",
+    seoTitle: "Mobile App Development Company",
     seoDescription:
-      "Mobile app development company in Saudi Arabia for iOS and Android. Customer apps, field-service apps, and enterprise mobile solutions for KSA businesses.",
+      "Mobile app development company for iOS and Android. Customer apps, field-service apps, and enterprise mobile solutions.",
     keywords: [
-      "mobile app development company in Saudi Arabia",
-      "iOS Android app development KSA",
+      "mobile app development company",
+      "iOS Android app development",
       "mobile app development worldwide",
     ],
     intro: [
-      "Mobile usage is central to how customers, employees, and field teams operate in Saudi Arabia. A useful app must be reliable on local networks, simple in Arabic and English contexts, and connected to the systems that already run the business.",
+      "Mobile usage is central to how customers, employees, and field teams operate. A useful app must be reliable on local networks, simple in Arabic and English contexts, and connected to the systems that already run the business.",
       "We plan and develop mobile applications for customer journeys, workforce operations, logistics visibility, and management reporting. The focus is on a maintainable product, not a one-off prototype that cannot be supported.",
     ],
     capabilities: [
@@ -329,17 +376,17 @@ export const services: Service[] = [
     shortTitle: "Custom Software",
     icon: "code",
     summary:
-      "Purpose-built software for Saudi organisations whose processes, approvals, or commercial models do not fit packaged tools.",
-    seoTitle: "Custom Software Development Services in KSA",
+      "Purpose-built software for organisations whose processes, approvals, or commercial models do not fit packaged tools.",
+    seoTitle: "Custom Software Development Services",
     seoDescription:
-      "Custom software development services in KSA. Tailored business applications, workflow systems, and enterprise software for companies in Saudi Arabia.",
+      "Custom software development services. Tailored business applications, workflow systems, and enterprise software for growing companies.",
     keywords: [
-      "custom software development services in KSA",
-      "software development company in Saudi Arabia",
-      "bespoke software Saudi Arabia",
+      "custom software development services",
+      "software development company",
+      "bespoke software",
     ],
     intro: [
-      "Many Saudi businesses reach a point where spreadsheets, generic SaaS tools, and disconnected departmental systems slow decisions. Custom software is appropriate when the operating model, approval chain, or customer journey is specific enough that configuration alone is not enough.",
+      "Many businesses reach a point where spreadsheets, generic SaaS tools, and disconnected departmental systems slow decisions. Custom software is appropriate when the operating model, approval chain, or customer journey is specific enough that configuration alone is not enough.",
       "Earthscape Saudia IT Solutions designs business applications around real workflows: quoting, contracting, service delivery, compliance records, inventory movements, and management reporting. The goal is software that staff will actually use.",
     ],
     capabilities: [
@@ -372,8 +419,7 @@ export const services: Service[] = [
       },
       {
         title: "Operations control systems",
-        description:
-          "Track jobs, assets, SLAs, and exceptions in one place.",
+        description: "Track jobs, assets, SLAs, and exceptions in one place.",
       },
       {
         title: "Industry-specific tools",
@@ -471,17 +517,17 @@ export const services: Service[] = [
     shortTitle: "Automation",
     icon: "workflow",
     summary:
-      "Automation of repetitive approvals, data entry, notifications, and hand-offs so Saudi teams can spend time on higher-value work.",
-    seoTitle: "Business Automation Solutions in Saudi Arabia",
+      "Automation of repetitive approvals, data entry, notifications, and hand-offs so teams can spend time on higher-value work.",
+    seoTitle: "Business Automation Solutions",
     seoDescription:
-      "Business automation solutions in Saudi Arabia. Workflow automation, approvals, and system-to-system processes for SMEs and enterprises in KSA.",
+      "Business automation solutions. Workflow automation, approvals, and system-to-system processes for SMEs and enterprises.",
     keywords: [
-      "business automation solutions in Saudi Arabia",
-      "workflow automation KSA",
+      "business automation solutions",
+      "workflow automation",
       "business process automation",
     ],
     intro: [
-      "Growth in Saudi organisations often exposes manual work: quotation follow-up, invoice checks, onboarding packs, service tickets, and management reports assembled by hand. Automation is most valuable when it removes delay and error from a process that already has a clear owner.",
+      "Growth often exposes manual work: quotation follow-up, invoice checks, onboarding packs, service tickets, and management reports assembled by hand. Automation is most valuable when it removes delay and error from a process that already has a clear owner.",
       "We map the current process, identify exceptions, and implement automation that connects people and systems. The result should be measurable: shorter cycle times, fewer missed steps, and clearer accountability.",
     ],
     capabilities: [
@@ -590,7 +636,8 @@ export const services: Service[] = [
     ],
     faqs: [
       {
-        question: "Do we need to replace our current systems to automate processes?",
+        question:
+          "Do we need to replace our current systems to automate processes?",
         answer:
           "Not always. Many programmes start by connecting existing tools and removing manual transfers. Replacement is considered only when the current system cannot support the required workflow.",
       },
@@ -600,11 +647,7 @@ export const services: Service[] = [
           "We review the process first. Unnecessary steps are simplified before automation is applied.",
       },
     ],
-    related: [
-      "crm-development",
-      "erp-solutions",
-      "it-business-analysis",
-    ],
+    related: ["crm-development", "erp-solutions", "it-business-analysis"],
   },
   {
     slug: "crm-development",
@@ -612,17 +655,13 @@ export const services: Service[] = [
     shortTitle: "CRM",
     icon: "users",
     summary:
-      "Customer relationship management systems that help Saudi sales and service teams manage leads, accounts, and follow-up with discipline.",
-    seoTitle: "CRM Development Company in Saudi Arabia",
+      "Customer relationship management systems that help sales and service teams manage leads, accounts, and follow-up with discipline.",
+    seoTitle: "CRM Development Company",
     seoDescription:
-      "ERP and CRM development company in Saudi Arabia. Custom CRM systems, sales pipelines, and customer service platforms for businesses in KSA.",
-    keywords: [
-      "CRM development company in Saudi Arabia",
-      "custom CRM Saudi Arabia",
-      "CRM software",
-    ],
+      "ERP and CRM development company. Custom CRM systems, sales pipelines, and customer service platforms for businesses.",
+    keywords: ["CRM development company", "custom CRM", "CRM software"],
     intro: [
-      "A CRM is useful only if it matches how the commercial team actually sells and serves customers. In Saudi B2B markets, that often means longer cycles, multiple stakeholders, Arabic and English communication, and a need to coordinate sales with delivery.",
+      "A CRM is useful only if it matches how the commercial team actually sells and serves customers. In B2B markets, that often means longer cycles, multiple stakeholders, Arabic and English communication, and a need to coordinate sales with delivery.",
       "We implement and develop CRM solutions that capture enquiries, qualify opportunities, manage accounts, and give managers a reliable pipeline. Where a packaged CRM is the right base, we configure and integrate it. Where the process is distinctive, we build a tailored CRM.",
     ],
     capabilities: [
@@ -753,17 +792,17 @@ export const services: Service[] = [
     shortTitle: "ERP",
     icon: "building",
     summary:
-      "ERP planning, implementation support, and custom extensions that connect finance, inventory, procurement, and operations for Saudi organisations.",
-    seoTitle: "ERP Development Company in Saudi Arabia",
+      "ERP planning, implementation support, and custom extensions that connect finance, inventory, procurement, and operations for organisations.",
+    seoTitle: "ERP Development Company",
     seoDescription:
-      "ERP and CRM development company in Saudi Arabia. ERP solutions, implementation support, and operational systems for enterprises and growing companies in KSA.",
+      "ERP and CRM development company. ERP solutions, implementation support, and operational systems for enterprises and growing companies.",
     keywords: [
-      "ERP development company in Saudi Arabia",
-      "ERP solutions KSA",
-      "ERP implementation Saudi Arabia",
+      "ERP development company",
+      "ERP solutions",
+      "ERP implementation",
     ],
     intro: [
-      "ERP programmes succeed when finance, operations, and management agree on the processes the system must support. Saudi companies often need inventory control, procurement, project costing, multi-branch reporting, and integration with commercial or industry tools.",
+      "ERP programmes succeed when finance, operations, and management agree on the processes the system must support. Companies often need inventory control, procurement, project costing, multi-branch reporting, and integration with commercial or industry tools.",
       "Earthscape Saudia IT Solutions helps organisations select, implement, extend, and integrate ERP capabilities. We do not claim to be a substitute for every vendor’s licensed implementation partner. We focus on requirements, process fit, custom modules, data migration support, and the surrounding systems that make ERP useful day to day.",
     ],
     capabilities: [
@@ -894,17 +933,17 @@ export const services: Service[] = [
     shortTitle: "BI & Analytics",
     icon: "chart",
     summary:
-      "Dashboards, reporting, and analytics that help Saudi leadership teams see performance clearly and act on trusted numbers.",
-    seoTitle: "Business Intelligence Services in Saudi Arabia",
+      "Dashboards, reporting, and analytics that help leadership teams see performance clearly and act on trusted numbers.",
+    seoTitle: "Business Intelligence Services",
     seoDescription:
-      "Business intelligence services in Saudi Arabia. Data analytics, dashboards, and reporting solutions for SMEs and enterprises in KSA.",
+      "Business intelligence services. Data analytics, dashboards, and reporting solutions for SMEs and enterprises.",
     keywords: [
-      "business intelligence services in Saudi Arabia",
-      "data analytics KSA",
+      "business intelligence services",
+      "data analytics",
       "BI dashboards",
     ],
     intro: [
-      "Leaders cannot manage what they cannot see. Many organisations in Saudi Arabia still assemble weekly reports from spreadsheets, ERP exports, and departmental files. Business intelligence turns those sources into consistent indicators for sales, operations, finance, and service quality.",
+      "Leaders cannot manage what they cannot see. Many organisations still assemble weekly reports from spreadsheets, ERP exports, and departmental files. Business intelligence turns those sources into consistent indicators for sales, operations, finance, and service quality.",
       "We design BI solutions around decisions, not around charts for their own sake. That includes metric definitions, data quality, access control, and dashboards that managers will open because they answer operational questions.",
     ],
     capabilities: [
@@ -985,8 +1024,7 @@ export const services: Service[] = [
       },
       {
         title: "Model and dashboard build",
-        description:
-          "Create the reporting model, visuals, and access rules.",
+        description: "Create the reporting model, visuals, and access rules.",
       },
       {
         title: "Adoption",
@@ -1035,17 +1073,17 @@ export const services: Service[] = [
     shortTitle: "Data Platforms",
     icon: "database",
     summary:
-      "Data platforms that collect, organise, and serve reliable information for analytics, applications, and operational decision-making in KSA.",
-    seoTitle: "Data Analytics and Data Platform Solutions in KSA",
+      "Data platforms that collect, organise, and serve reliable information for analytics, applications, and operational decision-making.",
+    seoTitle: "Data Analytics and Data Platform Solutions",
     seoDescription:
-      "Data analytics and data platform solutions in KSA. Design and build data warehouses, pipelines, and governed data services for Saudi organisations.",
+      "Data analytics and data platform solutions. Design and build data warehouses, pipelines, and governed data services for organisations.",
     keywords: [
-      "data analytics and data platform solutions in KSA",
-      "data platform development Saudi Arabia",
-      "data warehouse KSA",
+      "data analytics and data platform solutions",
+      "data platform development",
+      "data warehouse",
     ],
     intro: [
-      "Analytics and digital products depend on data that is complete, timely, and understood. As Saudi organisations add ERP, CRM, e-commerce, IoT, and partner feeds, informal extracts stop being sufficient.",
+      "Analytics and digital products depend on data that is complete, timely, and understood. As organisations add ERP, CRM, e-commerce, IoT, and partner feeds, informal extracts stop being sufficient.",
       "We design data platforms that ingest source systems, apply agreed transformations, and serve reporting, applications, and future analytics use cases. Governance, security, and operational ownership are treated as part of the platform, not as an afterthought.",
     ],
     capabilities: [
@@ -1073,8 +1111,7 @@ export const services: Service[] = [
     solutions: [
       {
         title: "Analytics data platforms",
-        description:
-          "A foundation for BI, planning, and management reporting.",
+        description: "A foundation for BI, planning, and management reporting.",
       },
       {
         title: "Operational data services",
@@ -1176,13 +1213,13 @@ export const services: Service[] = [
     shortTitle: "Business Analysis",
     icon: "clipboard",
     summary:
-      "Structured discovery that turns business goals into clear requirements, process maps, and delivery priorities for technology projects in Saudi Arabia.",
-    seoTitle: "IT Business Analysis Services in Saudi Arabia",
+      "Structured discovery that turns business goals into clear requirements, process maps, and delivery priorities for technology projects.",
+    seoTitle: "IT Business Analysis Services",
     seoDescription:
-      "IT business analysis services in Saudi Arabia. Requirements, process mapping, and solution definition for software and digital transformation projects in KSA.",
+      "IT business analysis services. Requirements, process mapping, and solution definition for software and digital transformation projects.",
     keywords: [
-      "IT business analysis Saudi Arabia",
-      "business analyst IT consulting KSA",
+      "IT business analysis",
+      "business analyst IT consulting",
       "requirements analysis",
     ],
     intro: [
@@ -1317,12 +1354,12 @@ export const services: Service[] = [
     icon: "kanban",
     summary:
       "Delivery leadership for software, infrastructure, and digital programmes so scope, risk, vendors, and stakeholders stay aligned.",
-    seoTitle: "IT Project Management Services in Saudi Arabia",
+    seoTitle: "IT Project Management Services",
     seoDescription:
-      "IT project management services in Saudi Arabia. Plan, govern, and deliver software and digital projects for organisations in KSA and worldwide.",
+      "IT project management services. Plan, govern, and deliver software and digital projects for organisations locally and worldwide.",
     keywords: [
-      "IT project management Saudi Arabia",
-      "software project management KSA",
+      "IT project management",
+      "software project management",
       "IT project manager",
     ],
     intro: [
@@ -1342,8 +1379,7 @@ export const services: Service[] = [
       },
       {
         title: "Risk, issue, and change control",
-        description:
-          "Record decisions and prevent silent scope growth.",
+        description: "Record decisions and prevent silent scope growth.",
       },
       {
         title: "Go-live and handover",
@@ -1428,8 +1464,7 @@ export const services: Service[] = [
       },
       {
         title: "Branch rollout",
-        description:
-          "Sequence training and cutover across multiple sites.",
+        description: "Sequence training and cutover across multiple sites.",
       },
     ],
     faqs: [
@@ -1457,12 +1492,12 @@ export const services: Service[] = [
     icon: "package",
     summary:
       "Product direction for digital services and software products, from discovery and roadmap through release priorities and outcome measurement.",
-    seoTitle: "Product Management Services in Saudi Arabia",
+    seoTitle: "Product Management Services",
     seoDescription:
-      "Product management services for software and digital products in Saudi Arabia. Discovery, roadmaps, and release planning for startups and enterprises in KSA.",
+      "Product management services for software and digital products. Discovery, roadmaps, and release planning for startups and enterprises.",
     keywords: [
-      "product management Saudi Arabia",
-      "digital product management KSA",
+      "product management",
+      "digital product management",
       "software product owner",
     ],
     intro: [
@@ -1551,13 +1586,12 @@ export const services: Service[] = [
       },
       {
         title: "Learn after release",
-        description:
-          "Review adoption and outcomes, then adjust the roadmap.",
+        description: "Review adoption and outcomes, then adjust the roadmap.",
       },
     ],
     useCases: [
       {
-        title: "Startup launching a Saudi market service",
+        title: "Startup launching a new service",
         description:
           "Define the first release around a narrow, valuable customer journey.",
       },
@@ -1574,7 +1608,8 @@ export const services: Service[] = [
     ],
     faqs: [
       {
-        question: "How is product management different from project management?",
+        question:
+          "How is product management different from project management?",
         answer:
           "Project management focuses on delivering an agreed scope. Product management focuses on what should be built next and whether it creates the intended outcome.",
       },
@@ -1597,12 +1632,12 @@ export const services: Service[] = [
     icon: "plug",
     summary:
       "APIs and integrations that connect websites, apps, ERP, CRM, payment, and operational systems without manual re-entry.",
-    seoTitle: "API Development and System Integration in Saudi Arabia",
+    seoTitle: "API Development and System Integration",
     seoDescription:
-      "API development and system integration services in Saudi Arabia. Connect ERP, CRM, websites, and operational platforms for businesses in KSA.",
+      "API development and system integration services. Connect ERP, CRM, websites, and operational platforms for businesses.",
     keywords: [
-      "API development Saudi Arabia",
-      "system integration company KSA",
+      "API development",
+      "system integration company",
       "ERP CRM integration",
     ],
     intro: [
@@ -1651,8 +1686,7 @@ export const services: Service[] = [
     benefits: [
       {
         title: "Less duplicate entry",
-        description:
-          "Teams stop maintaining the same record in several tools.",
+        description: "Teams stop maintaining the same record in several tools.",
       },
       {
         title: "Faster customer response",
@@ -1692,8 +1726,7 @@ export const services: Service[] = [
       },
       {
         title: "Operate",
-        description:
-          "Monitor failures and document support procedures.",
+        description: "Monitor failures and document support procedures.",
       },
     ],
     useCases: [
@@ -1737,17 +1770,17 @@ export const services: Service[] = [
     shortTitle: "IT Consulting",
     icon: "compass",
     summary:
-      "Practical IT consulting and digital transformation support aligned with operational goals and Saudi Arabia’s wider digital economy agenda.",
-    seoTitle: "IT Consulting Company in Saudi Arabia & Digital Transformation",
+      "Practical IT consulting and digital transformation support aligned with operational goals and the wider digital economy.",
+    seoTitle: "IT Consulting Company & Digital Transformation",
     seoDescription:
-      "IT consulting company in Saudi Arabia and digital transformation services. Roadmaps, architecture, and delivery guidance for SMEs and enterprises in KSA and worldwide.",
+      "IT consulting company and digital transformation services. Roadmaps, architecture, and delivery guidance for SMEs and enterprises.",
     keywords: [
-      "IT consulting company in Saudi Arabia",
-      "digital transformation services in Saudi Arabia",
-      "IT company in Saudi Arabia",
+      "IT consulting company",
+      "digital transformation services",
+      "IT company",
     ],
     intro: [
-      "Digital transformation is useful when it improves a specific operating result: shorter service cycles, better control, new revenue channels, or more reliable reporting. In Saudi Arabia, many organisations are also aligning technology investment with growth, localisation of capability, and the broader direction of Vision 2030.",
+      "Digital transformation is useful when it improves a specific operating result: shorter service cycles, better control, new revenue channels, or more reliable reporting. Many organisations are also aligning technology investment with growth, localisation of capability, and the broader direction of Vision 2030.",
       "Earthscape Saudia IT Solutions provides IT consulting that stays close to delivery. We help leadership assess the current landscape, choose a realistic sequence of initiatives, and connect strategy to the software, data, and process work required to execute it.",
     ],
     capabilities: [
@@ -1832,8 +1865,7 @@ export const services: Service[] = [
       },
       {
         title: "Review outcomes",
-        description:
-          "Assess adoption and benefits, then adjust the roadmap.",
+        description: "Assess adoption and benefits, then adjust the roadmap.",
       },
     ],
     useCases: [
@@ -1872,6 +1904,34 @@ export const services: Service[] = [
     ],
   },
 ];
+
+export const services: Service[] = serviceRecords.map((service) => {
+  const depth = serviceDepth[service.slug];
+  if (!depth) {
+    throw new Error(`Missing SEO depth content for service: ${service.slug}`);
+  }
+
+  return {
+    ...service,
+    h1: depth.h1,
+    seoTitle: depth.seoTitle,
+    seoDescription: depth.seoDescription,
+    keywords: depth.keywords,
+    intro: [...service.intro, ...depth.introExtra],
+    stack: depth.stack,
+    deliverables: depth.deliverables,
+    industryFit: depth.industryFit,
+    examples: depth.examples,
+    outcomeBars: depth.outcomeBars,
+    faqs: [...service.faqs, ...depth.faqsExtra],
+    technologies: Array.from(
+      new Set([
+        ...service.technologies,
+        ...depth.stack.flatMap((layer) => layer.tools),
+      ]),
+    ),
+  };
+});
 
 export function getService(slug: string): Service | undefined {
   return services.find((service) => service.slug === slug);

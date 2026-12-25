@@ -14,7 +14,7 @@ export function Footer() {
           <Logo />
           <p className="mt-4 max-w-xs text-sm leading-6 text-sand/75">
             IT company providing software development and IT
-            services in the Kingdom, across the region, and worldwide.
+            services locally, across the region, and worldwide.
             Consultations, quotations, and project enquiries are welcome.
           </p>
         </div>
@@ -70,7 +70,7 @@ export function Footer() {
           <div className="mt-4">
             <ContactDetails variant="footer" />
             <p className="mt-4 text-sm text-sand/75">
-              Serving clients in Saudi Arabia and worldwide
+              Serving clients locally and worldwide
             </p>
           </div>
         </div>

@@ -6,7 +6,7 @@ import { absoluteUrl } from "@/lib/site";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-12-22");
+  const lastModified = new Date("2026-12-25");
 
   const staticRoutes = [
     "/",

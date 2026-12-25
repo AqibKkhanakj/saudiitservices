@@ -2,12 +2,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getIndustry, industries } from "@/data/industries";
 import { getService } from "@/data/services";
-import { breadcrumbJsonLd, createMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, createMetadata, faqJsonLd } from "@/lib/seo";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PageHero } from "@/components/sections/PageHero";
 import { CtaBand } from "@/components/sections/CtaBand";
+import { FaqList } from "@/components/sections/FaqList";
 
 export const dynamicParams = false;
 
@@ -28,6 +29,7 @@ export async function generateMetadata({
     title: industry.seoTitle,
     description: industry.seoDescription,
     path: `/industries/${industry.slug}/`,
+    keywords: industry.keywords,
   });
 }
 
@@ -47,15 +49,18 @@ export default async function IndustryDetailPage({
   return (
     <>
       <JsonLd
-        data={breadcrumbJsonLd([
-          { name: "Home", path: "/" },
-          { name: "Industries", path: "/industries/" },
-          { name: industry.title, path: `/industries/${industry.slug}/` },
-        ])}
+        data={[
+          breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Industries", path: "/industries/" },
+            { name: industry.title, path: `/industries/${industry.slug}/` },
+          ]),
+          faqJsonLd(industry.faqs),
+        ]}
       />
       <PageHero
         eyebrow="Industry"
-        title={`${industry.title} IT solutions in Saudi Arabia`}
+        title={`${industry.title} IT solutions`}
         description={industry.summary}
         breadcrumbs={[
           { name: "Home", href: "/" },
@@ -96,7 +101,31 @@ export default async function IndustryDetailPage({
           </div>
         </Container>
       </section>
-      <section className="pb-16">
+      <section className="bg-sand/70 py-16">
+        <Container>
+          <SectionHeading
+            title="Example of output and benefit"
+            description="These examples describe typical operating situations. They are not claims about named client projects."
+          />
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            {industry.examples.map((example) => (
+              <article key={example.title} className="rounded-3xl border border-line bg-white p-6">
+                <h3 className="text-lg font-semibold text-navy">{example.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-muted">{example.context}</p>
+                <p className="mt-3 text-sm leading-6 text-muted">
+                  <span className="font-semibold text-navy">Output: </span>
+                  {example.output}
+                </p>
+                <p className="mt-2 text-sm leading-6 text-muted">
+                  <span className="font-semibold text-navy">Benefit: </span>
+                  {example.benefit}
+                </p>
+              </article>
+            ))}
+          </div>
+        </Container>
+      </section>
+      <section className="py-16">
         <Container>
           <SectionHeading title="Relevant services" />
           <div className="mt-8 grid gap-4 md:grid-cols-3">
@@ -113,6 +142,12 @@ export default async function IndustryDetailPage({
               ) : null,
             )}
           </div>
+        </Container>
+      </section>
+      <section className="pb-16">
+        <Container>
+          <SectionHeading title="Questions organisations often ask" />
+          <FaqList faqs={industry.faqs} />
         </Container>
       </section>
       <CtaBand title={`Discuss ${industry.title.toLowerCase()} systems for your organisation`} />

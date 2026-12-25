@@ -7,10 +7,15 @@ import { PageHero } from "@/components/sections/PageHero";
 import { CtaBand } from "@/components/sections/CtaBand";
 
 export const metadata = createMetadata({
-  title: "Industry IT Solutions in Saudi Arabia",
+  title: "Industry IT Solutions",
   description:
-    "IT and software solutions for retail, logistics, healthcare, hospitality, manufacturing, and professional services organisations in Saudi Arabia.",
+    "IT and software solutions for retail, logistics, healthcare, hospitality, manufacturing, construction, education, energy, finance, e-commerce, and other industries.",
   path: "/industries/",
+  keywords: [
+    "industry IT solutions",
+    "software by industry",
+    "IT solutions by industry",
+  ],
 });
 
 export default function IndustriesPage() {
@@ -24,8 +29,8 @@ export default function IndustriesPage() {
       />
       <PageHero
         eyebrow="Industries"
-        title="Technology work shaped by the way Saudi industries operate"
-        description="SMEs, startups, and enterprises share some needs, but retail, logistics, healthcare, hospitality, manufacturing, and professional services each have distinct workflows."
+        title="IT solutions shaped by the way each industry operates"
+        description="SMEs, startups, and enterprises share some needs, but retail, logistics, healthcare, hospitality, manufacturing, construction, education, energy services, finance, e-commerce, food and beverage, automotive, and professional services each have distinct workflows."
         breadcrumbs={[
           { name: "Home", href: "/" },
           { name: "Industries" },

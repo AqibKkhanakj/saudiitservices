@@ -39,7 +39,7 @@ export function createMetadata({
           url: "/og.png",
           width: 1200,
           height: 630,
-          alt: `${siteConfig.name} — IT services in Saudi Arabia`,
+          alt: `${siteConfig.name} — software development and IT services`,
         },
       ],
     },
@@ -49,18 +49,24 @@ export function createMetadata({
       description,
       images: ["/og.png"],
     },
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": ["Organization", "ProfessionalService"],
     name: siteConfig.name,
+    legalName: siteConfig.legalName,
     url: siteConfig.url,
     email: siteConfig.email,
     telephone: siteConfig.phones.map((phone) => phone.tel),
     logo: `${siteConfig.url}/logo.png`,
+    image: `${siteConfig.url}/og.png`,
     description: siteConfig.description,
     address: siteConfig.offices.map((office) => ({
       "@type": "PostalAddress",
@@ -74,6 +80,14 @@ export function organizationJsonLd() {
       "@type": "Place",
       name,
     })),
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: siteConfig.phones[0]?.tel,
+      email: siteConfig.email,
+      contactType: "sales",
+      areaServed: "SA",
+      availableLanguage: ["en"],
+    },
     knowsAbout: [
       "Web development",
       "Mobile app development",
@@ -82,8 +96,11 @@ export function organizationJsonLd() {
       "CRM",
       "Business process automation",
       "Business intelligence",
+      "Data platforms",
+      "API development",
       "Digital transformation",
       "IT consulting",
+      "IT project management",
     ],
   };
 }
@@ -139,5 +156,44 @@ export function serviceJsonLd(input: {
       name,
     })),
     serviceType: input.name,
+    audience: {
+      "@type": "BusinessAudience",
+      geographicArea: {
+        "@type": "Country",
+        name: "Saudi Arabia",
+      },
+    },
+  };
+}
+
+export function faqJsonLd(faqs: { question: string; answer: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+}
+
+export function itemListJsonLd(
+  name: string,
+  items: { name: string; path: string }[],
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      url: absoluteUrl(item.path),
+    })),
   };
 }

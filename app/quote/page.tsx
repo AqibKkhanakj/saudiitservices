@@ -5,9 +5,9 @@ import { PageHero } from "@/components/sections/PageHero";
 import { ContactForm } from "@/components/forms/ContactForm";
 
 export const metadata = createMetadata({
-  title: "Request a Quotation | Software and IT Services in Saudi Arabia",
+  title: "Request a Quotation | Software and IT Services",
   description:
-    "Request a quotation for web development, mobile apps, custom software, ERP, CRM, automation, or IT consulting in Saudi Arabia.",
+    "Request a quotation for web development, mobile apps, custom software, ERP, CRM, automation, or IT consulting.",
   path: "/quote/",
 });
 

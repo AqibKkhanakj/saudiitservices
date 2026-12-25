@@ -4,6 +4,7 @@ import { getRelatedServices, getService, services } from "@/data/services";
 import {
   breadcrumbJsonLd,
   createMetadata,
+  faqJsonLd,
   serviceJsonLd,
 } from "@/lib/seo";
 import { Button } from "@/components/ui/Button";
@@ -13,6 +14,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { PageHero } from "@/components/sections/PageHero";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { ServiceIcon } from "@/components/icons/ServiceIcon";
+import { StackDiagram } from "@/components/sections/StackDiagram";
+import { OutcomeChart } from "@/components/sections/OutcomeChart";
+import { FaqList } from "@/components/sections/FaqList";
 
 export const dynamicParams = false;
 
@@ -58,15 +62,16 @@ export default async function ServiceDetailPage({
             { name: service.title, path: `/services/${service.slug}/` },
           ]),
           serviceJsonLd({
-            name: service.title,
+            name: service.h1,
             description: service.seoDescription,
             path: `/services/${service.slug}/`,
           }),
+          faqJsonLd(service.faqs),
         ]}
       />
       <PageHero
         eyebrow="Service"
-        title={service.title}
+        title={service.h1}
         description={service.summary}
         breadcrumbs={[
           { name: "Home", href: "/" },
@@ -93,7 +98,11 @@ export default async function ServiceDetailPage({
             <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-sand text-navy">
               <ServiceIcon name={service.icon} />
             </span>
-            <h2 className="mt-4 font-display text-2xl text-navy">Technologies</h2>
+            <h2 className="mt-4 font-display text-2xl text-navy">Full technology stack</h2>
+            <p className="mt-2 text-sm leading-6 text-muted">
+              Tools are selected for the operating need, ownership model, and integration
+              landscape. The list below is the typical stack for this service.
+            </p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {service.technologies.map((item) => (
                 <li
@@ -108,13 +117,38 @@ export default async function ServiceDetailPage({
         </Container>
       </section>
 
+      <section className="bg-sand/70 py-16">
+        <Container>
+          <SectionHeading
+            eyebrow="How the service is built"
+            title={`${service.title} stack, tools, and architecture`}
+            description="Each layer has a job: the interface people use, the rules and data behind it, and the controls that keep the system supportable after launch."
+          />
+          <div className="mt-8">
+            <StackDiagram layers={service.stack} />
+          </div>
+        </Container>
+      </section>
+
       <InfoGrid title="Capabilities" items={service.capabilities} />
-      <InfoGrid title="Solutions" items={service.solutions} tone="sand" />
-      <InfoGrid title="Business benefits" items={service.benefits} />
+      <InfoGrid title="Solutions we deliver" items={service.solutions} tone="sand" />
+      <InfoGrid title="What the client receives" items={service.deliverables} />
+      <InfoGrid title="Business benefits" items={service.benefits} tone="sand" />
+
+      <section className="py-16">
+        <Container className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
+          <SectionHeading
+            eyebrow="Business outcomes"
+            title="What usually improves when the service is adopted well"
+            description="Organisations typically commission this work to reduce delay, re-entry, and blind spots. The chart shows illustrative operating pressure, not a promised percentage."
+          />
+          <OutcomeChart bars={service.outcomeBars} />
+        </Container>
+      </section>
 
       <section className="bg-navy py-16 text-white">
         <Container>
-          <SectionHeading light title="Development process" />
+          <SectionHeading light title="Delivery process" />
           <ol className="mt-10 grid gap-4 md:grid-cols-2">
             {service.process.map((step, index) => (
               <li key={step.title} className="rounded-3xl border border-white/10 bg-white/5 p-5">
@@ -128,18 +162,46 @@ export default async function ServiceDetailPage({
       </section>
 
       <InfoGrid title="Business use cases" items={service.useCases} tone="sand" />
+      <InfoGrid
+        title="Industries that use this service"
+        items={service.industryFit}
+      />
+
+      <section className="bg-sand/70 py-16">
+        <Container>
+          <SectionHeading
+            eyebrow="Worked examples"
+            title="Business examples of output and client benefit"
+            description="These examples describe typical situations and the kind of output a well-scoped engagement produces. They are not claims about named client projects."
+          />
+          <div className="mt-8 grid gap-4 lg:grid-cols-2">
+            {service.examples.map((example) => (
+              <article key={example.title} className="rounded-3xl border border-line bg-white p-6">
+                <h3 className="text-lg font-semibold text-navy">{example.title}</h3>
+                <dl className="mt-4 space-y-3 text-sm leading-6 text-muted">
+                  <div>
+                    <dt className="font-semibold text-navy">Situation</dt>
+                    <dd>{example.context}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-semibold text-navy">Output</dt>
+                    <dd>{example.output}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-semibold text-navy">Benefit</dt>
+                    <dd>{example.benefit}</dd>
+                  </div>
+                </dl>
+              </article>
+            ))}
+          </div>
+        </Container>
+      </section>
 
       <section className="py-16">
         <Container>
           <SectionHeading title="Questions organisations often ask" />
-          <div className="mt-8 space-y-4">
-            {service.faqs.map((faq) => (
-              <details key={faq.question} className="rounded-2xl border border-line bg-white p-5">
-                <summary className="cursor-pointer font-semibold text-navy">{faq.question}</summary>
-                <p className="mt-3 text-sm leading-6 text-muted">{faq.answer}</p>
-              </details>
-            ))}
-          </div>
+          <FaqList faqs={service.faqs} />
         </Container>
       </section>
 
@@ -160,7 +222,7 @@ export default async function ServiceDetailPage({
           </div>
         </Container>
       </section>
-      <CtaBand title={`Discuss ${service.shortTitle.toLowerCase()} for your organisation`} />
+      <CtaBand title={`Discuss ${service.shortTitle} for your organisation`} />
     </>
   );
 }

@@ -2,23 +2,28 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { services } from "@/data/services";
 import { industries } from "@/data/industries";
-import { createMetadata } from "@/lib/seo";
+import { createMetadata, faqJsonLd, itemListJsonLd } from "@/lib/seo";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceIcon } from "@/components/icons/ServiceIcon";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { homeFaqs } from "@/data/home-faqs";
+import { FaqList } from "@/components/sections/FaqList";
 
 export const metadata = createMetadata({
-  title: "IT Company in Saudi Arabia | Software Development & IT Consulting",
+  title: "Software Development & IT Consulting",
   description:
-    "Earthscape Saudia IT Solutions is an IT company in Saudi Arabia providing software development, web and mobile apps, ERP, CRM, automation, analytics, and digital transformation consulting.",
+    "Earthscape Saudia IT Solutions provides software development, web and mobile apps, ERP, CRM, automation, analytics, and digital transformation consulting for organisations locally and worldwide.",
   path: "/",
   keywords: [
     "IT company in Saudi Arabia",
-    "software development company in Saudi Arabia",
-    "IT consulting company in Saudi Arabia",
+    "software development company",
+    "IT consulting company",
+    "IT services company",
+    "digital transformation company",
   ],
 });
 
@@ -32,6 +37,18 @@ const outcomes = [
 export default function HomePage() {
   return (
     <>
+      <JsonLd
+        data={[
+          faqJsonLd(homeFaqs),
+          itemListJsonLd(
+            "IT services",
+            services.map((service) => ({
+              name: service.title,
+              path: `/services/${service.slug}/`,
+            })),
+          ),
+        ]}
+      />
       <section className="relative overflow-hidden bg-navy text-white">
         <div className="pattern-grid absolute inset-0 opacity-70" />
         <div className="absolute -right-24 top-10 h-72 w-72 rounded-full bg-gold/10 blur-3xl" />
@@ -48,7 +65,7 @@ export default function HomePage() {
               Earthscape Saudia IT Solutions helps SMEs, startups, and enterprises design,
               build, and improve the systems behind growth: websites, mobile
               apps, custom software, ERP, CRM, automation, data platforms, and
-              IT consulting. We serve organisations in Saudi Arabia, across the
+              IT consulting. We work with organisations locally, across the
               region, and worldwide.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -80,8 +97,8 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Services"
-            title="IT services built around commercial outcomes"
-            description="Each service has a dedicated page covering capabilities, process, technologies, and practical business use cases."
+            title="IT services, explained in full"
+            description="Each service page covers the stack, tools, delivery process, outputs, business benefits, industry use, and worked examples so buyers can evaluate the work before a consultation."
           />
           <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {services.map((service) => (
@@ -110,14 +127,14 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Where we work"
             title="IT company with regional focus and worldwide reach"
-            description="We are registered in Saudi Arabia and focused on the region. As an IT company, we also deliver software and consulting for clients in the Kingdom and internationally."
+            description="We are a Saudi-registered IT company with offices in Riyadh and Al Khobar. Our primary focus is the region, and we also deliver software and consulting internationally."
           />
           <div className="grid gap-4 sm:grid-cols-2">
             {[
-              ["Saudi-registered", "A company registered in Saudi Arabia, delivering IT and software services from the Kingdom."],
-              ["Regional focus", "Our primary commercial focus is Saudi Arabia and the wider region."],
-              ["In-country delivery", "We support organisations operating in Saudi Arabia with software, systems, and consulting."],
-              ["Worldwide services", "The same delivery approach is available to clients outside the Kingdom."],
+              ["Saudi-registered", "A company registered in Saudi Arabia, with a head office in Riyadh and an operations office in Al Khobar."],
+              ["Regional focus", "Our primary commercial focus is the local market and the wider region."],
+              ["In-country delivery", "We support organisations with software, systems, and consulting from our Riyadh and Al Khobar offices."],
+              ["Worldwide services", "The same delivery approach is available to clients outside the region."],
             ].map(([title, text]) => (
               <div key={title} className="rounded-2xl border border-line bg-white p-5">
                 <h3 className="font-semibold text-navy">{title}</h3>
@@ -132,8 +149,8 @@ export default function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Industries"
-            title="Industry context for SMEs, startups, and enterprises"
-            description="Retail, logistics, healthcare, hospitality, manufacturing, and professional services each have distinct operating pressures. The website treats those differences seriously."
+            title="IT solutions for major industries"
+            description="Retail, logistics, healthcare, hospitality, manufacturing, construction, education, energy services, finance, e-commerce, food and beverage, automotive, and professional services each have distinct operating pressures."
           />
           <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {industries.map((industry) => (
@@ -172,6 +189,17 @@ export default function HomePage() {
               </li>
             ))}
           </ol>
+        </Container>
+      </section>
+
+      <section className="py-20">
+        <Container>
+          <SectionHeading
+            eyebrow="FAQ"
+            title="IT services questions"
+            description="Clear answers on scope, market coverage, and how an engagement starts."
+          />
+          <FaqList faqs={homeFaqs} />
         </Container>
       </section>
 

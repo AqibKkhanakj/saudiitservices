@@ -6,9 +6,9 @@ import { PageHero } from "@/components/sections/PageHero";
 import { CtaBand } from "@/components/sections/CtaBand";
 
 export const metadata = createMetadata({
-  title: "About Earthscape Saudia IT Solutions | Software and IT Consulting in KSA",
+  title: "About",
   description:
-    "Learn how Earthscape Saudia IT Solutions, an IT company, approaches software development, IT consulting, and digital transformation for organisations in Saudi Arabia and worldwide.",
+    "Learn how Earthscape Saudia IT Solutions approaches software development, IT consulting, and digital transformation for organisations locally and worldwide.",
   path: "/about/",
 });
 
@@ -24,7 +24,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About"
         title="An IT services partner focused on useful systems, not inflated claims"
-        description="Earthscape Saudia IT Solutions is anIT company. We design and deliver software, systems, and consulting for organisations in Saudi Arabia, across the region, and worldwide. Published information stays limited to what can be stated accurately."
+        description="Earthscape Saudia IT Solutions is an IT company. We design and deliver software, systems, and consulting for organisations locally, across the region, and worldwide. Published information stays limited to what can be stated accurately."
         breadcrumbs={[
           { name: "Home", href: "/" },
           { name: "About" },
@@ -71,7 +71,7 @@ export default function AboutPage() {
         <Container>
           <SectionHeading
             title="Who this website is for"
-            description="The primary audience is decision-makers in SMEs, startups, and enterprises who need a capable IT partner for software, systems, or transformation work in Saudi Arabia, the region, or internationally."
+            description="The primary audience is decision-makers in SMEs, startups, and enterprises who need a capable IT partner for software, systems, or transformation work locally, in the region, or internationally."
           />
         </Container>
       </section>

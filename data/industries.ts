@@ -24,7 +24,7 @@ export const industries: Industry[] = [
     title: "Retail",
     summary:
       "Digital channels, inventory visibility, and customer systems for retailers operating in stores and online.",
-    seoTitle: "IT Solutions for Retail Businesses",
+    seoTitle: "IT Solutions for Retail Businesses in Saudi Arabia",
     seoDescription:
       "Retail IT solutions: e-commerce websites, CRM, inventory integration, and analytics for stores, catalogues, and omnichannel operations.",
     keywords: [
@@ -100,7 +100,7 @@ export const industries: Industry[] = [
     title: "Logistics",
     summary:
       "Operational software, tracking, and integration for logistics and supply-chain teams.",
-    seoTitle: "IT Solutions for Logistics Companies",
+    seoTitle: "IT Solutions for Logistics Companies in Saudi Arabia",
     seoDescription:
       "Logistics software: operations platforms, driver apps, proof of delivery, and ERP integration for transport and supply-chain companies.",
     keywords: [
@@ -176,7 +176,7 @@ export const industries: Industry[] = [
     title: "Healthcare",
     summary:
       "Administrative, scheduling, and reporting systems for clinics and healthcare groups.",
-    seoTitle: "IT Solutions for Healthcare Organisations",
+    seoTitle: "IT Solutions for Healthcare Organisations in Saudi Arabia",
     seoDescription:
       "Healthcare IT solutions for scheduling, patient communication, operations, and reporting. Administrative software for clinics and healthcare groups.",
     keywords: [
@@ -251,7 +251,7 @@ export const industries: Industry[] = [
     title: "Hospitality",
     summary:
       "Guest-facing and operations technology for hotels, serviced stays, and hospitality groups, including peak-demand periods.",
-    seoTitle: "IT Solutions for Hospitality Businesses",
+    seoTitle: "IT Solutions for Hospitality Businesses in Saudi Arabia",
     seoDescription:
       "Hospitality software: booking websites, guest apps, and operations systems for hotels and hospitality groups.",
     keywords: [
@@ -327,7 +327,7 @@ export const industries: Industry[] = [
     title: "Manufacturing",
     summary:
       "ERP support, operational visibility, and data platforms for manufacturers and industrial suppliers.",
-    seoTitle: "IT Solutions for Manufacturing Companies",
+    seoTitle: "IT Solutions for Manufacturing Companies in Saudi Arabia",
     seoDescription:
       "Manufacturing IT solutions, including ERP, production visibility, integration, and analytics for industrial companies.",
     keywords: [
@@ -401,7 +401,7 @@ export const industries: Industry[] = [
     title: "Professional Services",
     summary:
       "CRM, project, and knowledge systems for consulting, legal, engineering, and other professional firms.",
-    seoTitle: "IT Solutions for Professional Services Firms",
+    seoTitle: "IT Solutions for Professional Services Firms in Saudi Arabia",
     seoDescription:
       "CRM, project systems, client portals, and websites for professional services firms, including consultancies and B2B practices.",
     keywords: [
@@ -477,7 +477,7 @@ export const industries: Industry[] = [
     title: "Construction and Real Estate",
     summary:
       "Project, sales, and document systems for contractors, developers, and real-estate operators.",
-    seoTitle: "IT Solutions for Construction and Real Estate",
+    seoTitle: "IT Solutions for Construction and Real Estate in Saudi Arabia",
     seoDescription:
       "Construction and real estate IT solutions: project tracking, CRM, document control, and reporting for contractors and developers.",
     keywords: [
@@ -550,7 +550,7 @@ export const industries: Industry[] = [
     title: "Education",
     summary:
       "Enrolment, communication, and administration systems for schools, training providers, and education groups.",
-    seoTitle: "IT Solutions for Education Organisations",
+    seoTitle: "IT Solutions for Education Organisations in Saudi Arabia",
     seoDescription:
       "Education IT solutions: enrolment websites, student communication, administration workflows, and reporting for schools and training providers.",
     keywords: [
@@ -622,7 +622,7 @@ export const industries: Industry[] = [
     title: "Energy and Utilities",
     summary:
       "Operational, asset, and reporting systems for energy services, facilities, and industrial support organisations.",
-    seoTitle: "IT Solutions for Energy and Utilities Organisations",
+    seoTitle: "IT Solutions for Energy and Utilities Organisations in Saudi Arabia",
     seoDescription:
       "IT solutions for energy services and utilities support companies: field operations, asset records, integration, and management reporting.",
     keywords: [
@@ -694,7 +694,7 @@ export const industries: Industry[] = [
     title: "Financial Services",
     summary:
       "Client, workflow, and reporting systems for financial firms that need control, auditability, and reliable data.",
-    seoTitle: "IT Solutions for Financial Services Firms",
+    seoTitle: "IT Solutions for Financial Services Firms in Saudi Arabia",
     seoDescription:
       "IT solutions for financial services firms: client portals, workflow automation, CRM, integration, and governed reporting.",
     keywords: [
@@ -766,7 +766,7 @@ export const industries: Industry[] = [
     title: "E-commerce",
     summary:
       "Storefronts, catalogues, order operations, and integrations for online sellers.",
-    seoTitle: "E-commerce Development and IT Solutions",
+    seoTitle: "E-commerce Development and IT Solutions in Saudi Arabia",
     seoDescription:
       "E-commerce development: online stores, catalogues, payment and inventory integration, CRM, and analytics for digital sellers.",
     keywords: [
@@ -838,7 +838,7 @@ export const industries: Industry[] = [
     title: "Food and Beverage",
     summary:
       "Ordering, branch operations, and inventory visibility for restaurants, cafes, and food businesses.",
-    seoTitle: "IT Solutions for Food and Beverage Businesses",
+    seoTitle: "IT Solutions for Food and Beverage Businesses in Saudi Arabia",
     seoDescription:
       "Food and beverage IT solutions: ordering websites and apps, branch operations, inventory visibility, and reporting.",
     keywords: [
@@ -911,7 +911,7 @@ export const industries: Industry[] = [
     title: "Automotive",
     summary:
       "Sales, service, and parts systems for dealers, workshops, and automotive service networks.",
-    seoTitle: "IT Solutions for Automotive Businesses",
+    seoTitle: "IT Solutions for Automotive Businesses in Saudi Arabia",
     seoDescription:
       "Automotive IT solutions: dealer websites, service booking, workshop workflows, CRM, and parts visibility.",
     keywords: [

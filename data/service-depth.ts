@@ -2,10 +2,10 @@ import type { ServiceDepth } from "@/data/services";
 
 export const serviceDepth: Record<string, ServiceDepth> = {
   "web-development": {
-    h1: "Web development for websites, portals, and web applications",
-    seoTitle: "Web Development Company | Corporate Websites & Portals",
+    h1: "Web development company in Saudi Arabia",
+    seoTitle: "Web Development Company in Saudi Arabia",
     seoDescription:
-      "Web development company for corporate websites, customer portals, e-commerce catalogues, and web applications. SEO-ready, mobile-first, and Arabic-ready builds.",
+      "Web development company in Riyadh and Al Khobar, Saudi Arabia. Corporate websites, portals, e-commerce catalogues, and web applications in English and Arabic.",
     keywords: [
       "web development company",
       "website development company",
@@ -128,10 +128,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "mobile-app-development": {
-    h1: "Mobile app development for iOS and Android",
-    seoTitle: "Mobile App Development Company | iOS & Android",
+    h1: "Mobile app development in Saudi Arabia for iOS and Android",
+    seoTitle: "Mobile App Development Company in Saudi Arabia",
     seoDescription:
-      "iOS and Android app development company. Customer apps, field-service apps, and enterprise mobility with backend, admin, and store-release support.",
+      "iOS and Android app development in Saudi Arabia. Customer apps, field-service apps, and enterprise mobility with backend, admin, and store-release support.",
     keywords: [
       "mobile app development company",
       "iOS app development",
@@ -253,10 +253,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "custom-software-development": {
-    h1: "Custom software development for real operating processes",
-    seoTitle: "Custom Software Development Company",
+    h1: "Custom software development in Saudi Arabia",
+    seoTitle: "Custom Software Development in Saudi Arabia",
     seoDescription:
-      "Custom software development for workflow systems, internal platforms, and business applications that packaged tools cannot support.",
+      "Custom software development in Riyadh and Al Khobar, Saudi Arabia: workflow systems, internal platforms, and applications that packaged tools cannot support.",
     keywords: [
       "custom software development company",
       "bespoke software development",
@@ -377,10 +377,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "business-process-automation": {
-    h1: "Business process automation for approvals and hand-offs",
-    seoTitle: "Business Process Automation Company | RPA & Workflows",
+    h1: "Business process automation in Saudi Arabia",
+    seoTitle: "Business Process Automation in Saudi Arabia",
     seoDescription:
-      "Business process automation: workflow systems, approvals, notifications, and RPA where it is reliable. Reduce manual re-entry across operations, finance, and service teams.",
+      "Business process automation in Saudi Arabia: workflow systems, approvals, notifications, and RPA. Reduce manual re-entry across operations and finance.",
     keywords: [
       "business process automation",
       "workflow automation company",
@@ -501,10 +501,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "crm-development": {
-    h1: "CRM development for sales and customer service",
-    seoTitle: "CRM Development Company | Sales & Service CRM",
+    h1: "CRM development in Saudi Arabia for sales and service",
+    seoTitle: "CRM Development Company in Saudi Arabia",
     seoDescription:
-      "CRM development and implementation. Custom or platform CRM for lead management, sales follow-up, customer service, and reporting.",
+      "CRM development and implementation in Saudi Arabia. Custom or platform CRM for lead management, sales follow-up, customer service, and reporting.",
     keywords: [
       "CRM development company",
       "CRM implementation",
@@ -625,10 +625,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "erp-solutions": {
-    h1: "ERP solutions, implementation support, and integration",
-    seoTitle: "ERP Solutions Company | Implementation & Integration",
+    h1: "ERP solutions in Saudi Arabia: implementation and integration",
+    seoTitle: "ERP Solutions & Implementation in Saudi Arabia",
     seoDescription:
-      "ERP solutions: selection support, implementation, custom modules, data migration, and integration for finance, inventory, procurement, and operations.",
+      "ERP solutions in Saudi Arabia: selection, implementation support, custom modules, data migration, and integration for finance, inventory, and operations.",
     keywords: [
       "ERP solutions",
       "ERP implementation company",
@@ -749,10 +749,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "business-intelligence": {
-    h1: "Business intelligence and data analytics",
-    seoTitle: "Business Intelligence Company | Power BI & Dashboards",
+    h1: "Business intelligence and data analytics in Saudi Arabia",
+    seoTitle: "Power BI & Business Intelligence in Saudi Arabia",
     seoDescription:
-      "Business intelligence and data analytics. Power BI dashboards, KPI reporting, and decision support for leadership, finance, and operations teams.",
+      "Business intelligence in Saudi Arabia. Power BI dashboards, KPI reporting, and data analytics for leadership, finance, and operations teams.",
     keywords: [
       "business intelligence company",
       "Power BI consulting",
@@ -868,10 +868,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "data-platform-development": {
-    h1: "Data platform development for reporting and applications",
-    seoTitle: "Data Platform Development Company | Warehouses & Pipelines",
+    h1: "Data platform development in Saudi Arabia",
+    seoTitle: "Data Platform & Warehouse Development in Saudi Arabia",
     seoDescription:
-      "Data platform development: warehouses, pipelines, data quality, and governed access for analytics, applications, and operational reporting.",
+      "Data platform development in Saudi Arabia: warehouses, pipelines, data quality, and governed access for analytics, applications, and reporting.",
     keywords: [
       "data platform development",
       "data warehouse company",
@@ -987,10 +987,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "it-business-analysis": {
-    h1: "IT business analysis for clearer technology projects",
-    seoTitle: "IT Business Analyst Services | Requirements & Process",
+    h1: "IT business analysis services in Saudi Arabia",
+    seoTitle: "IT Business Analysis Services in Saudi Arabia",
     seoDescription:
-      "IT business analysis: discovery, process mapping, requirements, and delivery priorities for software, ERP, CRM, and digital transformation projects.",
+      "IT business analysis in Saudi Arabia: process mapping, requirements, and delivery priorities for software, ERP, CRM, and digital transformation projects.",
     keywords: [
       "IT business analysis",
       "business analyst services",
@@ -1106,10 +1106,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "it-project-management": {
-    h1: "IT project management for software and digital programmes",
-    seoTitle: "IT Project Management Company | Software Delivery",
+    h1: "IT project management in Saudi Arabia",
+    seoTitle: "IT Project Management in Saudi Arabia",
     seoDescription:
-      "IT project management for software, ERP, infrastructure, and digital programmes. Scope, vendors, risk, testing, and go-live control.",
+      "IT project management in Saudi Arabia for software, ERP, and digital programmes. Scope, vendors, risk, testing, and go-live control.",
     keywords: [
       "IT project management",
       "software project manager",
@@ -1225,10 +1225,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "product-management": {
-    h1: "Product management for digital services and software",
-    seoTitle: "Product Management Services | Digital Products",
+    h1: "Digital product management in Saudi Arabia",
+    seoTitle: "Digital Product Management in Saudi Arabia",
     seoDescription:
-      "Product management for digital services and software: discovery, roadmaps, release priorities, and outcome measurement for apps, portals, and platforms.",
+      "Product management in Saudi Arabia for apps, portals, and platforms: discovery, roadmaps, release priorities, and outcome measurement.",
     keywords: [
       "product management services",
       "digital product manager",
@@ -1344,10 +1344,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "api-development-integration": {
-    h1: "API development and system integration",
-    seoTitle: "API Development & System Integration Company",
+    h1: "API development and system integration in Saudi Arabia",
+    seoTitle: "API Development & System Integration in Saudi Arabia",
     seoDescription:
-      "API development and system integration. Connect websites, apps, ERP, CRM, payments, and operational systems without manual re-entry.",
+      "API development and system integration in Saudi Arabia. Connect websites, apps, ERP, CRM, payments, and operational systems without manual re-entry.",
     keywords: [
       "API development company",
       "system integration services",
@@ -1468,10 +1468,10 @@ export const serviceDepth: Record<string, ServiceDepth> = {
     ],
   },
   "digital-transformation-consulting": {
-    h1: "Digital transformation and IT consulting",
-    seoTitle: "Digital Transformation Consulting Company",
+    h1: "Digital transformation and IT consulting in Saudi Arabia",
+    seoTitle: "Digital Transformation & IT Consulting in Saudi Arabia",
     seoDescription:
-      "Digital transformation and IT consulting. Practical roadmaps, architecture, vendor evaluation, and delivery support aligned with operating goals and Vision 2030 context.",
+      "Digital transformation and IT consulting in Riyadh and Al Khobar, Saudi Arabia. Practical roadmaps, vendor evaluation, and delivery support aligned with Vision 2030.",
     keywords: [
       "digital transformation company",
       "IT consulting company",

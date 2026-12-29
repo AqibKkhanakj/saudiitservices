@@ -1,0 +1,26 @@
+import { createArMetadata } from "@/lib/seo-ar";
+import { siteConfig } from "@/lib/site";
+import { assetPath } from "@/lib/asset";
+import { ArActions } from "@/components/ar/ArBlocks";
+import { PageHero } from "@/components/sections/PageHero";
+import { Container } from "@/components/ui/Container";
+
+export const metadata = createArMetadata(
+  "تواصل معنا واطلب استشارة تقنية",
+  "تواصل معنا في الرياض أو الخبر لطلب استشارة أو عرض سعر لموقع أو تطبيق أو نظام لشركتك.",
+  "/contact/",
+);
+
+export default function Page() {
+  return (
+    <>
+      <PageHero title="تواصل معنا" description="أرسل لنا احتياجك عبر واتساب أو الهاتف أو البريد الإلكتروني." breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "تواصل معنا" }]}>
+        <ArActions />
+      </PageHero>
+      <Container className="space-y-4 py-14 leading-8 text-muted">
+        <p>البريد الإلكتروني: <a className="font-semibold text-navy" href={`mailto:${siteConfig.email}`}><bdi>{siteConfig.email}</bdi></a></p>
+        <p><a className="font-semibold text-navy underline" href={assetPath("/quote/")}>نموذج طلب عرض السعر (بالإنجليزية)</a></p>
+      </Container>
+    </>
+  );
+}

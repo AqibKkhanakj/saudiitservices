@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { articlesEn } from "@/data/articles";
 import { getRelatedServices, getService, services } from "@/data/services";
 import {
   breadcrumbJsonLd,
@@ -51,6 +52,7 @@ export default async function ServiceDetailPage({
   if (!service) notFound();
 
   const related = getRelatedServices(service);
+  const guides = articlesEn.filter((a) => a.service.slug === service.slug);
 
   return (
     <>
@@ -204,6 +206,23 @@ export default async function ServiceDetailPage({
           <FaqList faqs={service.faqs} />
         </Container>
       </section>
+
+      {guides.length > 0 && (
+        <section className="pb-16">
+          <Container>
+            <SectionHeading title="Read our guide" />
+            <ul className="mt-6 space-y-3">
+              {guides.map((a) => (
+                <li key={a.slug}>
+                  <Link href={`/blog/${a.slug}/`} className="font-semibold text-navy underline">
+                    {a.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
+      )}
 
       <section className="pb-16">
         <Container>

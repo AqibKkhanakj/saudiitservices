@@ -9,9 +9,9 @@ import { PageHero } from "@/components/sections/PageHero";
 import { CtaBand } from "@/components/sections/CtaBand";
 
 export const metadata = createMetadata({
-  title: "IT Services | Software, ERP, CRM & Consulting",
+  title: "IT Services in Saudi Arabia | Software, ERP & CRM",
   description:
-    "Explore IT services: web and mobile development, custom software, ERP, CRM, automation, business intelligence, and digital transformation consulting.",
+    "Explore IT services in Saudi Arabia: web and mobile development, custom software, ERP, CRM, automation, business intelligence, and digital transformation consulting.",
   path: "/services/",
   keywords: [
     "IT services",

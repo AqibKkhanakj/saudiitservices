@@ -18,6 +18,15 @@ export default function Page() {
         <ArActions />
       </PageHero>
       <Container className="space-y-4 py-14 leading-8 text-muted">
+        <p>
+          الهاتف:{" "}
+          {siteConfig.phones.map((phone, index) => (
+            <span key={phone.tel}>
+              {index > 0 ? " / " : null}
+              <a className="font-semibold text-navy" href={`tel:${phone.tel}`}><bdi dir="ltr">{phone.display}</bdi></a>
+            </span>
+          ))}
+        </p>
         <p>البريد الإلكتروني: <a className="font-semibold text-navy" href={`mailto:${siteConfig.email}`}><bdi>{siteConfig.email}</bdi></a></p>
         <p><a className="font-semibold text-navy underline" href={assetPath("/quote/")}>نموذج طلب عرض السعر (بالإنجليزية)</a></p>
       </Container>

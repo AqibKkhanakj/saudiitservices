@@ -2,11 +2,12 @@ import type { Article } from "@/data/articles";
 import { Container } from "@/components/ui/Container";
 import { FaqList } from "@/components/sections/FaqList";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { assetPath } from "@/lib/asset";
 import { faqJsonLd } from "@/lib/seo";
 import { absoluteUrl, siteConfig } from "@/lib/site";
 
 export function ArticleBody({ article, path, lang }: { article: Article; path: string; lang: "en" | "ar" }) {
-  const label = lang === "ar" ? { faq: "أسئلة شائعة", source: "المصدر" } : { faq: "Common questions", source: "Source" };
+  const label = lang === "ar" ? { faq: "أسئلة شائعة", source: "المصادر", updated: "آخر تحديث: 29 ديسمبر 2026" } : { faq: "Common questions", source: "Sources", updated: "Last updated: 29 December 2026" };
   return (
     <>
       <JsonLd
@@ -28,6 +29,7 @@ export function ArticleBody({ article, path, lang }: { article: Article; path: s
         ]}
       />
       <Container className="max-w-3xl py-14">
+        <p className="mb-10 text-sm text-muted">{label.updated}</p>
         {article.sections.map((section) => (
           <section key={section.heading} className="mb-12">
             <h2 className="font-display text-3xl text-navy">{section.heading}</h2>
@@ -60,9 +62,17 @@ export function ArticleBody({ article, path, lang }: { article: Article; path: s
         ))}
         <h2 className="font-display text-3xl text-navy">{label.faq}</h2>
         <FaqList faqs={article.faqs} />
-        <p className="mt-10 text-sm text-muted">
-          {label.source}: <a href={article.source.href} rel="nofollow noopener" className="underline">{article.source.label}</a>
+        <p className="mt-10">
+          <a href={assetPath(`${lang === "ar" ? "/ar" : ""}/services/${article.service.slug}/`)} className="font-semibold text-navy underline">{article.service.label}</a>
         </p>
+        <div className="mt-10 border-t border-line pt-6 text-sm text-muted">
+          <p className="font-semibold">{label.source}</p>
+          <ul className="mt-2 space-y-1">
+            {article.sources.map((source) => (
+              <li key={source.href}><a href={source.href} rel="noopener" className="underline">{source.label}</a></li>
+            ))}
+          </ul>
+        </div>
       </Container>
     </>
   );

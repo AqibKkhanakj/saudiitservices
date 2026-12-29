@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Container";
 const nav = [
   ["/ar/", "الرئيسية"],
   ["/ar/services/", "الخدمات"],
+  ["/ar/projects/", "أعمالنا"],
   ["/ar/blog/", "المقالات"],
   ["/ar/contact/", "تواصل معنا"],
 ];
@@ -22,7 +23,7 @@ export function ArHeader({ pathname }: { pathname: string }) {
         <a href={assetPath(english)} lang="en" hrefLang="en" className="rounded-full border border-white/15 px-4 py-2 text-sm font-medium text-white sm:order-last">
           English
         </a>
-        <nav aria-label="القائمة الرئيسية" className="flex w-full gap-6 sm:w-auto">
+        <nav aria-label="القائمة الرئيسية" className="flex w-full flex-wrap gap-x-5 sm:w-auto">
           {nav.map(([href, label]) => (
             <a key={href} href={assetPath(href)} className="py-2 text-sm font-medium text-sand hover:text-white">{label}</a>
           ))}

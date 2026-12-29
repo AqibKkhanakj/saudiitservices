@@ -13,6 +13,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about/",
     "/services/",
     "/industries/",
+    "/blog/",
+    "/blog/website-cost-saudi-arabia/",
     "/contact/",
     "/quote/",
     "/privacy/",

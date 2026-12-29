@@ -1,4 +1,6 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
+import { articlesAr } from "@/data/articles";
 import { arServices, arSteps, getArService } from "@/data/ar";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { createArMetadata } from "@/lib/seo-ar";
@@ -22,6 +24,7 @@ export default async function Page({ params }: Props) {
   const s = getArService((await params).slug);
   if (!s) notFound();
   const path = `/ar/services/${s.slug}/`;
+  const guides = articlesAr.filter((a) => a.service.slug === s.slug);
   return (
     <>
       <JsonLd
@@ -43,6 +46,22 @@ export default async function Page({ params }: Props) {
           <FaqList faqs={s.faqs} />
         </Container>
       </section>
+      {guides.length > 0 && (
+        <section className="pb-16">
+          <Container>
+            <h2 className="text-3xl text-navy">اقرأ دليلنا</h2>
+            <ul className="mt-6 space-y-3">
+              {guides.map((a) => (
+                <li key={a.slug}>
+                  <Link href={`/ar/blog/${a.slug}/`} className="font-semibold text-navy underline">
+                    {a.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
+      )}
       <ArCta />
     </>
   );

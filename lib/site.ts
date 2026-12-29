@@ -5,11 +5,14 @@ export const siteConfig = {
   tagline: "Software development and IT services",
   description:
     "Earthscape Saudia IT Solutions is a Saudi-registered IT company providing web development, mobile apps, custom software, ERP, CRM, automation, analytics, API integration, and digital transformation consulting for organisations locally, across the region, and worldwide.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://earthscapesaudiaitsolutions.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://earthscapesitsolutions.com",
   locale: "en_SA",
   language: "en",
-  email: "info@earthscapesaudiaitsolutions.com",
-  phones: [{ display: "+966 56 853 2603", tel: "+966568532603" }],
+  email: "info@earthscapesurvey.com",
+  phones: [
+    { display: "+966 56 853 2603", tel: "+966568532603" },
+    { display: "+966 55 679 8661", tel: "+966556798661" },
+  ],
   offices: [
     {
       name: "Head Office – Riyadh",

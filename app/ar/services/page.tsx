@@ -1,0 +1,21 @@
+import { createArMetadata } from "@/lib/seo-ar";
+import { ArCta } from "@/components/ar/ArBlocks";
+import { ArServiceGrid } from "@/components/ar/ArServiceGrid";
+import { PageHero } from "@/components/sections/PageHero";
+import { Container } from "@/components/ui/Container";
+
+export const metadata = createArMetadata(
+  "خدمات تقنية المعلومات للشركات",
+  "جميع خدماتنا التقنية للشركات في السعودية: المواقع والتطبيقات والبرمجيات وERP وCRM والأتمتة والبيانات والاستشارات.",
+  "/services/",
+);
+
+export default function Page() {
+  return (
+    <>
+      <PageHero title="خدمات تقنية المعلومات للشركات" description="اختر الخدمة لمعرفة ما تشمله وكيف يبدأ العمل." breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "الخدمات" }]} />
+      <section className="pb-16"><Container><h2 className="sr-only">قائمة الخدمات</h2><ArServiceGrid /></Container></section>
+      <ArCta />
+    </>
+  );
+}

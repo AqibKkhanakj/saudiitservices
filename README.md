@@ -1,6 +1,6 @@
 # Earthscape Saudia IT Solutions
 
-Marketing website for Earthscape Saudia IT Solutions (`earthscapesaudiaitsolutions.com`): a Saudi-registered IT and software development company with a regional focus, providing services in Saudi Arabia and worldwide. The head office is in Riyadh, and the Eastern Province operations office is in Al Khobar.
+Marketing website for Earthscape Saudia IT Solutions (`earthscapesitsolutions.com`): a Saudi-registered IT and software development company with a regional focus, providing services in Saudi Arabia and worldwide. The head office is in Riyadh, and the Eastern Province operations office is in Al Khobar.
 
 This project is a static Next.js site. It does not require a dedicated backend, database, or paid hosting. After review, it is intended for Cloudflare Pages.
 
@@ -42,7 +42,7 @@ The production files are written to `out/`. Preview them with any static file se
 
 ## Content notes
 
-The site currently publishes in English. Layout, fonts, and locale helpers are prepared for Arabic and RTL. Arabic pages and hreflang pairs should be added when translated content is ready.
+The site publishes in English, with Arabic home, services, and contact pages under `/ar/`. Arabic copy lives in `data/ar.ts`; `scripts/arabic-postbuild.mjs` sets `lang`/`dir`, hreflang pairs, and sitemap entries after the build.
 
 Published offices are the Riyadh head office and the Al Khobar operations office. Do not add certifications, client logos, testimonials, or project claims. Location-specific city pages are not part of this website.
 

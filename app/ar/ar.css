@@ -1,0 +1,5 @@
+/* Letter-spacing breaks joined Arabic letters, so it is reset here. */
+.ar-page,
+.ar-page * { letter-spacing: 0 !important; }
+.ar-page,
+.ar-page :is(h1, h2, h3, .font-display) { font-family: var(--font-arabic), Tahoma, sans-serif; }

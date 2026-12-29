@@ -1,5 +1,7 @@
 import Link from "next/link";
+import { EnglishOnly } from "@/components/ar/EnglishOnly";
 import { services } from "@/data/services";
+import { assetPath } from "@/lib/asset";
 import { footerNav } from "@/data/navigation";
 import { siteConfig } from "@/lib/site";
 import { Container } from "@/components/ui/Container";
@@ -8,7 +10,7 @@ import { Logo } from "@/components/layout/Logo";
 
 export function Footer() {
   return (
-    <footer className="mt-auto bg-navy text-sand">
+    <EnglishOnly><footer className="mt-auto bg-navy text-sand">
       <Container className="grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-[1fr_0.85fr_0.75fr_1.4fr]">
         <div className="lg:col-span-1">
           <Logo />
@@ -78,9 +80,9 @@ export function Footer() {
       <div className="border-t border-white/10">
         <Container className="flex flex-col gap-2 py-5 text-xs text-sand/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
-          <p>English. Arabic and right-to-left layouts are ready to be added.</p>
+          <p><a href={assetPath("/ar/")} lang="ar" hrefLang="ar" className="hover:text-white">الموقع بالعربية</a></p>
         </Container>
       </div>
-    </footer>
+    </footer></EnglishOnly>
   );
 }

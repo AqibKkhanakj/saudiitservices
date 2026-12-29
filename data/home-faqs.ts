@@ -15,9 +15,9 @@ export const homeFaqs = [
       "Use packaged software when the process is standard. Commission custom software or integration when approvals, commercial rules, or multi-system operations do not fit configuration without costly workarounds.",
   },
   {
-    question: "Can you support Arabic websites and apps later?",
+    question: "Can you build websites and apps in Arabic?",
     answer:
-      "Yes. Layout, typography, and routing are prepared so Arabic and right-to-left content can be added without rebuilding the product.",
+      "Yes. We plan layout, typography, and routing for Arabic and right-to-left content alongside English, either from launch or as a later phase.",
   },
   {
     question: "How does an engagement start?",

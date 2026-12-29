@@ -53,13 +53,13 @@ export default function HomePage() {
       <section className="relative overflow-hidden bg-navy text-white">
         <div className="pattern-grid absolute inset-0 opacity-70" />
         <div className="absolute -right-24 top-10 h-72 w-72 rounded-full bg-gold/10 blur-3xl" />
-        <Container className="relative grid gap-12 py-20 lg:grid-cols-[1.15fr_0.85fr] lg:py-28">
+        <Container className="relative grid items-center gap-12 pt-6 pb-16 lg:grid-cols-2 lg:pt-8 lg:pb-20">
           <div className="reveal">
             <Breadcrumbs items={[{ name: "Home" }]} light />
             <p className="mt-6 text-xs font-semibold tracking-wide text-gold">
               IT Company in the Kingdom of Saudi Arabia
             </p>
-            <h1 className="mt-5 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">
+            <h1 className="mt-5 text-balance font-display text-4xl leading-tight sm:text-5xl">
               Software Development and IT Services in Saudi Arabia
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-sand/80">
@@ -76,11 +76,11 @@ export default function HomePage() {
               </Button>
             </div>
           </div>
-          <div className="reveal rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm">
-            <p className="text-sm font-semibold text-gold">What organisations ask us to improve</p>
-            <ul className="mt-5 space-y-4">
+          <div className="reveal rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm">
+            <p className="text-xl font-semibold text-gold">What organisations ask us to improve</p>
+            <ul className="mt-6 space-y-5">
               {outcomes.map((item) => (
-                <li key={item} className="flex gap-3 text-sm leading-6 text-sand/85">
+                <li key={item} className="flex gap-3 text-base leading-7 text-sand/85">
                   <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
                   {item}
                 </li>

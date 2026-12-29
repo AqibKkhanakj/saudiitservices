@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { MessageCircle } from "lucide-react";
+import { whatsappUrl } from "@/components/ar/ArBlocks";
 import { EnglishOnly } from "@/components/ar/EnglishOnly";
 import { services } from "@/data/services";
 import { assetPath } from "@/lib/asset";
@@ -10,6 +12,16 @@ import { Logo } from "@/components/layout/Logo";
 
 export function Footer() {
   return (
+    <>
+    <a
+      href={whatsappUrl}
+      target="_blank"
+      rel="noopener"
+      className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#0b7a43] px-5 py-3 text-sm font-semibold text-white shadow-lg hover:bg-[#096337]"
+    >
+      <MessageCircle className="h-5 w-5" aria-hidden="true" />
+      WhatsApp
+    </a>
     <EnglishOnly><footer className="mt-auto bg-navy text-sand">
       <Container className="grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-[1fr_0.85fr_0.75fr_1.4fr]">
         <div className="lg:col-span-1">
@@ -84,5 +96,6 @@ export function Footer() {
         </Container>
       </div>
     </footer></EnglishOnly>
+    </>
   );
 }

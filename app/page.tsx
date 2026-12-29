@@ -56,14 +56,14 @@ export default function HomePage() {
         <Container className="relative grid gap-12 py-20 lg:grid-cols-[1.15fr_0.85fr] lg:py-28">
           <div className="reveal">
             <Breadcrumbs items={[{ name: "Home" }]} light />
-            <p className="mt-6 text-xs font-semibold uppercase tracking-[0.24em] text-gold">
-              IT Company in Kingdom of Saudi Arabia
+            <p className="mt-6 text-xs font-semibold tracking-wide text-gold">
+              IT Company in the Kingdom of Saudi Arabia
             </p>
             <h1 className="mt-5 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">
-              Software development and IT services in Saudi Arabia
+              Software Development and IT Services in Saudi Arabia
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-sand/80">
-              Earthscape Saudia IT Solutions helps SMEs, startups, and enterprises design,
+              Earthscape IT Solutions helps SMEs, startups, and enterprises design,
               build, and improve the systems behind growth: websites, mobile
               apps, custom software, ERP, CRM, automation, data platforms, and
               IT consulting. We work with organisations locally, across the

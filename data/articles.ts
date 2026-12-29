@@ -30,10 +30,71 @@ const links = {
   transines: "https://transines.com/odoo-cost-breakdown-saudi-arabia/",
   fortune: "https://www.fortunecode.org/en/prices/erp-cost",
   msPrice: "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing",
+  salla: "https://salla.com/pricing/",
+  zid: "https://zid.sa/pricing/",
+  storeGuide: "https://elmandouh.com/ecommerce-store-cost-saudi/",
+  sbc: "https://scbc.gov.sa/en/eservices/details/4d6e9d30-e989-4940-08ce-08dbf015747a",
+  ecommerceLaw: "https://misa.gov.sa/app/uploads/2025/07/E-Commerce-Law.pdf",
   msLicence: "https://learn.microsoft.com/en-us/power-bi/service-free-vs-pro",
 };
 
 export const articlesEn: Article[] = [
+  {
+    slug: "online-store-cost-saudi-arabia",
+    title: "How much does an online store cost in Saudi Arabia: Salla, Zid, or your own?",
+    shortTitle: "Online store cost",
+    seoTitle: "Online Store Cost in Saudi Arabia: Salla, Zid or Custom",
+    description: "Compare the cost of a Salla, Zid, or custom online store in Saudi Arabia: plan prices, payment fees, a worked first-year example, and what you need to open.",
+    published,
+    intro: "You can open a store on Salla or Zid for free and move to a paid plan from SAR 99 a month. A professional design on either one usually adds a few thousand riyals. A store built only for you starts at about SAR 10,000. Most new shops should start on a ready platform and build their own later, if they outgrow it.",
+    sections: [
+      { heading: "Salla and Zid prices", blocks: [
+        table(["Plan level", "Salla", "Zid"],
+          ["Free", "SAR 0", "SAR 0"],
+          ["First paid plan", "SAR 99 a month, or 990 a year", "SAR 99 a month"],
+          ["Second paid plan", "SAR 299 a month, or 2,990 a year", "SAR 299 a month"],
+          ["Large stores", "Ask for a price", "Ask for a price"]),
+        p("We checked both pricing pages in December 2026. The prices are almost the same, so choose by features: list the five things you need, such as your shipping company, instalment payment, or several warehouses, and see which plan includes them."),
+      ] },
+      { heading: "Design and custom build", blocks: [
+        p("These ranges come from guides published in Saudi Arabia in 2026. They are estimates, not our quotation."),
+        table(["Option", "One-time cost"],
+          ["You set it up yourself on a free plan", "SAR 0"],
+          ["Professional Salla store", "SAR 2,500 to 6,000"],
+          ["Professional Zid store", "SAR 3,000 to 7,000"],
+          ["WooCommerce with a ready template", "SAR 3,000 to 6,000"],
+          ["Custom store built from scratch", "SAR 10,000 to 50,000 or more"]),
+      ] },
+      { heading: "Payment fees: the cost that grows with sales", blocks: [
+        p("Every card payment has a fee. Salla lists 1% plus SAR 1 for mada, and 2.2% plus SAR 1 for credit cards. On a SAR 200 order that is SAR 3 with mada and SAR 5.40 with a credit card."),
+        p("Instalment services such as Tabby and Tamara charge the store more, often between 4% and 8%. Check your profit margin before you turn them on."),
+      ] },
+      { heading: "Example: first year of a small shop", blocks: [
+        p("A shop sells 100 orders a month at SAR 200 each, all paid by mada, on Salla's first paid plan:"),
+        table(["Item", "First year"],
+          ["Yearly plan", "SAR 990"],
+          ["Payment fees: 1,200 orders at SAR 3", "SAR 3,600"],
+          ["Professional design, lowest estimate", "SAR 2,500"],
+          ["Total before products, shipping, and adverts", "SAR 7,090"]),
+        p("Look at the second line. The fees cost more than three times the plan. Comparing platforms by monthly price alone misses the bigger number."),
+      ] },
+      { heading: "What you need before you open", blocks: [
+        list("A valid commercial registration or freelance document.", "A bank account linked to that registration or document.", "A working store address. A social media page alone does not count.", "E-commerce authentication from the Saudi Business Center.", "Your name or store name, contact details, and registration number shown on the site.", "A clear return policy. In general a customer can cancel within seven days if the product is unused, with some exceptions."),
+        p("Rules on who may hold each document differ by nationality and residency, so confirm your own case with the Saudi Business Center first. This is general information, not legal advice."),
+      ] },
+      { heading: "When is your own store worth it?", blocks: [
+        list("Prices change by customer, quantity, or contract, as in wholesale.", "Stock has to match your ERP or branches in real time.", "The buying steps are unusual, such as made-to-order products or bookings.", "You have reached the limits of the top ready plan."),
+        p("If none of these is true, spend the money on good photos, clear descriptions, and fast delivery. They sell more than custom code."),
+      ] },
+    ],
+    faqs: [
+      { question: "Is Salla better than Zid?", answer: "Neither is better for everyone. Their entry prices match. Open a free store on each, add three real products, and place a test order. You will know within a day which one suits you." },
+      { question: "Can I move from Salla or Zid to my own store later?", answer: "Yes. Products and customers can usually be exported. Buy your own domain name from the first day, so your address and search results stay with you when you move." },
+      { question: "Can I sell only through Instagram or WhatsApp?", answer: "They are good for finding customers, but official authentication needs an active store address. A small store with online payment also saves you from confirming every transfer by hand." },
+    ],
+    service: { label: "See our web development service", slug: "web-development" },
+    sources: [{ label: "Salla: plans and prices", href: links.salla }, { label: "Zid: plans and prices", href: links.zid }, { label: "Elmandouh: store cost guide, 2026", href: links.storeGuide }, { label: "Saudi Business Center: e-commerce authentication", href: links.sbc }, { label: "E-Commerce Law (English translation)", href: links.ecommerceLaw }],
+  },
   {
     slug: "ai-for-business-saudi-arabia",
     title: "How can a small business in Saudi Arabia start using AI?",
@@ -170,6 +231,62 @@ export const articlesEn: Article[] = [
 ];
 
 export const articlesAr: Article[] = [
+  {
+    slug: "online-store-cost-saudi-arabia",
+    title: "كم تكلفة إنشاء متجر إلكتروني في السعودية: سلة أم زد أم متجر خاص؟",
+    shortTitle: "تكلفة المتجر الإلكتروني",
+    seoTitle: "تكلفة إنشاء متجر إلكتروني في السعودية: سلة أو زد أو خاص",
+    description: "مقارنة تكلفة متجر سلة وزد والمتجر الخاص في السعودية: أسعار الباقات ورسوم الدفع ومثال محسوب للسنة الأولى وما تحتاجه قبل الافتتاح.",
+    published,
+    intro: "يمكنك فتح متجر على سلة أو زد مجاناً، ثم الانتقال إلى باقة مدفوعة تبدأ من 99 ريالاً شهرياً. ويضيف التصميم الاحترافي عادةً بضعة آلاف من الريالات، بينما يبدأ المتجر المبرمج خصيصاً لك من نحو 10,000 ريال. الأنسب لمعظم المتاجر الجديدة أن تبدأ بمنصة جاهزة، ثم تبني متجرها الخاص إذا احتاجت إليه.",
+    sections: [
+      { heading: "أسعار سلة وزد", blocks: [
+        table(["مستوى الباقة", "سلة", "زد"],
+          ["المجانية", "0 ريال", "0 ريال"],
+          ["المدفوعة الأولى", "99 ريالاً شهرياً أو 990 سنوياً", "99 ريالاً شهرياً"],
+          ["المدفوعة الثانية", "299 ريالاً شهرياً أو 2,990 سنوياً", "299 ريالاً شهرياً"],
+          ["المتاجر الكبيرة", "السعر عند الطلب", "السعر عند الطلب"]),
+        p("راجعنا صفحتي الأسعار في ديسمبر 2026. الأسعار متقاربة جداً، لذلك اختر حسب المزايا: اكتب خمسة أشياء تحتاجها، مثل شركة الشحن أو الدفع بالتقسيط أو تعدد المستودعات، وانظر أي باقة تشملها."),
+      ] },
+      { heading: "التصميم والبرمجة الخاصة", blocks: [
+        p("هذه نطاقات من أدلة منشورة في السعودية خلال 2026، وهي تقديرات وليست عرض سعر منا."),
+        table(["الخيار", "تكلفة لمرة واحدة"],
+          ["إعداد ذاتي على الباقة المجانية", "0 ريال"],
+          ["متجر سلة احترافي", "من 2,500 إلى 6,000 ريال"],
+          ["متجر زد احترافي", "من 3,000 إلى 7,000 ريال"],
+          ["ووكومرس بقالب جاهز", "من 3,000 إلى 6,000 ريال"],
+          ["متجر مبرمج من الصفر", "من 10,000 إلى 50,000 ريال أو أكثر"]),
+      ] },
+      { heading: "رسوم الدفع: تكلفة تكبر مع المبيعات", blocks: [
+        p("على كل عملية دفع بالبطاقة رسوم. تعلن سلة 1% مع ريال واحد لبطاقات مدى، و2.2% مع ريال واحد للبطاقات الائتمانية. فالطلب بقيمة 200 ريال يكلفك 3 ريالات عبر مدى و5.40 ريال عبر البطاقة الائتمانية."),
+        p("وتأخذ خدمات التقسيط مثل تابي وتمارا من المتجر نسبة أعلى، غالباً بين 4% و8%. راجع هامش ربحك قبل تفعيلها."),
+      ] },
+      { heading: "مثال: السنة الأولى لمتجر صغير", blocks: [
+        p("متجر يبيع 100 طلب شهرياً بقيمة 200 ريال للطلب، وكلها عبر مدى، على الباقة المدفوعة الأولى في سلة:"),
+        table(["البند", "السنة الأولى"],
+          ["الباقة السنوية", "990 ريالاً"],
+          ["رسوم الدفع: 1,200 طلب × 3 ريالات", "3,600 ريال"],
+          ["تصميم احترافي بأقل تقدير", "2,500 ريال"],
+          ["الإجمالي قبل المنتجات والشحن والإعلانات", "7,090 ريالاً"]),
+        p("لاحظ السطر الثاني: الرسوم أكثر من ثلاثة أضعاف قيمة الباقة. لذلك فالمقارنة بالسعر الشهري وحده تُغفل الرقم الأكبر."),
+      ] },
+      { heading: "ما تحتاجه قبل الافتتاح", blocks: [
+        list("سجل تجاري أو وثيقة عمل حر سارية.", "حساب بنكي مرتبط بالسجل أو الوثيقة.", "رابط متجر يعمل فعلاً، فحساب التواصل الاجتماعي وحده لا يكفي.", "توثيق التجارة الإلكترونية من المركز السعودي للأعمال.", "إظهار اسمك أو اسم المتجر وبيانات التواصل ورقم السجل في الموقع.", "سياسة إرجاع واضحة. وللعميل عموماً حق الفسخ خلال سبعة أيام إذا لم يستخدم المنتج، مع بعض الاستثناءات."),
+        p("تختلف شروط الحصول على كل وثيقة حسب الجنسية والإقامة، لذلك تأكد من حالتك مع المركز السعودي للأعمال أولاً. هذه معلومات عامة وليست استشارة قانونية."),
+      ] },
+      { heading: "متى يستحق المتجر الخاص تكلفته؟", blocks: [
+        list("عندما يتغير السعر حسب العميل أو الكمية أو العقد، كما في الجملة.", "عندما يجب أن يطابق المخزون نظام ERP أو الفروع لحظياً.", "عندما تكون خطوات الشراء غير معتادة، مثل المنتجات حسب الطلب أو الحجوزات.", "عندما تصل إلى حدود أعلى باقة جاهزة."),
+        p("إذا لم ينطبق عليك أي منها فاستثمر المبلغ في صور جيدة ووصف واضح وتوصيل سريع، فأثرها في المبيعات أكبر من البرمجة الخاصة."),
+      ] },
+    ],
+    faqs: [
+      { question: "هل سلة أفضل من زد؟", answer: "لا توجد منصة أفضل للجميع، وأسعار البداية متساوية. افتح متجراً مجانياً على كل منهما، وأضف ثلاثة منتجات حقيقية ونفّذ طلباً تجريبياً، وستعرف خلال يوم أيهما يناسبك." },
+      { question: "هل يمكن الانتقال لاحقاً إلى متجر خاص؟", answer: "نعم، يمكن عادةً تصدير المنتجات والعملاء. اشترِ نطاقاً خاصاً بك من اليوم الأول ليبقى عنوانك ونتائج البحث معك عند الانتقال." },
+      { question: "هل يكفي البيع عبر إنستغرام أو واتساب؟", answer: "هما مفيدان للوصول إلى العملاء، لكن التوثيق الرسمي يتطلب رابط متجر فعّال. كما يغنيك متجر صغير بدفع إلكتروني عن تأكيد كل تحويل يدوياً." },
+    ],
+    service: { label: "اطلع على خدمة تطوير المواقع", slug: "web-development" },
+    sources: [{ label: "سلة: الباقات والأسعار", href: links.salla }, { label: "زد: الباقات والأسعار", href: links.zid }, { label: "المندوه: دليل تكلفة المتجر 2026", href: links.storeGuide }, { label: "المركز السعودي للأعمال: توثيق التجارة الإلكترونية", href: links.sbc }, { label: "نظام التجارة الإلكترونية (ترجمة إنجليزية)", href: links.ecommerceLaw }],
+  },
   {
     slug: "ai-for-business-saudi-arabia",
     title: "كيف تبدأ الشركات الصغيرة في السعودية باستخدام الذكاء الاصطناعي؟",

@@ -6,11 +6,12 @@ import { ArServiceGrid } from "@/components/ar/ArServiceGrid";
 import { FaqList } from "@/components/sections/FaqList";
 import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { siteConfig } from "@/lib/site";
 import { Container } from "@/components/ui/Container";
 
 export const metadata = createArMetadata(
   "شركة تقنية معلومات وتطوير برمجيات في السعودية",
-  "شركة تقنية معلومات في الرياض والخبر: تطوير مواقع وتطبيقات جوال وبرمجيات مخصصة وأنظمة ERP وCRM وتحول رقمي. تواصل معنا.",
+  "شركة تقنية معلومات تخدم الرياض وجدة والدمام والخبر وجميع مدن السعودية: تطوير مواقع وتطبيقات وبرمجيات وأنظمة ERP وCRM. تواصل معنا.",
   "/",
 );
 
@@ -30,6 +31,17 @@ export default function Page() {
         <Container>
           <h2 className="text-3xl text-navy">خدماتنا</h2>
           <ArServiceGrid />
+        </Container>
+      </section>
+      <section className="bg-sand/70 py-14">
+        <Container>
+          <h2 className="text-3xl text-navy">المدن التي نخدمها</h2>
+          <p className="mt-4 leading-8 text-muted">من مكتبينا في الرياض والخبر نخدم الشركات في المدن الرئيسية في السعودية.</p>
+          <ul className="mt-6 flex flex-wrap gap-2">
+            {siteConfig.cities.map((city) => (
+              <li key={city.en} className="rounded-full border border-line bg-white px-4 py-2 text-navy">{city.ar}</li>
+            ))}
+          </ul>
         </Container>
       </section>
       <ArCards title="كيف نعمل" items={arSteps} />

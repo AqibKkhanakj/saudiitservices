@@ -6,8 +6,30 @@ import { assetPath } from "@/lib/asset";
 import { faqJsonLd } from "@/lib/seo";
 import { absoluteUrl, siteConfig } from "@/lib/site";
 
+function BarChart({ label, suffix, items }: { label: string; suffix: string; items: [string, number][] }) {
+  const max = Math.max(...items.map(([, value]) => value));
+  return (
+    <figure className="mt-6 rounded-2xl border border-line bg-white p-6">
+      <figcaption className="font-semibold text-navy">{label}</figcaption>
+      <ul className="mt-5 space-y-4">
+        {items.map(([name, value]) => (
+          <li key={name}>
+            <div className="flex justify-between gap-4 text-sm">
+              <span className="text-ink">{name}</span>
+              <span className="font-semibold text-navy">{value.toLocaleString("en-US")} {suffix}</span>
+            </div>
+            <div className="mt-2 h-3 rounded-full bg-sand">
+              <div className="h-3 rounded-full bg-gold" style={{ width: `${(value / max) * 100}%` }} />
+            </div>
+          </li>
+        ))}
+      </ul>
+    </figure>
+  );
+}
+
 export function ArticleBody({ article, path, lang }: { article: Article; path: string; lang: "en" | "ar" }) {
-  const label = lang === "ar" ? { faq: "أسئلة شائعة", source: "المصادر", updated: "آخر تحديث: 29 ديسمبر 2026" } : { faq: "Common questions", source: "Sources", updated: "Last updated: 29 December 2026" };
+  const label = lang === "ar" ? { faq: "أسئلة شائعة", source: "المصادر", contents: "في هذا المقال", updated: "آخر تحديث: 29 ديسمبر 2026" } : { faq: "Common questions", source: "Sources", contents: "In this article", updated: "Last updated: 29 December 2026" };
   return (
     <>
       <JsonLd
@@ -30,8 +52,16 @@ export function ArticleBody({ article, path, lang }: { article: Article; path: s
       />
       <Container className="max-w-3xl py-14">
         <p className="mb-10 text-sm text-muted">{label.updated}</p>
-        {article.sections.map((section) => (
-          <section key={section.heading} className="mb-12">
+        <nav aria-label={label.contents} className="mb-12 rounded-2xl border border-line bg-white p-6">
+          <p className="font-semibold text-navy">{label.contents}</p>
+          <ol className="mt-3 list-decimal space-y-2 ps-6 text-sm leading-6 text-muted">
+            {article.sections.map((section, index) => (
+              <li key={section.heading}><a href={`#s${index + 1}`} className="hover:text-navy hover:underline">{section.heading}</a></li>
+            ))}
+          </ol>
+        </nav>
+        {article.sections.map((section, sectionIndex) => (
+          <section key={section.heading} id={`s${sectionIndex + 1}`} className="mb-12 scroll-mt-28">
             <h2 className="font-display text-3xl text-navy">{section.heading}</h2>
             {section.blocks.map((block, index) => {
               if (block.type === "p") return <p key={index} className="mt-4 leading-8 text-muted">{block.text}</p>;
@@ -40,6 +70,13 @@ export function ArticleBody({ article, path, lang }: { article: Article; path: s
                   <ul key={index} className="mt-4 list-disc space-y-3 ps-6 leading-8 text-muted">
                     {block.items.map((item) => <li key={item}>{item}</li>)}
                   </ul>
+                );
+              if (block.type === "chart") return <BarChart key={index} label={block.label} suffix={block.suffix} items={block.items} />;
+              if (block.type === "code")
+                return (
+                  <pre key={index} dir="auto" className="mt-6 whitespace-pre-wrap break-words rounded-2xl bg-navy p-5 text-sm leading-7 text-sand">
+                    {block.lines.join("\n")}
+                  </pre>
                 );
               return (
                 <div key={index} className="mt-6 overflow-x-auto rounded-2xl border border-line bg-white">

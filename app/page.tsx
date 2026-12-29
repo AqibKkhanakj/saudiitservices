@@ -57,7 +57,7 @@ export default function HomePage() {
           <div className="reveal">
             <Breadcrumbs items={[{ name: "Home" }]} light />
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.24em] text-gold">
-              Providing IT Services
+              IT Company in Kingdom of Saudi Arabia
             </p>
             <h1 className="mt-5 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">
               Software development and IT services in Saudi Arabia

@@ -14,7 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about/",
     "/services/",
     "/industries/",
-    "/projects/",
     "/blog/",
     ...articlesEn.map((article) => `/blog/${article.slug}/`),
     "/contact/",

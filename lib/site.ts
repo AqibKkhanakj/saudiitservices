@@ -8,8 +8,11 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://earthscapesitsolutions.com",
   locale: "en_SA",
   language: "en",
-  email: "info@earthscapesitsolutions.com",
-  phones: [{ display: "+966 56 853 2603", tel: "+966568532603" }],
+  email: "info@earthscapesurvey.com",
+  phones: [
+    { display: "+966 56 853 2603", tel: "+966568532603" },
+    { display: "+966 55 679 8661", tel: "+966556798661" },
+  ],
   offices: [
     {
       name: "Head Office – Riyadh",

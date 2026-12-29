@@ -10,13 +10,14 @@ import { ServiceIcon } from "@/components/icons/ServiceIcon";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { siteConfig } from "@/lib/site";
 import { homeFaqs } from "@/data/home-faqs";
 import { FaqList } from "@/components/sections/FaqList";
 
 export const metadata = createMetadata({
   title: "IT Company in Saudi Arabia | Software Development",
   description:
-    "IT company in Riyadh and Al Khobar, Saudi Arabia. Web and mobile app development, custom software, ERP, CRM, automation, Power BI, and digital transformation consulting.",
+    "IT company serving Riyadh, Jeddah, Dammam, Al Khobar, and all of Saudi Arabia. Websites, mobile apps, custom software, ERP, CRM, Power BI, and IT consulting.",
   path: "/",
   keywords: [
     "IT company in Saudi Arabia",
@@ -126,10 +127,20 @@ export default function HomePage() {
         <Container className="grid gap-10 lg:grid-cols-2">
           <SectionHeading
             eyebrow="Where we work"
-            title="IT company with regional focus and worldwide reach"
-            description="We are a Saudi-registered IT company with offices in Riyadh and Al Khobar. Our primary focus is the region, and we also deliver software and consulting internationally."
+            title="IT services across Saudi Arabia"
+            description="We are a Saudi-registered IT company with offices in Riyadh and Al Khobar. From these offices we serve businesses in all major Saudi cities, and we also deliver software and consulting internationally."
           />
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="lg:col-start-1">
+            <h3 className="font-semibold text-navy">Cities we serve</h3>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {siteConfig.cities.map((city) => (
+                <li key={city.en} className="rounded-full border border-line bg-white px-4 py-2 text-sm text-navy">
+                  {city.en}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:col-start-2 lg:row-span-2 lg:row-start-1">
             {[
               ["Saudi-registered", "A company registered in Saudi Arabia, with a head office in Riyadh and an operations office in Al Khobar."],
               ["Regional focus", "Our primary commercial focus is the local market and the wider region."],

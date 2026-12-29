@@ -8,6 +8,9 @@ import { primaryNav } from "@/data/navigation";
 import { ui } from "@/lib/i18n";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
+import { ArHeader } from "@/components/ar/ArHeader";
+import { arServices } from "@/data/ar";
+import { assetPath } from "@/lib/asset";
 import { Logo } from "@/components/layout/Logo";
 
 function isActivePath(pathname: string, href: string) {
@@ -19,6 +22,14 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const copy = ui.en;
+
+  if (/^\/ar(\/|$)/.test(pathname)) return <ArHeader pathname={pathname} />;
+
+  const page = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  const hasArabic =
+    ["/", "/services/", "/contact/"].includes(page) ||
+    arServices.some((service) => page === `/services/${service.slug}/`);
+  const arabicHref = assetPath(hasArabic ? `/ar${page}` : "/ar/");
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-navy/95 backdrop-blur-md">
@@ -42,12 +53,14 @@ export function Header() {
           })}
         </nav>
         <div className="hidden items-center gap-3 lg:flex">
-          <span
-            className="rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium text-sand/80"
-            title={copy.arabicComingSoon}
+          <a
+            href={arabicHref}
+            lang="ar"
+            hrefLang="ar"
+            className="rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium text-sand/80 hover:text-white"
           >
-            EN
-          </span>
+            العربية
+          </a>
           <Button href="/quote/">{copy.requestQuote}</Button>
         </div>
         <button
@@ -80,7 +93,7 @@ export function Header() {
                 </Link>
               );
             })}
-            <p className="px-3 text-xs text-sand/70">EN · {copy.arabicComingSoon}</p>
+            <a href={arabicHref} lang="ar" hrefLang="ar" className="px-3 py-2 text-base font-medium text-white">العربية</a>
             <Button href="/quote/" className="mt-1">
               {copy.requestQuote}
             </Button>

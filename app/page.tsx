@@ -14,9 +14,9 @@ import { homeFaqs } from "@/data/home-faqs";
 import { FaqList } from "@/components/sections/FaqList";
 
 export const metadata = createMetadata({
-  title: "Software Development & IT Consulting",
+  title: "IT Company in Saudi Arabia | Software Development",
   description:
-    "Earthscape Saudia IT Solutions provides software development, web and mobile apps, ERP, CRM, automation, analytics, and digital transformation consulting for organisations locally and worldwide.",
+    "IT company in Riyadh and Al Khobar, Saudi Arabia. Web and mobile app development, custom software, ERP, CRM, automation, Power BI, and digital transformation consulting.",
   path: "/",
   keywords: [
     "IT company in Saudi Arabia",
@@ -59,7 +59,7 @@ export default function HomePage() {
               Providing IT Services
             </p>
             <h1 className="mt-5 max-w-3xl font-display text-4xl leading-tight sm:text-6xl">
-              Software development and IT services
+              Software development and IT services in Saudi Arabia
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-sand/80">
               Earthscape Saudia IT Solutions helps SMEs, startups, and enterprises design,

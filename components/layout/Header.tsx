@@ -28,6 +28,7 @@ export function Header() {
   const page = pathname.endsWith("/") ? pathname : `${pathname}/`;
   const hasArabic =
     ["/", "/services/", "/contact/"].includes(page) ||
+    page.startsWith("/blog/") ||
     arServices.some((service) => page === `/services/${service.slug}/`);
   const arabicHref = assetPath(hasArabic ? `/ar${page}` : "/ar/");
 

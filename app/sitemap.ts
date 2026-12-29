@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { articlesEn } from "@/data/articles";
 import { industries } from "@/data/industries";
 import { services } from "@/data/services";
 import { absoluteUrl } from "@/lib/site";
@@ -13,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about/",
     "/services/",
     "/industries/",
+    "/blog/",
+    ...articlesEn.map((article) => `/blog/${article.slug}/`),
     "/contact/",
     "/quote/",
     "/privacy/",

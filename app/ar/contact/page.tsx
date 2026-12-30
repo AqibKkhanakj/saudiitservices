@@ -28,7 +28,7 @@ export default function Page() {
           ))}
         </p>
         <p>البريد الإلكتروني: <a className="font-semibold text-navy" href={`mailto:${siteConfig.email}`}><bdi>{siteConfig.email}</bdi></a></p>
-        <p><a className="font-semibold text-navy underline" href={assetPath("/quote/")}>نموذج طلب عرض السعر (بالإنجليزية)</a></p>
+        <p><a className="font-semibold text-navy underline" href={assetPath("/ar/quote/")}>نموذج طلب عرض السعر</a></p>
       </Container>
     </>
   );

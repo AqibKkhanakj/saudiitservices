@@ -14,36 +14,34 @@ export function ContactForm({
 }) {
   const [status, setStatus] = useState<Status>("idle");
 
-  /** Emails the enquiry through FormSubmit; the website itself stores nothing. */
+  /** Emails the enquiry through Web3Forms; the website itself stores nothing. */
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
     const formData = new FormData(form);
-    formData.append("_subject", `Website ${intent} request`);
-    formData.append("_template", "table");
+    formData.append("subject", `Website ${intent} request`);
+    formData.append("access_key", siteConfig.web3formsKey);
     setStatus("sending");
-    // The email service can be slow to answer, so wait briefly and never open
-    // another app. Only an explicit refusal or network error counts as failure.
-    const request = fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
-      method: "POST",
-      headers: { Accept: "application/json" },
-      body: formData,
-    })
-      .then((response) => response.json())
-      .then((result: { success?: boolean | string }) => String(result.success) === "true")
-      .catch(() => false);
-    const accepted = await Promise.race([
-      request,
-      new Promise<boolean>((resolve) => setTimeout(() => resolve(true), 6000)),
-    ]);
-    if (accepted) form.reset();
-    setStatus(accepted ? "sent" : "failed");
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: formData,
+        signal: AbortSignal.timeout(20000),
+      });
+      const result = (await response.json()) as { success?: boolean };
+      if (!response.ok || !result.success) throw new Error("not sent");
+      form.reset();
+      setStatus("sent");
+    } catch {
+      setStatus("failed");
+    }
   }
 
   return (
     <form onSubmit={onSubmit} className="space-y-4 rounded-3xl border border-line bg-white p-6 shadow-sm sm:p-8">
       <input type="hidden" name="intent" value={intent} />
-      <input type="text" name="_honey" className="hidden" tabIndex={-1} autoComplete="off" />
+      <input type="text" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />
       <div className="grid gap-4 sm:grid-cols-2">
         <Field label="Full name" name="name" required />
         <Field label="Company" name="company" />
@@ -99,7 +97,7 @@ export function ContactForm({
         {status === "sending" ? "Sending..." : "Send enquiry"}
       </button>
       <p role="status" className={`text-sm ${status === "failed" ? "text-red-700" : "text-emerald-700"}`}>
-        {status === "sent" ? `Thank you. Your enquiry has been submitted. If you do not hear from us, please email ${siteConfig.email}.` : null}
+        {status === "sent" ? "Thank you. Your enquiry has been sent." : null}
         {status === "failed" ? `The enquiry could not be sent. Please email ${siteConfig.email}.` : null}
       </p>
     </form>

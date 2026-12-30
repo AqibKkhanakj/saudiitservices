@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata = createArMetadata(
   "شروط الاستخدام",
-  "شروط استخدام موقع Earthscape IT Solutions.",
+  "شروط استخدام موقع Earthscape IT Solutions، وما يخص محتوى الموقع ونماذج الاستفسار والروابط الخارجية.",
   "/terms/",
 );
 

@@ -1,8 +1,11 @@
 import { notFound } from "next/navigation";
 import { articlesAr as articles } from "@/data/articles";
 import { ArActions, ArCta } from "@/components/ar/ArBlocks";
+import { GuideLinks } from "@/components/blog/GuideLinks";
 import { ArticleBody } from "@/components/blog/ArticleBody";
 import { PageHero } from "@/components/sections/PageHero";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/seo";
 import { createArMetadata } from "@/lib/seo-ar";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -23,10 +26,12 @@ export default async function Page({ params }: Props) {
   if (!article) notFound();
   return (
     <>
+      <JsonLd data={breadcrumbJsonLd([{ name: "الرئيسية", path: "/ar/" }, { name: "المقالات", path: "/ar/blog/" }, { name: article.shortTitle, path: `/ar/blog/${slug}/` }])} />
       <PageHero title={article.title} description={article.intro} breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "المقالات", href: "/ar/blog/" }, { name: article.shortTitle }]}>
         <ArActions />
       </PageHero>
       <ArticleBody article={article} path={`/ar/blog/${slug}/`} lang="ar" />
+      <GuideLinks lang="ar" title="اقرأ أيضاً" exclude={slug} />
       <ArCta />
     </>
   );

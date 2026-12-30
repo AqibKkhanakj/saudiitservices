@@ -6,6 +6,7 @@ import { getIndustry } from "@/data/industries";
 import { breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
 import { createArMetadata } from "@/lib/seo-ar";
 import { ArActions, ArCards, ArCta } from "@/components/ar/ArBlocks";
+import { GuideLinks } from "@/components/blog/GuideLinks";
 import { FaqList } from "@/components/sections/FaqList";
 import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -69,6 +70,7 @@ export default async function Page({ params }: Props) {
           <FaqList faqs={[i.faq]} />
         </Container>
       </section>
+      <GuideLinks lang="ar" title="أدلة مفيدة" services={related.map((s) => s.slug)} />
       <ArCta />
     </>
   );

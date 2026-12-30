@@ -20,6 +20,10 @@ export default function ArabicLayout({ children }: { children: ReactNode }) {
             ))}
           </p>
           <p className="mt-4">
+            تابعنا على{" "}
+            <a className="text-gold hover:text-white" href="https://www.linkedin.com/company/earthscape-it-solutions/" target="_blank" rel="noopener">لينكد إن</a>
+          </p>
+          <p className="mt-2">
             شركتنا للمساحة:{" "}
             <a className="text-gold hover:text-white" href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener">إيرث سكيب للمسح الراداري والجيوفيزيائي ومساحة الأراضي</a>
           </p>

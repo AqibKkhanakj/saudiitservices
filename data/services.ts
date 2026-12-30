@@ -102,7 +102,7 @@ const serviceRecords: BaseService[] = [
     ],
     intro: [
       "A business website has to do more than look current. It must load quickly on mobile networks, present a trustworthy corporate identity, support Arabic-ready layouts, and convert visitors into consultations, quotations, and qualified enquiries.",
-      "Earthscape IT Solutions designs and develops websites and web applications for SMEs, startups, and enterprises. Work typically covers marketing sites, service catalogues, client portals, booking flows, and internal web tools that sit alongside existing business systems.",
+      "Earthscapes IT Solutions designs and develops websites and web applications for SMEs, startups, and enterprises. Work typically covers marketing sites, service catalogues, client portals, booking flows, and internal web tools that sit alongside existing business systems.",
     ],
     capabilities: [
       {
@@ -387,7 +387,7 @@ const serviceRecords: BaseService[] = [
     ],
     intro: [
       "Many businesses reach a point where spreadsheets, generic SaaS tools, and disconnected departmental systems slow decisions. Custom software is appropriate when the operating model, approval chain, or customer journey is specific enough that configuration alone is not enough.",
-      "Earthscape IT Solutions designs business applications around real workflows: quoting, contracting, service delivery, compliance records, inventory movements, and management reporting. The goal is software that staff will actually use.",
+      "Earthscapes IT Solutions designs business applications around real workflows: quoting, contracting, service delivery, compliance records, inventory movements, and management reporting. The goal is software that staff will actually use.",
     ],
     capabilities: [
       {
@@ -803,7 +803,7 @@ const serviceRecords: BaseService[] = [
     ],
     intro: [
       "ERP programmes succeed when finance, operations, and management agree on the processes the system must support. Companies often need inventory control, procurement, project costing, multi-branch reporting, and integration with commercial or industry tools.",
-      "Earthscape IT Solutions helps organisations select, implement, extend, and integrate ERP capabilities. We do not claim to be a substitute for every vendor’s licensed implementation partner. We focus on requirements, process fit, custom modules, data migration support, and the surrounding systems that make ERP useful day to day.",
+      "Earthscapes IT Solutions helps organisations select, implement, extend, and integrate ERP capabilities. We do not claim to be a substitute for every vendor’s licensed implementation partner. We focus on requirements, process fit, custom modules, data migration support, and the surrounding systems that make ERP useful day to day.",
     ],
     capabilities: [
       {
@@ -1781,7 +1781,7 @@ const serviceRecords: BaseService[] = [
     ],
     intro: [
       "Digital transformation is useful when it improves a specific operating result: shorter service cycles, better control, new revenue channels, or more reliable reporting. Many organisations are also aligning technology investment with growth, localisation of capability, and the broader direction of Vision 2030.",
-      "Earthscape IT Solutions provides IT consulting that stays close to delivery. We help leadership assess the current landscape, choose a realistic sequence of initiatives, and connect strategy to the software, data, and process work required to execute it.",
+      "Earthscapes IT Solutions provides IT consulting that stays close to delivery. We help leadership assess the current landscape, choose a realistic sequence of initiatives, and connect strategy to the software, data, and process work required to execute it.",
     ],
     capabilities: [
       {

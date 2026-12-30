@@ -30,9 +30,9 @@ export default function PrivacyPage() {
             enquiry.
           </p>
           <p>
-            The forms open WhatsApp with what you typed. It reaches us only after
-            you press send there, and the message is subject to WhatsApp&apos;s
-            terms. The website does not store it.
+            When you press Send enquiry, the form is delivered to our email
+            through the FormSubmit service, under its own terms. WhatsApp is
+            used only if you choose a WhatsApp button on the website.
           </p>
           <p>
             We do not sell enquiry information. We retain correspondence for as

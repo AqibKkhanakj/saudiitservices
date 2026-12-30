@@ -16,6 +16,8 @@ export type Article = {
   sections: { heading: string; blocks: ArticleBlock[] }[];
   faqs: { question: string; answer: string }[];
   service: { label: string; slug: string };
+  /** Other services this guide helps with; it is linked from their pages too. */
+  alsoFor?: string[];
   sources: { label: string; href: string }[];
 };
 
@@ -58,7 +60,7 @@ export const articlesEn: Article[] = [
     slug: "zatca-wave-25-e-invoicing",
     title: "ZATCA Wave 25: does your business have to connect by 1 February 2027?",
     shortTitle: "ZATCA Wave 25",
-    seoTitle: "ZATCA Wave 25: Who Must Connect by 1 February 2027",
+    seoTitle: "ZATCA E-Invoicing Wave 25: Who Must Connect by 1 Feb 2027",
     description: "ZATCA Wave 25 covers VAT revenue above SAR 187,500. Check if you are included, how to connect to Fatoora, what the fines are, and a four-week plan.",
     published: "2026-12-30",
     intro: "If your revenue subject to VAT passed SAR 187,500 in any one year from 2022 to 2025, you are in Wave 25 of ZATCA e-invoicing. Your invoicing system must be connected to the Fatoora platform by 1 February 2027. A PDF invoice with a QR code is not enough any more.",
@@ -135,6 +137,7 @@ export const articlesEn: Article[] = [
       { question: "Do I need a full ERP system for Phase 2?", answer: "No. Many small businesses only need invoicing or accounting software that supports it. An ERP makes sense when you also need stock, purchasing, and several branches in one place." },
     ],
     service: { label: "See our API and system integration service", slug: "api-development-integration" },
+    alsoFor: ["erp-solutions", "custom-software-development", "crm-development"],
     sources: [{ label: "ZATCA: Wave 25 announcement, 24 July 2026", href: links.zatca }, { label: "Saudi Press Agency: Wave 25 announcement (Arabic)", href: links.spa }, { label: "ZATCA: Detailed Guidelines for E-Invoicing", href: links.zatcaGuide }, { label: "KPMG: Wave 25 threshold and date", href: links.kpmg }, { label: "Riv: e-invoicing violations table and fine cancellation initiative", href: links.fines }, { label: "Xrero: fines by repetition, from ZATCA's May 2024 guide", href: links.fines2 }],
   },
   {
@@ -537,6 +540,7 @@ export const articlesAr: Article[] = [
       { question: "هل أحتاج إلى نظام ERP كامل للمرحلة الثانية؟", answer: "لا. يكفي كثيراً من المنشآت الصغيرة برنامج فواتير أو محاسبة يدعمها. ويصبح ERP مناسباً عندما تحتاج أيضاً إلى إدارة المخزون والمشتريات وعدة فروع في مكان واحد." },
     ],
     service: { label: "اطلع على خدمة ربط الأنظمة وتطوير API", slug: "api-development-integration" },
+    alsoFor: ["erp-solutions", "custom-software-development", "crm-development"],
     sources: [{ label: "وكالة الأنباء السعودية: إعلان المجموعة 25", href: links.spa }, { label: "هيئة الزكاة والضريبة والجمارك: إعلان المجموعة 25 (بالإنجليزية)", href: links.zatca }, { label: "هيئة الزكاة والضريبة والجمارك: الدليل التفصيلي للفوترة الإلكترونية (بالإنجليزية)", href: links.zatcaGuide }, { label: "KPMG: حد المجموعة 25 وموعدها", href: links.kpmg }, { label: "Riv: جدول المخالفات ومبادرة إلغاء الغرامات", href: links.fines }, { label: "Xrero: الغرامات حسب التكرار من دليل الهيئة، مايو 2024", href: links.fines2 }],
   },
   {

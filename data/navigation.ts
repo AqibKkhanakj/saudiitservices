@@ -1,5 +1,6 @@
 export const primaryNav = [
   { href: "/services/", label: "Services" },
+  { href: "/work/", label: "Our work" },
   { href: "/industries/", label: "Industries" },
   { href: "/about/", label: "About" },
   { href: "/contact/", label: "Contact" },
@@ -8,6 +9,7 @@ export const primaryNav = [
 export const footerNav = {
   company: [
     { href: "/about/", label: "About" },
+    { href: "/work/", label: "Our work" },
     { href: "/blog/", label: "Articles" },
     { href: "/contact/", label: "Contact" },
     { href: "/quote/", label: "Request a quotation" },

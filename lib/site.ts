@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Earthscapes IT Solutions",
-  legalName: "Earthscape Saudia IT Solutions",
+  legalName: "Earthscapes IT Solutions",
   shortName: "EarthscapeSaudiaITSolutions",
   tagline: "Software development and IT services",
   description:

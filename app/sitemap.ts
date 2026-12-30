@@ -2,18 +2,21 @@ import type { MetadataRoute } from "next";
 import { articlesEn } from "@/data/articles";
 import { industries } from "@/data/industries";
 import { services } from "@/data/services";
+import { workPath } from "@/data/work";
 import { absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-12-29");
+  const lastModified = new Date("2026-12-30");
 
   const staticRoutes = [
     "/",
     "/about/",
     "/services/",
     "/industries/",
+    "/work/",
+    workPath,
     "/blog/",
     ...articlesEn.map((article) => `/blog/${article.slug}/`),
     "/contact/",

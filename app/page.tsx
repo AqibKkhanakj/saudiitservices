@@ -13,6 +13,7 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { siteConfig } from "@/lib/site";
 import { homeFaqs } from "@/data/home-faqs";
+import { WorkSection } from "@/components/work/WorkCard";
 import { FaqList } from "@/components/sections/FaqList";
 
 export const metadata = createMetadata({
@@ -124,7 +125,9 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <section className="bg-sand/70 py-20">
+      <WorkSection lang="en" />
+
+      <section className="py-20">
         <Container className="grid gap-10 lg:grid-cols-2">
           <SectionHeading
             eyebrow="Where we work"

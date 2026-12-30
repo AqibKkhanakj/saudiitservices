@@ -26,6 +26,7 @@ export function ContactForm({
       const response = await fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
         method: "POST",
         headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout(15000),
         body: formData,
       });
       const result = (await response.json()) as { success?: boolean | string };
@@ -33,6 +34,14 @@ export function ContactForm({
       form.reset();
       setStatus("sent");
     } catch {
+      // Service unavailable: hand the message to the visitor's own email app.
+      const body = [...formData.entries()]
+        .filter(([key, value]) => !key.startsWith("_") && key !== "intent" && value)
+        .map(([key, value]) => `${key}: ${value}`)
+        .join("\n");
+      window.location.assign(
+        `mailto:${siteConfig.email}?subject=${encodeURIComponent("Website enquiry")}&body=${encodeURIComponent(body)}`,
+      );
       setStatus("failed");
     }
   }
@@ -97,7 +106,7 @@ export function ContactForm({
       </button>
       <p role="status" className={`text-sm ${status === "failed" ? "text-red-700" : "text-emerald-700"}`}>
         {status === "sent" ? "Thank you. Your enquiry has been sent." : null}
-        {status === "failed" ? `The enquiry could not be sent. Please email ${siteConfig.email}.` : null}
+        {status === "failed" ? `Please press send in your email app, or email ${siteConfig.email}.` : null}
       </p>
     </form>
   );

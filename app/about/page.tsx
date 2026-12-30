@@ -51,6 +51,14 @@ export default function AboutPage() {
               capability and service quality. We treat that context seriously
               and keep recommendations tied to the client’s own operating goals.
             </p>
+            <p>
+              For GPR, utility, geophysical, and land surveying, see our survey
+              company,{" "}
+              <a href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener" className="font-semibold text-navy underline">
+                Earthscape Surveys
+              </a>
+              .
+            </p>
           </div>
           <div className="grid gap-4">
             {[

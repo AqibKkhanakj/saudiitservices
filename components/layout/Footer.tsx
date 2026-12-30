@@ -2,6 +2,7 @@ import Link from "next/link";
 import { MessageCircle } from "lucide-react";
 import { whatsappUrl } from "@/components/ar/ArBlocks";
 import { EnglishOnly } from "@/components/ar/EnglishOnly";
+import { industries } from "@/data/industries";
 import { services } from "@/data/services";
 import { assetPath } from "@/lib/asset";
 import { footerNav } from "@/data/navigation";
@@ -88,6 +89,26 @@ export function Footer() {
             </p>
           </div>
         </div>
+      </Container>
+      <Container className="pb-8 text-sm">
+        <h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-gold">
+          Industries we serve
+        </h2>
+        <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+          {industries.map((industry) => (
+            <li key={industry.slug}>
+              <Link href={`/industries/${industry.slug}/`} className="text-sand/75 hover:text-white">
+                {industry.title}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-6 text-sand/75">
+          Our survey company:{" "}
+          <a href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener" className="text-gold hover:text-white">
+            Earthscape Surveys – GPR, geophysical and land surveying
+          </a>
+        </p>
       </Container>
       <div className="border-t border-white/10">
         <Container className="flex flex-col gap-2 py-5 text-xs text-sand/60 sm:flex-row sm:items-center sm:justify-between">

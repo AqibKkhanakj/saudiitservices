@@ -23,6 +23,7 @@ export function ArQuoteForm() {
       const response = await fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
         method: "POST",
         headers: { Accept: "application/json" },
+        signal: AbortSignal.timeout(15000),
         body: data,
       });
       const result = (await response.json()) as { success?: boolean | string };
@@ -30,6 +31,14 @@ export function ArQuoteForm() {
       form.reset();
       setStatus("sent");
     } catch {
+      // Service unavailable: hand the message to the visitor's own email app.
+      const body = [...data.entries()]
+        .filter(([key, value]) => !key.startsWith("_") && key !== "intent" && value)
+        .map(([key, value]) => `${key}: ${value}`)
+        .join("\n");
+      window.location.assign(
+        `mailto:${siteConfig.email}?subject=${encodeURIComponent("طلب عرض سعر")}&body=${encodeURIComponent(body)}`,
+      );
       setStatus("failed");
     }
   }
@@ -65,7 +74,7 @@ export function ArQuoteForm() {
       </button>
       <p role="status" className={`text-sm ${status === "failed" ? "text-red-700" : "text-emerald-700"}`}>
         {status === "sent" ? "شكراً لكم، تم إرسال طلبكم." : null}
-        {status === "failed" ? `تعذر إرسال الطلب. يرجى مراسلتنا على ${siteConfig.email}` : null}
+        {status === "failed" ? `يرجى الضغط على إرسال في تطبيق البريد، أو مراسلتنا على ${siteConfig.email}` : null}
       </p>
     </form>
   );

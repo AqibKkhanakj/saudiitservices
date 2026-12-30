@@ -9,6 +9,7 @@ import { GuideLinks } from "@/components/blog/GuideLinks";
 import { FaqList } from "@/components/sections/FaqList";
 import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { WorkSection } from "@/components/work/WorkCard";
 import { siteConfig } from "@/lib/site";
 import { Container } from "@/components/ui/Container";
 
@@ -36,7 +37,8 @@ export default function Page() {
           <ArServiceGrid />
         </Container>
       </section>
-      <section className="bg-sand/70 py-14">
+      <WorkSection lang="ar" />
+      <section className="py-14">
         <Container>
           <h2 className="text-3xl text-navy">المدن التي نخدمها</h2>
           <p className="mt-4 leading-8 text-muted">من مكتبينا في الرياض والخبر نخدم الشركات في المدن الرئيسية في السعودية.</p>

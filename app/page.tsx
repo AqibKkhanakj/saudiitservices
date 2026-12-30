@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceIcon } from "@/components/icons/ServiceIcon";
+import { GuideLinks } from "@/components/blog/GuideLinks";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -214,6 +215,7 @@ export default function HomePage() {
         </Container>
       </section>
 
+      <GuideLinks lang="en" title="Guides for Saudi businesses" />
       <CtaBand />
     </>
   );

@@ -86,7 +86,7 @@ export function organizationJsonLd() {
       email: siteConfig.email,
       contactType: "sales",
       areaServed: "SA",
-      availableLanguage: ["en"],
+      availableLanguage: ["en", "ar"],
     },
     knowsAbout: [
       "Web development",

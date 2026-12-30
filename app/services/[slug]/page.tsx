@@ -53,7 +53,7 @@ export default async function ServiceDetailPage({
   if (!service) notFound();
 
   const related = getRelatedServices(service);
-  const guides = articlesEn.filter((a) => a.service.slug === service.slug);
+  const guides = articlesEn.filter((a) => a.service.slug === service.slug || a.alsoFor?.includes(service.slug));
   const served = industries.filter((i) => i.relatedServices.includes(service.slug));
 
   return (

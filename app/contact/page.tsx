@@ -7,7 +7,7 @@ import { ContactForm } from "@/components/forms/ContactForm";
 export const metadata = createMetadata({
   title: "Contact Us | Riyadh and Al Khobar",
   description:
-    "Contact Earthscape IT Solutions for consultations, software project enquiries, and IT discussions. Head office in Riyadh and operations office in Al Khobar, Saudi Arabia.",
+    "Contact Earthscape IT Solutions for consultations and software or IT project enquiries. Head office in Riyadh and operations office in Al Khobar, Saudi Arabia.",
   path: "/contact/",
 });
 

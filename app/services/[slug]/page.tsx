@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articlesEn } from "@/data/articles";
+import { industries } from "@/data/industries";
 import { getRelatedServices, getService, services } from "@/data/services";
 import {
   breadcrumbJsonLd,
@@ -53,6 +54,7 @@ export default async function ServiceDetailPage({
 
   const related = getRelatedServices(service);
   const guides = articlesEn.filter((a) => a.service.slug === service.slug);
+  const served = industries.filter((i) => i.relatedServices.includes(service.slug));
 
   return (
     <>
@@ -216,6 +218,23 @@ export default async function ServiceDetailPage({
                 <li key={a.slug}>
                   <Link href={`/blog/${a.slug}/`} className="font-semibold text-navy underline">
                     {a.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
+      )}
+
+      {served.length > 0 && (
+        <section className="pb-16">
+          <Container>
+            <SectionHeading title={`${service.shortTitle} by industry`} />
+            <ul className="mt-6 flex flex-wrap gap-3">
+              {served.map((i) => (
+                <li key={i.slug}>
+                  <Link href={`/industries/${i.slug}/`} className="block rounded-full border border-line bg-white px-4 py-2 font-semibold text-navy hover:border-gold/50">
+                    {i.title}
                   </Link>
                 </li>
               ))}

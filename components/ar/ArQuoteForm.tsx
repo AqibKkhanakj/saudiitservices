@@ -8,7 +8,7 @@ import { siteConfig } from "@/lib/site";
 const field = "mt-2 w-full rounded-xl border border-line bg-cream px-3 py-3 text-base text-ink outline-none ring-gold focus:ring-2";
 const label = "block text-sm font-medium text-navy";
 
-/** Emails the request through FormSubmit; the website itself stores nothing. */
+/** Emails the request through Web3Forms; the website itself stores nothing. */
 export function ArQuoteForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "failed">("idle");
 
@@ -16,25 +16,23 @@ export function ArQuoteForm() {
     event.preventDefault();
     const form = event.currentTarget;
     const data = new FormData(form);
-    data.append("_subject", "Website quotation request (Arabic)");
-    data.append("_template", "table");
+    data.append("subject", "Website quotation request (Arabic)");
+    data.append("access_key", siteConfig.web3formsKey);
     setStatus("sending");
-    // The email service can be slow to answer, so wait briefly and never open
-    // another app. Only an explicit refusal or network error counts as failure.
-    const request = fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
-      method: "POST",
-      headers: { Accept: "application/json" },
-      body: data,
-    })
-      .then((response) => response.json())
-      .then((result: { success?: boolean | string }) => String(result.success) === "true")
-      .catch(() => false);
-    const accepted = await Promise.race([
-      request,
-      new Promise<boolean>((resolve) => setTimeout(() => resolve(true), 6000)),
-    ]);
-    if (accepted) form.reset();
-    setStatus(accepted ? "sent" : "failed");
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: data,
+        signal: AbortSignal.timeout(20000),
+      });
+      const result = (await response.json()) as { success?: boolean };
+      if (!response.ok || !result.success) throw new Error("not sent");
+      form.reset();
+      setStatus("sent");
+    } catch {
+      setStatus("failed");
+    }
   }
 
   return (
@@ -62,12 +60,12 @@ export function ArQuoteForm() {
         تفاصيل المشروع
         <textarea name="message" required rows={5} placeholder="اذكر احتياج العمل والمدة المطلوبة وأي أنظمة تستخدمونها حالياً." className={field} />
       </label>
-      <input type="text" name="_honey" className="hidden" tabIndex={-1} autoComplete="off" />
+      <input type="text" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />
       <button type="submit" disabled={status === "sending"} className="inline-flex w-full items-center justify-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-navy-mid disabled:opacity-70 sm:w-auto">
         {status === "sending" ? "جارٍ الإرسال..." : "إرسال الطلب"}
       </button>
       <p role="status" className={`text-sm ${status === "failed" ? "text-red-700" : "text-emerald-700"}`}>
-        {status === "sent" ? `شكراً لكم، تم تقديم طلبكم. إذا لم يصلكم رد، يرجى مراسلتنا على ${siteConfig.email}` : null}
+        {status === "sent" ? "شكراً لكم، تم إرسال طلبكم." : null}
         {status === "failed" ? `تعذر إرسال الطلب. يرجى مراسلتنا على ${siteConfig.email}` : null}
       </p>
     </form>

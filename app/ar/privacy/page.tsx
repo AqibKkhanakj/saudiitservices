@@ -5,7 +5,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata = createArMetadata(
   "سياسة الخصوصية",
-  "سياسة الخصوصية لموقع Earthscape IT Solutions ونماذج الاستفسار.",
+  "سياسة الخصوصية لموقع Earthscape IT Solutions: البيانات التي تُرسل عبر نماذج الاستفسار وكيف نستخدمها ونحميها.",
   "/privacy/",
 );
 

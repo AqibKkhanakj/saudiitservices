@@ -19,28 +19,22 @@ export function ArQuoteForm() {
     data.append("_subject", "Website quotation request (Arabic)");
     data.append("_template", "table");
     setStatus("sending");
-    try {
-      const response = await fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
-        method: "POST",
-        headers: { Accept: "application/json" },
-        signal: AbortSignal.timeout(15000),
-        body: data,
-      });
-      const result = (await response.json()) as { success?: boolean | string };
-      if (!response.ok || String(result.success) !== "true") throw new Error("not sent");
-      form.reset();
-      setStatus("sent");
-    } catch {
-      // Service unavailable: hand the message to the visitor's own email app.
-      const body = [...data.entries()]
-        .filter(([key, value]) => !key.startsWith("_") && key !== "intent" && value)
-        .map(([key, value]) => `${key}: ${value}`)
-        .join("\n");
-      window.location.assign(
-        `mailto:${siteConfig.email}?subject=${encodeURIComponent("طلب عرض سعر")}&body=${encodeURIComponent(body)}`,
-      );
-      setStatus("failed");
-    }
+    // The email service can be slow to answer, so wait briefly and never open
+    // another app. Only an explicit refusal or network error counts as failure.
+    const request = fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
+      method: "POST",
+      headers: { Accept: "application/json" },
+      body: data,
+    })
+      .then((response) => response.json())
+      .then((result: { success?: boolean | string }) => String(result.success) === "true")
+      .catch(() => false);
+    const accepted = await Promise.race([
+      request,
+      new Promise<boolean>((resolve) => setTimeout(() => resolve(true), 6000)),
+    ]);
+    if (accepted) form.reset();
+    setStatus(accepted ? "sent" : "failed");
   }
 
   return (
@@ -73,8 +67,8 @@ export function ArQuoteForm() {
         {status === "sending" ? "جارٍ الإرسال..." : "إرسال الطلب"}
       </button>
       <p role="status" className={`text-sm ${status === "failed" ? "text-red-700" : "text-emerald-700"}`}>
-        {status === "sent" ? "شكراً لكم، تم إرسال طلبكم." : null}
-        {status === "failed" ? `يرجى الضغط على إرسال في تطبيق البريد، أو مراسلتنا على ${siteConfig.email}` : null}
+        {status === "sent" ? `شكراً لكم، تم تقديم طلبكم. إذا لم يصلكم رد، يرجى مراسلتنا على ${siteConfig.email}` : null}
+        {status === "failed" ? `تعذر إرسال الطلب. يرجى مراسلتنا على ${siteConfig.email}` : null}
       </p>
     </form>
   );

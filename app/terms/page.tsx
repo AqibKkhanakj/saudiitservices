@@ -4,7 +4,7 @@ import { PageHero } from "@/components/sections/PageHero";
 
 export const metadata = createMetadata({
   title: "Terms of Use",
-  description: "Terms of use for the Earthscape IT Solutions website.",
+  description: "Terms of use for the Earthscape IT Solutions website: how its content, enquiry forms, and links may be used.",
   path: "/terms/",
 });
 

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getIndustry, industries } from "@/data/industries";
+import { industryDepth } from "@/data/industry-depth";
 import { getService } from "@/data/services";
 import { breadcrumbJsonLd, createMetadata, faqJsonLd } from "@/lib/seo";
 import { Container } from "@/components/ui/Container";
@@ -43,6 +44,8 @@ export default async function IndustryDetailPage({
   const industry = getIndustry(slug);
   if (!industry) notFound();
 
+  const depth = industryDepth[industry.slug].en;
+  const faqs = [...industry.faqs, ...depth.faqs];
   const related = industry.relatedServices
     .map((serviceSlug) => getService(serviceSlug))
     .filter((item) => Boolean(item));
@@ -56,7 +59,7 @@ export default async function IndustryDetailPage({
             { name: "Industries", path: "/industries/" },
             { name: industry.title, path: `/industries/${industry.slug}/` },
           ]),
-          faqJsonLd(industry.faqs),
+          faqJsonLd(faqs),
         ]}
       />
       <PageHero
@@ -74,6 +77,7 @@ export default async function IndustryDetailPage({
           {industry.intro.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
+          <p>{depth.more}</p>
         </Container>
       </section>
       <section className="bg-sand/70 py-16">
@@ -102,6 +106,24 @@ export default async function IndustryDetailPage({
           </div>
         </Container>
       </section>
+      {[
+        { title: `Where ${industry.title.toLowerCase()} projects usually start`, items: depth.start },
+        { title: "What to measure", items: depth.measures },
+      ].map((group) => (
+        <section key={group.title} className="pb-16">
+          <Container>
+            <SectionHeading title={group.title} />
+            <div className="mt-8 grid gap-4 md:grid-cols-3">
+              {group.items.map((item) => (
+                <article key={item.title} className="rounded-3xl border border-line bg-white p-6">
+                  <h3 className="font-semibold text-navy">{item.title}</h3>
+                  <p className="mt-3 text-sm leading-6 text-muted">{item.description}</p>
+                </article>
+              ))}
+            </div>
+          </Container>
+        </section>
+      ))}
       <section className="bg-sand/70 py-16">
         <Container>
           <SectionHeading
@@ -148,7 +170,7 @@ export default async function IndustryDetailPage({
       <section className="pb-16">
         <Container>
           <SectionHeading title="Questions organisations often ask" />
-          <FaqList faqs={industry.faqs} />
+          <FaqList faqs={faqs} />
         </Container>
       </section>
       <GuideLinks lang="en" title="Helpful guides" services={industry.relatedServices} />

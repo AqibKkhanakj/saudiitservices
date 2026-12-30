@@ -622,7 +622,7 @@ export const industries: Industry[] = [
     title: "Energy and Utilities",
     summary:
       "Operational, asset, and reporting systems for energy services, facilities, and industrial support organisations.",
-    seoTitle: "IT Solutions for Energy and Utilities Organisations in Saudi Arabia",
+    seoTitle: "IT Solutions for Energy and Utilities in Saudi Arabia",
     seoDescription:
       "IT solutions for energy services and utilities support companies: field operations, asset records, integration, and management reporting.",
     keywords: [

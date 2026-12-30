@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { services } from "@/data/services";
+import { siteConfig } from "@/lib/site";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -14,6 +15,7 @@ export function ContactForm({
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
   const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
+  const whatsapp = `https://wa.me/${siteConfig.phones[0].tel.replace("+", "")}`;
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -24,11 +26,22 @@ export function ContactForm({
       return;
     }
 
+    // Without a form service key, hand the enquiry to WhatsApp so it still reaches us.
     if (!accessKey) {
-      setStatus("error");
-      setMessage(
-        "The enquiry form is not connected yet. Add a Web3Forms access key before launch, or email us directly.",
-      );
+      const lines = [
+        ["Name", "name"],
+        ["Company", "company"],
+        ["Email", "email"],
+        ["Phone", "phone"],
+        ["Service", "service"],
+        ["City", "city"],
+        ["Details", "message"],
+      ].flatMap(([title, name]) => {
+        const value = String(formData.get(name) ?? "").trim();
+        return value ? [`${title}: ${value}`] : [];
+      });
+      const text = [`Hello, I would like to send a ${intent} request.`, ...lines].join("\n");
+      window.location.assign(`${whatsapp}?text=${encodeURIComponent(text)}`);
       return;
     }
 
@@ -68,8 +81,8 @@ export function ContactForm({
       <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />
       <div className="grid gap-4 sm:grid-cols-2">
         <Field label="Full name" name="name" required />
-        <Field label="Company" name="company" required />
-        <Field label="Work email" name="email" type="email" required />
+        <Field label="Company" name="company" required={Boolean(accessKey)} />
+        <Field label="Work email" name="email" type="email" required={Boolean(accessKey)} />
         <Field label="Phone" name="phone" type="tel" />
       </div>
       <label className="block text-sm font-medium text-navy">
@@ -118,8 +131,17 @@ export function ContactForm({
         disabled={status === "submitting"}
         className="inline-flex w-full items-center justify-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-navy-mid disabled:opacity-70 sm:w-auto"
       >
-        {status === "submitting" ? "Sending..." : "Send enquiry"}
+        {!accessKey ? "Send on WhatsApp" : status === "submitting" ? "Sending..." : "Send enquiry"}
       </button>
+      {!accessKey ? (
+        <p className="text-sm leading-6 text-muted">
+          WhatsApp opens with your details filled in, ready to review and send. You can also email{" "}
+          <a className="font-medium text-navy underline" href={`mailto:${siteConfig.email}`}>
+            {siteConfig.email}
+          </a>
+          .
+        </p>
+      ) : null}
       {message ? (
         <p
           className={`text-sm ${status === "success" ? "text-emerald-700" : "text-red-700"}`}

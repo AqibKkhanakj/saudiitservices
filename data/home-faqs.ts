@@ -1,6 +1,6 @@
 export const homeFaqs = [
   {
-    question: "What IT services does Earthscape Saudia IT Solutions provide?",
+    question: "What IT services does Earthscape IT Solutions provide?",
     answer:
       "We provide web development, mobile app development, custom software, business process automation, CRM, ERP support, business intelligence, data platforms, IT business analysis, IT project management, product management, API integration, and digital transformation consulting.",
   },

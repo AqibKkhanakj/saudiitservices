@@ -31,7 +31,7 @@ export default function PrivacyPage() {
           </p>
           <p>
             When you press Send enquiry, the form is delivered to our email
-            through the FormSubmit service, under its own terms. WhatsApp is
+            through the Web3Forms service, under its own terms. WhatsApp is
             used only if you choose a WhatsApp button on the website.
           </p>
           <p>

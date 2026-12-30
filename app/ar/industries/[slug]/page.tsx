@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getArService } from "@/data/ar";
 import { arIndustries, getArIndustry } from "@/data/ar-industries";
 import { getIndustry } from "@/data/industries";
+import { industryDepth } from "@/data/industry-depth";
 import { breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
 import { createArMetadata } from "@/lib/seo-ar";
 import { ArActions, ArCards, ArCta } from "@/components/ar/ArBlocks";
@@ -26,21 +27,30 @@ export default async function Page({ params }: Props) {
   const i = getArIndustry((await params).slug);
   if (!i) notFound();
   const path = `/ar/industries/${i.slug}/`;
+  const depth = industryDepth[i.slug].ar;
+  const faqs = [i.faq, ...depth.faqs];
   const related = (getIndustry(i.slug)?.relatedServices ?? []).flatMap((slug) => getArService(slug) ?? []);
   return (
     <>
       <JsonLd
         data={[
           breadcrumbJsonLd([{ name: "الرئيسية", path: "/ar/" }, { name: "القطاعات", path: "/ar/industries/" }, { name: i.title, path }]),
-          faqJsonLd([i.faq]),
+          faqJsonLd(faqs),
         ]}
       />
       <PageHero title={i.h1} description={i.summary} breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "القطاعات", href: "/ar/industries/" }, { name: i.title }]}>
         <ArActions />
       </PageHero>
-      <Container className="pt-14"><p className="max-w-3xl text-lg leading-9 text-muted">{i.intro}</p></Container>
+      <Container className="pt-14">
+        <div className="max-w-3xl space-y-5 text-lg leading-9 text-muted">
+          <p>{i.intro}</p>
+          <p>{depth.more}</p>
+        </div>
+      </Container>
       <ArCards title="التحديات الشائعة" items={i.challenges} />
       <ArCards title="الحلول التي نقدمها" items={i.solutions} />
+      <ArCards title="من أين يبدأ العمل عادةً" items={depth.start.map((x) => [x.title, x.description])} />
+      <ArCards title="مؤشرات تستحق المتابعة" items={depth.measures.map((x) => [x.title, x.description])} />
       <section className="pb-14">
         <Container>
           <h2 className="text-3xl text-navy">مثال توضيحي</h2>
@@ -66,8 +76,8 @@ export default async function Page({ params }: Props) {
       </section>
       <section className="pb-16">
         <Container>
-          <h2 className="text-3xl text-navy">سؤال شائع</h2>
-          <FaqList faqs={[i.faq]} />
+          <h2 className="text-3xl text-navy">أسئلة شائعة</h2>
+          <FaqList faqs={faqs} />
         </Container>
       </section>
       <GuideLinks lang="ar" title="أدلة مفيدة" services={related.map((s) => s.slug)} />

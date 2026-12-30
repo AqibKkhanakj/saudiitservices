@@ -29,10 +29,11 @@ function BarChart({ label, suffix, items }: { label: string; suffix: string; ite
 }
 
 // Government, vendor and law or audit firm pages pass a normal link; other IT sellers cited for prices get nofollow.
-const officialSource = /^https:\/\/(www\.)?(zatca\.gov\.sa|misa\.gov\.sa|scbc\.gov\.sa|microsoft\.com|learn\.microsoft\.com|salla\.com|zid\.sa|kpmg\.com|cms\.law|gowlingwlg\.com)\//;
+const officialSource = /^https:\/\/(www\.)?(zatca\.gov\.sa|spa\.gov\.sa|misa\.gov\.sa|scbc\.gov\.sa|microsoft\.com|learn\.microsoft\.com|salla\.com|zid\.sa|kpmg\.com|cms\.law|gowlingwlg\.com)\//;
 
 export function ArticleBody({ article, path, lang }: { article: Article; path: string; lang: "en" | "ar" }) {
-  const label = lang === "ar" ? { faq: "أسئلة شائعة", source: "المصادر", contents: "في هذا المقال", updated: "آخر تحديث: 29 ديسمبر 2026" } : { faq: "Common questions", source: "Sources", contents: "In this article", updated: "Last updated: 29 December 2026" };
+  const date = new Date(`${article.published}T00:00:00Z`).toLocaleDateString(lang === "ar" ? "ar-u-nu-latn-ca-gregory" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const label = lang === "ar" ? { faq: "أسئلة شائعة", source: "المصادر", contents: "في هذا المقال", updated: `آخر تحديث: ${date}` } : { faq: "Common questions", source: "Sources", contents: "In this article", updated: `Last updated: ${date}` };
   return (
     <>
       <JsonLd

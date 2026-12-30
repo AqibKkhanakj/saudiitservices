@@ -30,9 +30,9 @@ export default function PrivacyPage() {
             enquiry.
           </p>
           <p>
-            Form submissions are processed through Web3Forms so the message can
-            be delivered by email. Their handling of technical submission data
-            is governed by their own terms.
+            The forms open WhatsApp with what you typed. It reaches us only after
+            you press send there, and the message is subject to WhatsApp&apos;s
+            terms. The website does not store it.
           </p>
           <p>
             We do not sell enquiry information. We retain correspondence for as

@@ -8,7 +8,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 export const metadata = createMetadata({
   title: "About",
   description:
-    "Learn how Earthscape IT Solutions approaches software development, IT consulting, and digital transformation for organisations locally and worldwide.",
+    "Learn how Earthscapes IT Solutions approaches software development, IT consulting, and digital transformation for organisations locally and worldwide.",
   path: "/about/",
 });
 
@@ -24,7 +24,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About"
         title="An IT services partner focused on useful systems, not inflated claims"
-        description="Earthscape IT Solutions is an IT company. We design and deliver software, systems, and consulting for organisations locally, across the region, and worldwide. Published information stays limited to what can be stated accurately."
+        description="Earthscapes IT Solutions is an IT company. We design and deliver software, systems, and consulting for organisations locally, across the region, and worldwide. Published information stays limited to what can be stated accurately."
         breadcrumbs={[
           { name: "Home", href: "/" },
           { name: "About" },

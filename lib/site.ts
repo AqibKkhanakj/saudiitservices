@@ -9,6 +9,8 @@ export const siteConfig = {
   locale: "en_SA",
   language: "en",
   email: "info@earthscapesurvey.com",
+  // Public Web3Forms form id (safe in client code); enquiries go to the email above.
+  web3formsKey: "83c681c8-21b0-4168-8d00-445681c8bc89",
   phones: [
     { display: "+966 56 853 2603", tel: "+966568532603" },
     { display: "+966 55 679 8661", tel: "+966556798661" },

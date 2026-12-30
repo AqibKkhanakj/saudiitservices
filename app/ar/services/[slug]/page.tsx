@@ -30,7 +30,7 @@ export default async function Page({ params }: Props) {
   const path = `/ar/services/${s.slug}/`;
   const depth = arServiceDepth[s.slug];
   const faqs = [...s.faqs, ...depth.faqs];
-  const guides = articlesAr.filter((a) => a.service.slug === s.slug);
+  const guides = articlesAr.filter((a) => a.service.slug === s.slug || a.alsoFor?.includes(s.slug));
   const links = [
     { title: "خدمات مرتبطة", items: (getService(s.slug)?.related ?? []).flatMap((slug) => getArService(slug) ?? []).map((x) => ({ href: `/ar/services/${x.slug}/`, label: x.title })) },
     {

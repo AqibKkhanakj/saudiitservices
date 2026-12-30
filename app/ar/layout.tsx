@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { assetPath } from "@/lib/asset";
+import { arIndustries } from "@/data/ar-industries";
 import { siteConfig } from "@/lib/site";
 import { Container } from "@/components/ui/Container";
 import "./ar.css";
@@ -12,6 +13,16 @@ export default function ArabicLayout({ children }: { children: ReactNode }) {
         <Container>
           <p>المكتب الرئيسي: مبنى 7812، شارع الهواري، حي الملز، الرياض 12831</p>
           <p>مكتب المنطقة الشرقية: مبنى 3532، شارع الثامن والعشرون، حي الثقبة، الخبر 34625</p>
+          <p className="mt-6 font-semibold text-gold">القطاعات التي نخدمها</p>
+          <p className="flex flex-wrap gap-x-5">
+            {arIndustries.map((i) => (
+              <a key={i.slug} className="hover:text-white" href={assetPath(`/ar/industries/${i.slug}/`)}>{i.title}</a>
+            ))}
+          </p>
+          <p className="mt-4">
+            شركتنا للمساحة:{" "}
+            <a className="text-gold hover:text-white" href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener">إيرث سكيب للمسح الراداري والجيوفيزيائي ومساحة الأراضي</a>
+          </p>
           <p className="mt-4 flex flex-wrap gap-x-6">
             <a className="hover:text-white" href={assetPath("/ar/quote/")}>طلب عرض سعر</a>
             <a className="hover:text-white" href={assetPath("/ar/privacy/")}>سياسة الخصوصية</a>

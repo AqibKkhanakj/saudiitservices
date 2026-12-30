@@ -63,6 +63,7 @@ export function organizationJsonLd() {
     name: siteConfig.name,
     legalName: siteConfig.legalName,
     url: siteConfig.url,
+    sameAs: ["https://www.linkedin.com/company/earthscape-it-solutions/"],
     email: siteConfig.email,
     telephone: siteConfig.phones.map((phone) => phone.tel),
     logo: `${siteConfig.url}/logo.png`,

@@ -112,7 +112,7 @@ export function Footer() {
         <p className="mt-2 text-sand/75">
           Our survey company:{" "}
           <a href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener" className="text-gold hover:text-white">
-            Earthscape Surveys – GPR, geophysical and land surveying
+            Earthscapes Surveys – GPR, geophysical and land surveying
           </a>
         </p>
       </Container>

@@ -8,6 +8,11 @@ type PageSeo = {
   keywords?: string[];
 };
 
+/** Google cuts long titles, so the brand suffix is left off when it does not fit. */
+export function pageTitle(title: string) {
+  return `${title} | ${siteConfig.name}`.length > 65 ? { absolute: title } : title;
+}
+
 export function createMetadata({
   title,
   description,
@@ -17,7 +22,7 @@ export function createMetadata({
   const url = absoluteUrl(path);
 
   return {
-    title,
+    title: pageTitle(title),
     description,
     keywords,
     alternates: {

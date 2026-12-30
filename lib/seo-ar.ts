@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import { absoluteUrl, siteConfig } from "@/lib/site";
 
 /** `path` is the English path; the Arabic page lives at /ar + path. */
@@ -6,7 +7,7 @@ export function createArMetadata(title: string, description: string, path: strin
   const url = absoluteUrl(`/ar${path}`);
   const en = absoluteUrl(path);
   return {
-    title,
+    title: pageTitle(title),
     description,
     alternates: { canonical: url, languages: { ar: url, en, "x-default": en } },
     openGraph: {

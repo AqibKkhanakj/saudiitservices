@@ -1,44 +1,50 @@
 "use client";
 
-import type { FormEvent } from "react";
+import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { services } from "@/data/services";
 import { siteConfig } from "@/lib/site";
+
+type Status = "idle" | "sending" | "sent" | "failed";
 
 export function ContactForm({
   intent = "consultation",
 }: {
   intent?: "consultation" | "quotation" | "enquiry";
 }) {
-  const whatsapp = `https://wa.me/${siteConfig.phones[0].tel.replace("+", "")}`;
+  const [status, setStatus] = useState<Status>("idle");
 
-  /** Opens WhatsApp with the details filled in; nothing is stored on the website. */
-  function onSubmit(event: FormEvent<HTMLFormElement>) {
+  /** Emails the enquiry through FormSubmit; the website itself stores nothing. */
+  async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const formData = new FormData(event.currentTarget);
-    const lines = [
-      ["Name", "name"],
-      ["Company", "company"],
-      ["Email", "email"],
-      ["Phone", "phone"],
-      ["Service", "service"],
-      ["City", "city"],
-      ["Details", "message"],
-    ].flatMap(([title, name]) => {
-      const value = String(formData.get(name) ?? "").trim();
-      return value ? [`${title}: ${value}`] : [];
-    });
-    const text = [`Hello, I would like to send a ${intent} request.`, ...lines].join("\n");
-    window.location.assign(`${whatsapp}?text=${encodeURIComponent(text)}`);
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+    formData.append("_subject", `Website ${intent} request`);
+    formData.append("_template", "table");
+    setStatus("sending");
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: formData,
+      });
+      const result = (await response.json()) as { success?: boolean | string };
+      if (!response.ok || String(result.success) !== "true") throw new Error("not sent");
+      form.reset();
+      setStatus("sent");
+    } catch {
+      setStatus("failed");
+    }
   }
 
   return (
     <form onSubmit={onSubmit} className="space-y-4 rounded-3xl border border-line bg-white p-6 shadow-sm sm:p-8">
       <input type="hidden" name="intent" value={intent} />
+      <input type="text" name="_honey" className="hidden" tabIndex={-1} autoComplete="off" />
       <div className="grid gap-4 sm:grid-cols-2">
         <Field label="Full name" name="name" required />
         <Field label="Company" name="company" />
-        <Field label="Work email" name="email" type="email" />
+        <Field label="Work email" name="email" type="email" required />
         <Field label="Phone" name="phone" type="tel" />
       </div>
       <label className="block text-sm font-medium text-navy">
@@ -84,16 +90,14 @@ export function ContactForm({
       </label>
       <button
         type="submit"
-        className="inline-flex w-full items-center justify-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-navy-mid sm:w-auto"
+        disabled={status === "sending"}
+        className="inline-flex w-full items-center justify-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-navy-mid disabled:opacity-70 sm:w-auto"
       >
-        Send on WhatsApp
+        {status === "sending" ? "Sending..." : "Send enquiry"}
       </button>
-      <p className="text-sm leading-6 text-muted">
-        WhatsApp opens with your details filled in, ready to review and send. You can also email{" "}
-        <a className="font-medium text-navy underline" href={`mailto:${siteConfig.email}`}>
-          {siteConfig.email}
-        </a>
-        .
+      <p role="status" className={`text-sm ${status === "failed" ? "text-red-700" : "text-emerald-700"}`}>
+        {status === "sent" ? "Thank you. Your enquiry has been sent." : null}
+        {status === "failed" ? `The enquiry could not be sent. Please email ${siteConfig.email}.` : null}
       </p>
     </form>
   );

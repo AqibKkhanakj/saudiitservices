@@ -7,7 +7,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata = createArMetadata(
   "من نحن | شركة برمجيات في السعودية",
-  "تعرف على Earthscape IT Solutions، شركة برمجيات واستشارات تقنية مكتبها الرئيسي في الرياض ومكتب عملياتها في الخبر.",
+  "تعرف على Earthscapes IT Solutions، شركة برمجيات واستشارات تقنية مكتبها الرئيسي في الرياض ومكتب عملياتها في الخبر.",
   "/about/",
 );
 
@@ -24,7 +24,7 @@ export default function Page() {
       <JsonLd data={breadcrumbJsonLd([{ name: "الرئيسية", path: "/ar/" }, { name: "من نحن", path: "/ar/about/" }])} />
       <PageHero
         title="شريك تقني يركز على أنظمة مفيدة"
-        description="Earthscape IT Solutions شركة تقنية معلومات تصمم وتنفذ البرمجيات والأنظمة وتقدم استشارات تقنية للشركات في السعودية والمنطقة والعالم."
+        description="Earthscapes IT Solutions شركة تقنية معلومات تصمم وتنفذ البرمجيات والأنظمة وتقدم استشارات تقنية للشركات في السعودية والمنطقة والعالم."
         breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "من نحن" }]}
       >
         <ArActions />

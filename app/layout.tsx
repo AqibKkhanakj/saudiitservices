@@ -31,8 +31,8 @@ const arabic = IBM_Plex_Sans_Arabic({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Earthscape IT Solutions | Software Development & IT Services",
-    template: "%s | Earthscape IT Solutions",
+    default: "Earthscapes IT Solutions | Software Development & IT Services",
+    template: "%s | Earthscapes IT Solutions",
   },
   description: siteConfig.description,
   applicationName: siteConfig.name,
@@ -60,13 +60,13 @@ export const metadata: Metadata = {
     locale: siteConfig.locale,
     url: siteConfig.url,
     siteName: siteConfig.name,
-    title: "Earthscape IT Solutions | Software Development & IT Services",
+    title: "Earthscapes IT Solutions | Software Development & IT Services",
     description: siteConfig.description,
     images: [{ url: "/og.png", width: 1200, height: 630, alt: siteConfig.name }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Earthscape IT Solutions | Software Development & IT Services",
+    title: "Earthscapes IT Solutions | Software Development & IT Services",
     description: siteConfig.description,
     images: ["/og.png"],
   },

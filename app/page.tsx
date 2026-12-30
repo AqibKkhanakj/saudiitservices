@@ -64,7 +64,7 @@ export default function HomePage() {
               Software Development and IT Services in Saudi Arabia
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-sand/80">
-              Earthscape IT Solutions helps SMEs, startups, and enterprises design,
+              Earthscapes IT Solutions helps SMEs, startups, and enterprises design,
               build, and improve the systems behind growth: websites, mobile
               apps, custom software, ERP, CRM, automation, data platforms, and
               IT consulting. We work with organisations locally, across the

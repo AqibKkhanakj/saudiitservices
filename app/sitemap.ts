@@ -9,6 +9,8 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-12-29");
 
+  const articleDates = new Map(articlesEn.map((article) => [`/blog/${article.slug}/`, new Date(article.published)]));
+
   const staticRoutes = [
     "/",
     "/about/",
@@ -25,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticRoutes.map((path) => ({
       url: absoluteUrl(path),
-      lastModified,
+      lastModified: articleDates.get(path) ?? lastModified,
       changeFrequency: "monthly" as const,
       priority: path === "/" ? 1 : 0.7,
     })),

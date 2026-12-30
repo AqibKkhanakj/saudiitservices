@@ -28,6 +28,9 @@ function BarChart({ label, suffix, items }: { label: string; suffix: string; ite
   );
 }
 
+// Government, vendor and law or audit firm pages pass a normal link; other IT sellers cited for prices get nofollow.
+const officialSource = /^https:\/\/(www\.)?(zatca\.gov\.sa|misa\.gov\.sa|scbc\.gov\.sa|microsoft\.com|learn\.microsoft\.com|salla\.com|zid\.sa|kpmg\.com|cms\.law|gowlingwlg\.com)\//;
+
 export function ArticleBody({ article, path, lang }: { article: Article; path: string; lang: "en" | "ar" }) {
   const label = lang === "ar" ? { faq: "أسئلة شائعة", source: "المصادر", contents: "في هذا المقال", updated: "آخر تحديث: 29 ديسمبر 2026" } : { faq: "Common questions", source: "Sources", contents: "In this article", updated: "Last updated: 29 December 2026" };
   return (
@@ -106,7 +109,7 @@ export function ArticleBody({ article, path, lang }: { article: Article; path: s
           <p className="font-semibold">{label.source}</p>
           <ul className="mt-2 space-y-1">
             {article.sources.map((source) => (
-              <li key={source.href}><a href={source.href} rel="noopener" className="underline">{source.label}</a></li>
+              <li key={source.href}><a href={source.href} rel={officialSource.test(source.href) ? "noopener" : "noopener nofollow"} className="underline">{source.label}</a></li>
             ))}
           </ul>
         </div>

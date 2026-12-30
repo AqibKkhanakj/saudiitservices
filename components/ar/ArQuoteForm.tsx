@@ -1,30 +1,37 @@
 "use client";
 
-import type { FormEvent } from "react";
+import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { arServices } from "@/data/ar";
-import { whatsappUrl } from "@/components/ar/ArBlocks";
+import { siteConfig } from "@/lib/site";
 
 const field = "mt-2 w-full rounded-xl border border-line bg-cream px-3 py-3 text-base text-ink outline-none ring-gold focus:ring-2";
 const label = "block text-sm font-medium text-navy";
 
-/** Opens WhatsApp with the details filled in; nothing is stored on the website. */
+/** Emails the request through FormSubmit; the website itself stores nothing. */
 export function ArQuoteForm() {
-  function onSubmit(event: FormEvent<HTMLFormElement>) {
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "failed">("idle");
+
+  async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const lines = [
-      ["الاسم", "name"],
-      ["الشركة", "company"],
-      ["المدينة", "city"],
-      ["الخدمة", "service"],
-      ["تفاصيل المشروع", "message"],
-    ].flatMap(([title, name]) => {
-      const value = String(data.get(name) ?? "").trim();
-      return value ? [`${title}: ${value}`] : [];
-    });
-    const text = ["السلام عليكم، أرغب في طلب عرض سعر.", ...lines].join("\n");
-    window.location.href = `${whatsappUrl}?text=${encodeURIComponent(text)}`;
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    data.append("_subject", "Website quotation request (Arabic)");
+    data.append("_template", "table");
+    setStatus("sending");
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${siteConfig.email}`, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: data,
+      });
+      const result = (await response.json()) as { success?: boolean | string };
+      if (!response.ok || String(result.success) !== "true") throw new Error("not sent");
+      form.reset();
+      setStatus("sent");
+    } catch {
+      setStatus("failed");
+    }
   }
 
   return (
@@ -32,6 +39,8 @@ export function ArQuoteForm() {
       <div className="grid gap-4 sm:grid-cols-2">
         <label className={label}>الاسم الكامل<input name="name" required autoComplete="name" className={field} /></label>
         <label className={label}>الشركة<input name="company" autoComplete="organization" className={field} /></label>
+        <label className={label}>البريد الإلكتروني<input name="email" type="email" required autoComplete="email" dir="ltr" className={field} /></label>
+        <label className={label}>رقم الهاتف<input name="phone" type="tel" autoComplete="tel" dir="ltr" className={field} /></label>
       </div>
       <label className={label}>
         الخدمة المطلوبة
@@ -50,10 +59,14 @@ export function ArQuoteForm() {
         تفاصيل المشروع
         <textarea name="message" required rows={5} placeholder="اذكر احتياج العمل والمدة المطلوبة وأي أنظمة تستخدمونها حالياً." className={field} />
       </label>
-      <button type="submit" className="inline-flex w-full items-center justify-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-navy-mid sm:w-auto">
-        إرسال الطلب عبر واتساب
+      <input type="text" name="_honey" className="hidden" tabIndex={-1} autoComplete="off" />
+      <button type="submit" disabled={status === "sending"} className="inline-flex w-full items-center justify-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-navy-mid disabled:opacity-70 sm:w-auto">
+        {status === "sending" ? "جارٍ الإرسال..." : "إرسال الطلب"}
       </button>
-      <p className="text-sm leading-6 text-muted">سيفتح واتساب برسالة جاهزة تحتوي على هذه التفاصيل، ويمكنك مراجعتها قبل الإرسال.</p>
+      <p role="status" className={`text-sm ${status === "failed" ? "text-red-700" : "text-emerald-700"}`}>
+        {status === "sent" ? "شكراً لكم، تم إرسال طلبكم." : null}
+        {status === "failed" ? `تعذر إرسال الطلب. يرجى مراسلتنا على ${siteConfig.email}` : null}
+      </p>
     </form>
   );
 }

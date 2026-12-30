@@ -55,7 +55,7 @@ export default function AboutPage() {
               For GPR, utility, geophysical, and land surveying, see our survey
               company,{" "}
               <a href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener" className="font-semibold text-navy underline">
-                Earthscapes Surveys
+                Earthscape Surveys
               </a>
               .
             </p>

@@ -5,7 +5,7 @@ import { Container } from "@/components/ui/Container";
 /** Cards linking to articles. Pass `services` to show only guides about those services. */
 export function GuideLinks({ lang, title, services, exclude }: { lang: "en" | "ar"; title: string; services?: string[]; exclude?: string }) {
   const all: Article[] = lang === "ar" ? articlesAr : articlesEn;
-  const guides = all.filter((a) => a.slug !== exclude && (!services || services.includes(a.service.slug)));
+  const guides = all.filter((a) => a.slug !== exclude && (!services || [a.service.slug, ...(a.alsoFor ?? [])].some((s) => services.includes(s))));
   if (guides.length === 0) return null;
   return (
     <section className="py-14">

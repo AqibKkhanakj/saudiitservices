@@ -1,8 +1,11 @@
+import Link from "next/link";
+import { arIndustries } from "@/data/ar-industries";
 import { arHomeFaqs, arSteps } from "@/data/ar";
 import { faqJsonLd } from "@/lib/seo";
 import { createArMetadata } from "@/lib/seo-ar";
 import { ArCards, ArCta, ArActions } from "@/components/ar/ArBlocks";
 import { ArServiceGrid } from "@/components/ar/ArServiceGrid";
+import { GuideLinks } from "@/components/blog/GuideLinks";
 import { FaqList } from "@/components/sections/FaqList";
 import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -44,6 +47,18 @@ export default function Page() {
           </ul>
         </Container>
       </section>
+      <section className="pt-14">
+        <Container>
+          <h2 className="text-3xl text-navy">القطاعات التي نخدمها</h2>
+          <ul className="mt-6 flex flex-wrap gap-3">
+            {arIndustries.map((i) => (
+              <li key={i.slug}>
+                <Link href={`/ar/industries/${i.slug}/`} className="block rounded-full border border-line bg-white px-4 py-2 font-semibold text-navy hover:border-gold/50">{i.title}</Link>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
       <ArCards title="كيف نعمل" items={arSteps} />
       <section className="pb-16">
         <Container>
@@ -51,6 +66,7 @@ export default function Page() {
           <FaqList faqs={arHomeFaqs} />
         </Container>
       </section>
+      <GuideLinks lang="ar" title="أدلة ومقالات" />
       <ArCta />
     </>
   );

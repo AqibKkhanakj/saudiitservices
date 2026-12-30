@@ -104,6 +104,12 @@ export function Footer() {
           ))}
         </ul>
         <p className="mt-6 text-sand/75">
+          Follow us on{" "}
+          <a href="https://www.linkedin.com/company/earthscape-it-solutions/" target="_blank" rel="noopener" className="text-gold hover:text-white">
+            LinkedIn
+          </a>
+        </p>
+        <p className="mt-2 text-sand/75">
           Our survey company:{" "}
           <a href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener" className="text-gold hover:text-white">
             Earthscape Surveys – GPR, geophysical and land surveying

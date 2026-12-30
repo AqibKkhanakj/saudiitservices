@@ -7,6 +7,7 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PageHero } from "@/components/sections/PageHero";
+import { GuideLinks } from "@/components/blog/GuideLinks";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { FaqList } from "@/components/sections/FaqList";
 
@@ -150,6 +151,7 @@ export default async function IndustryDetailPage({
           <FaqList faqs={industry.faqs} />
         </Container>
       </section>
+      <GuideLinks lang="en" title="Helpful guides" services={industry.relatedServices} />
       <CtaBand title={`Discuss ${industry.title.toLowerCase()} systems for your organisation`} />
     </>
   );

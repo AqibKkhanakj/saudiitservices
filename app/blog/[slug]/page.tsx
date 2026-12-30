@@ -1,10 +1,12 @@
 import { notFound } from "next/navigation";
 import { articlesEn as articles } from "@/data/articles";
 import { whatsappUrl } from "@/components/ar/ArBlocks";
+import { GuideLinks } from "@/components/blog/GuideLinks";
 import { ArticleBody } from "@/components/blog/ArticleBody";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { PageHero } from "@/components/sections/PageHero";
-import { createMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { breadcrumbJsonLd, createMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -24,10 +26,12 @@ export default async function Page({ params }: Props) {
   if (!article) notFound();
   return (
     <>
+      <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Articles", path: "/blog/" }, { name: article.shortTitle, path: `/blog/${slug}/` }])} />
       <PageHero title={article.title} description={article.intro} breadcrumbs={[{ name: "Home", href: "/" }, { name: "Articles", href: "/blog/" }, { name: article.shortTitle }]}>
         <a href={whatsappUrl} className="mt-8 inline-flex rounded-full bg-gold px-5 py-3 text-sm font-semibold text-navy">Ask on WhatsApp</a>
       </PageHero>
       <ArticleBody article={article} path={`/blog/${slug}/`} lang="en" />
+      <GuideLinks lang="en" title="Read next" exclude={slug} />
       <CtaBand />
     </>
   );

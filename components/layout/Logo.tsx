@@ -17,7 +17,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
       <Image
         src={assetPath("/logo.png")}
         alt={siteConfig.name}
-        width={961}
+        width={1017}
         height={317}
         className={
           compact

@@ -1,11 +1,11 @@
+import { PhotoCard } from "@/components/ui/PhotoCard";
 import Link from "next/link";
-import { ServiceIcon } from "@/components/icons/ServiceIcon";
 import type { ServiceIconName } from "@/data/services";
 import { assetPath } from "@/lib/asset";
 
 type Item = { slug: string; title: string; summary: string; icon: ServiceIconName };
 
-/** Services shown as large photo cards. Every other service follows as a text card. */
+/** Services shown as large photo cards. Every other service follows as a smaller photo card. */
 const photos: [string, string][] = [
   ["custom-software-development", "software"],
   ["web-development", "web"],
@@ -49,17 +49,10 @@ export function ServiceMosaic({ items, base, more }: { items: Item[]; base: stri
       </div>
       <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {rest.map((s) => (
-          <Link
-            key={s.slug}
-            href={`${base}${s.slug}/`}
-            className="rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-1 hover:border-gold/60 hover:shadow-md"
-          >
-            <span className="home-badge inline-flex h-11 w-11 items-center justify-center rounded-xl text-white">
-              <ServiceIcon name={s.icon} />
-            </span>
-            <h3 className="mt-4 text-lg leading-snug text-navy">{s.title}</h3>
-            <p className="mt-2 text-sm leading-6 text-muted">{s.summary}</p>
-          </Link>
+          <PhotoCard key={s.slug} href={`${base}${s.slug}/`} slug={s.slug}>
+            <h3 className="text-xl leading-snug text-white">{s.title}</h3>
+            <p className="mt-2 text-sm leading-6 text-white/85">{s.summary}</p>
+          </PhotoCard>
         ))}
       </div>
     </>

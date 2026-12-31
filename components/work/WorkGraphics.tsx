@@ -32,7 +32,7 @@ export function WorkPreview({ lang, eager = false }: { lang: Locale; eager?: boo
     <div className="relative w-full">
       <Photo name="store" alt={work[lang].photoAlts.store} eager={eager} />
       <Image
-        src={assetPath(`/work/app-home-${lang}.webp`)}
+        src={assetPath(`/work/app-screen-${lang}.webp`)}
         alt={work[lang].imageAlt}
         width={540}
         height={1073}

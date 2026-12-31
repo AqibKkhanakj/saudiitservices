@@ -36,7 +36,7 @@ export function CaseStudy({ lang }: { lang: Locale }) {
             "@type": "Article",
             headline: copy.title,
             description: copy.seoDescription,
-            image: `${siteConfig.url}/work/app-home-${lang}.webp`,
+            image: `${siteConfig.url}/work/app-screen-${lang}.webp`,
             datePublished: "2026-12-30",
             inLanguage: lang,
             mainEntityOfPage: absoluteUrl(path),

@@ -20,11 +20,18 @@ export const workServiceSlugs = [
 const en = {
   "eyebrow": "Case study: multi-vendor marketplace app",
   "title": "A city's fashion stores, connected in one app",
-  "intro": "Our client wanted many fashion stores in one multi-vendor marketplace app. Our team handled the mobile app development and the system behind it, took it live, and still supports it today.",
+  "intro": "Our client wanted many fashion stores in one place. Our team handled planning, design and mobile app development for a multi-vendor marketplace app with a full admin panel, launched it on the App Store, and still supports it today.",
   "seeWork": "See what we built",
   "whatsapp": "Message us on WhatsApp",
   "imageAlt": "Home screen of the fashion shopping app, with a new season banner and new arrivals",
-  "imageNote": "Based on the real app home screen. Names and text are changed and the photos are stock photos, to keep the client private. The dashboard uses demo content.",
+  "photoAlts": {
+    "store": "Fashion store with clothes on display",
+    "shopper": "Shopper ordering on her phone",
+    "products": "Clothes hanging in a store",
+    "orders": "A parcel being handed to a customer",
+    "team": "Shop team member managing orders on a laptop",
+  },
+  "imageNote": "The app screen is based on the real app. Names and text are changed and the photos are stock photos, to keep the client private.",
   "facts": [
     [
       "Industry",
@@ -43,7 +50,7 @@ const en = {
       "Supported by our team"
     ]
   ],
-  "needTitle": "Many stores, one shopping experience",
+  "needTitle": "The challenge: many stores, one shopping experience",
   "need": "Every fashion store has its own products, stock and way of working. The client needed all of them in one place, so a customer could browse many stores, order once, and get fast local delivery. Each store also had to stay in control of its own catalogue.",
   "flow": [
     [
@@ -59,7 +66,7 @@ const en = {
       "Browse every store in the app and place one order across several of them."
     ]
   ],
-  "appTitle": "The mobile shopping app",
+  "appTitle": "The solution: a mobile shopping app",
   "app": "Simple enough to order in a few taps, with the stores and logistics handled behind the screen.",
   "appItems": [
     "Browse products from all connected stores",
@@ -99,9 +106,9 @@ const en = {
   "captions": [
     "Every store's products in one catalogue",
     "Clear order status, from pending to delivered",
-    "Product text and translations in one screen"
+    "Product text and translations, updated by the team"
   ],
-  "demoNote": "Illustrations with demo content, not client data.",
+  "demoNote": "Illustrative stock photos, not photos of the client.",
   "orderTitle": "How an order moves through the system",
   "orderSteps": [
     [
@@ -183,14 +190,14 @@ const en = {
     "App Store launch",
     "Updates, fixes and support"
   ],
-  "resultTitle": "Where the project stands today",
+  "resultTitle": "The result: delivered, live and supported",
+  "resultIntro": "The project was delivered and the client is happy with the result. What started as separate fashion stores is now one marketplace app that shoppers can use, with one system behind it for the client's team.",
   "results": [
     "Fashion stores and their products are together in one app.",
     "Customers can order from several stores in one delivery.",
     "The client's team manages stores, products, orders and payments from one admin panel.",
     "Product text can be updated without asking a developer.",
-    "The app is live on the App Store, and our team still supports it.",
-    "The project is delivered, and the client is happy with the result."
+    "The app is live on the App Store, and our team still supports it."
   ],
   "servicesTitle": "Services behind this project",
   "services": [
@@ -259,11 +266,18 @@ export type WorkCopy = typeof en;
 const ar: WorkCopy = {
   "eyebrow": "دراسة حالة: تطبيق سوق إلكتروني متعدد البائعين",
   "title": "متاجر الأزياء في المدينة، في تطبيق واحد",
-  "intro": "أراد عميلنا جمع عدد كبير من متاجر الأزياء في تطبيق سوق إلكتروني متعدد البائعين. تولى فريقنا تطوير تطبيق الجوال والنظام الذي يديره، ثم أطلقه، وما زال يقدم له الدعم حتى اليوم.",
+  "intro": "أراد عميلنا جمع متاجر أزياء كثيرة في مكان واحد. خطّط فريقنا وصمّم وطوّر تطبيق سوق إلكتروني متعدد البائعين مع لوحة تحكم متكاملة، وأطلقه على App Store، وما زال يدعمه حتى اليوم.",
   "seeWork": "شاهد ما أنجزناه",
   "whatsapp": "تواصل معنا عبر واتساب",
   "imageAlt": "الشاشة الرئيسية لتطبيق تسوق الأزياء مع المنتجات الجديدة",
-  "imageNote": "الشاشة مبنية على الصفحة الرئيسية الحقيقية للتطبيق، مع تغيير الأسماء والنصوص واستخدام صور توضيحية حفاظًا على خصوصية العميل. لوحة التحكم تعرض بيانات تجريبية.",
+  "photoAlts": {
+    "store": "متجر أزياء بملابس معروضة",
+    "shopper": "متسوقة تطلب من هاتفها",
+    "products": "ملابس معلقة في متجر",
+    "orders": "تسليم طرد إلى العميلة",
+    "team": "موظفة تدير الطلبات على الحاسوب",
+  },
+  "imageNote": "شاشة التطبيق مبنية على التطبيق الحقيقي، مع تغيير الأسماء والنصوص واستخدام صور توضيحية حفاظًا على خصوصية العميل.",
   "facts": [
     [
       "القطاع",
@@ -282,7 +296,7 @@ const ar: WorkCopy = {
       "يدعمه فريقنا"
     ]
   ],
-  "needTitle": "متاجر كثيرة وتجربة تسوق واحدة",
+  "needTitle": "التحدي: متاجر كثيرة وتجربة تسوق واحدة",
   "need": "لكل متجر أزياء منتجاته ومخزونه وطريقته في العمل. احتاج العميل إلى جمعها في مكان واحد، ليتصفح المتسوق متاجر كثيرة ويطلب مرة واحدة ويستلم طلبه بسرعة، مع بقاء كل متجر متحكمًا في منتجاته.",
   "flow": [
     [
@@ -298,7 +312,7 @@ const ar: WorkCopy = {
       "يتصفحون كل المتاجر في التطبيق ويطلبون من أكثر من متجر في طلب واحد."
     ]
   ],
-  "appTitle": "تطبيق التسوق للجوال",
+  "appTitle": "الحل: تطبيق تسوق للجوال",
   "app": "طلب سهل بخطوات قليلة، بينما يتولى النظام تنسيق المتاجر والتوصيل خلف الشاشة.",
   "appItems": [
     "تصفح منتجات جميع المتاجر المرتبطة",
@@ -338,9 +352,9 @@ const ar: WorkCopy = {
   "captions": [
     "منتجات جميع المتاجر في مكان واحد",
     "حالة واضحة لكل طلب حتى التوصيل",
-    "نصوص المنتجات وترجمتها في شاشة واحدة"
+    "نصوص المنتجات وترجمتها يحدّثها الفريق"
   ],
-  "demoNote": "رسومات توضيحية ببيانات تجريبية، وليست بيانات العميل.",
+  "demoNote": "صور توضيحية، وليست صور العميل.",
   "orderTitle": "كيف ينتقل الطلب داخل النظام",
   "orderSteps": [
     [
@@ -422,14 +436,14 @@ const ar: WorkCopy = {
     "الإطلاق على App Store",
     "التحديثات والإصلاحات والدعم"
   ],
-  "resultTitle": "أين وصل المشروع اليوم",
+  "resultTitle": "النتيجة: مشروع مُسلَّم ومتاح ومدعوم",
+  "resultIntro": "تم تسليم المشروع، والعميل راضٍ عن النتيجة. ما كان متاجر أزياء منفصلة أصبح اليوم تطبيق سوق إلكتروني واحدًا يستخدمه المتسوقون، ومن خلفه نظام واحد لفريق العميل.",
   "results": [
     "متاجر الأزياء ومنتجاتها مجتمعة في تطبيق واحد.",
     "يمكن للعميل الطلب من عدة متاجر في توصيلة واحدة.",
     "يدير فريق العميل المتاجر والمنتجات والطلبات والمدفوعات من لوحة تحكم واحدة.",
     "يمكن تحديث نصوص المنتجات دون الحاجة إلى مطور.",
-    "التطبيق متاح على App Store، وما زال فريقنا يدعمه.",
-    "تم تسليم المشروع، والعميل راضٍ عن النتيجة."
+    "التطبيق متاح على App Store، وما زال فريقنا يدعمه."
   ],
   "servicesTitle": "الخدمات التي قدمناها في هذا المشروع",
   "services": [

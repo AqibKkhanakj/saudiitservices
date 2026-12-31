@@ -189,7 +189,8 @@ const en = {
     "Customers can order from several stores in one delivery.",
     "The client's team manages stores, products, orders and payments from one admin panel.",
     "Product text can be updated without asking a developer.",
-    "The app is live on the App Store, and our team still supports it."
+    "The app is live on the App Store, and our team still supports it.",
+    "The project is delivered, and the client is happy with the result."
   ],
   "servicesTitle": "Services behind this project",
   "services": [
@@ -427,7 +428,8 @@ const ar: WorkCopy = {
     "يمكن للعميل الطلب من عدة متاجر في توصيلة واحدة.",
     "يدير فريق العميل المتاجر والمنتجات والطلبات والمدفوعات من لوحة تحكم واحدة.",
     "يمكن تحديث نصوص المنتجات دون الحاجة إلى مطور.",
-    "التطبيق متاح على App Store، وما زال فريقنا يدعمه."
+    "التطبيق متاح على App Store، وما زال فريقنا يدعمه.",
+    "تم تسليم المشروع، والعميل راضٍ عن النتيجة."
   ],
   "servicesTitle": "الخدمات التي قدمناها في هذا المشروع",
   "services": [

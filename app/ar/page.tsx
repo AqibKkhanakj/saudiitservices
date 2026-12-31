@@ -1,13 +1,15 @@
 import Link from "next/link";
 import { arIndustries } from "@/data/ar-industries";
-import { arHomeFaqs, arSteps } from "@/data/ar";
+import { arHomeFaqs, arServices, arSteps } from "@/data/ar";
 import { faqJsonLd } from "@/lib/seo";
 import { createArMetadata } from "@/lib/seo-ar";
-import { ArCards, ArCta, ArActions } from "@/components/ar/ArBlocks";
-import { ArServiceGrid } from "@/components/ar/ArServiceGrid";
+import { ArCta, ArActions } from "@/components/ar/ArBlocks";
+import { HomeHero } from "@/components/home/HomeHero";
+import { ServiceMosaic } from "@/components/home/ServiceMosaic";
+import { HomeSteps } from "@/components/home/HomeSteps";
 import { GuideLinks } from "@/components/blog/GuideLinks";
 import { FaqList } from "@/components/sections/FaqList";
-import { PageHero } from "@/components/sections/PageHero";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { WorkSection } from "@/components/work/WorkCard";
 import { siteConfig } from "@/lib/site";
@@ -21,20 +23,22 @@ export const metadata = createArMetadata(
 
 export default function Page() {
   return (
-    <>
+    <div className="home" dir="rtl">
       <JsonLd data={faqJsonLd(arHomeFaqs)} />
-      <PageHero
-        eyebrow="خدمات تقنية المعلومات"
-        title="تطوير البرمجيات وخدمات تقنية المعلومات في السعودية"
-        description="نحن شركة برمجيات في السعودية نقدم خدمات تصميم مواقع إلكترونية، وتصميم تطبيقات الجوال، واستشارات تقنية، وتطوير أنظمة ERP وCRM للشركات الناشئة والصغيرة والمتوسطة والكبيرة، من مكتبينا في الرياض والخبر."
-        breadcrumbs={[{ name: "الرئيسية" }]}
+      <HomeHero
+        imageAlt="لوحة بيانات للأعمال على حاسوب محمول"
+        chips={[["تطبيقات الويب والجوال", "iOS و Android والويب"], ["أنظمة ERP و CRM", "عمليات مترابطة"]]}
       >
+        <Breadcrumbs items={[{ name: "الرئيسية" }]} light />
+        <p className="mt-6 text-sm font-semibold text-gold">خدمات تقنية المعلومات</p>
+        <h1 className="mt-4 text-4xl leading-tight text-white sm:text-5xl">تطوير البرمجيات وخدمات تقنية المعلومات في السعودية</h1>
+        <p className="mt-5 text-lg leading-8 text-sand/80">نحن شركة برمجيات في السعودية نقدم خدمات تصميم مواقع إلكترونية، وتصميم تطبيقات الجوال، واستشارات تقنية، وتطوير أنظمة ERP وCRM للشركات الناشئة والصغيرة والمتوسطة والكبيرة، من مكتبينا في الرياض والخبر.</p>
         <ArActions />
-      </PageHero>
+      </HomeHero>
       <section className="py-16">
         <Container>
           <h2 className="text-3xl text-navy">خدماتنا</h2>
-          <ArServiceGrid />
+          <ServiceMosaic items={arServices} base="/ar/services/" more="عرض الخدمة ←" />
         </Container>
       </section>
       <WorkSection lang="ar" />
@@ -61,8 +65,13 @@ export default function Page() {
           </ul>
         </Container>
       </section>
-      <ArCards title="كيف نعمل" items={arSteps} />
-      <section className="pb-16">
+      <section className="home-dark mt-14 py-16 text-white">
+        <Container>
+          <h2 className="text-3xl">كيف نعمل</h2>
+          <HomeSteps items={arSteps} />
+        </Container>
+      </section>
+      <section className="py-16">
         <Container>
           <h2 className="text-3xl text-navy">أسئلة شائعة</h2>
           <FaqList faqs={arHomeFaqs} />
@@ -70,6 +79,6 @@ export default function Page() {
       </section>
       <GuideLinks lang="ar" title="أدلة ومقالات" />
       <ArCta />
-    </>
+    </div>
   );
 }

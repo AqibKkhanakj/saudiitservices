@@ -168,6 +168,29 @@ const en = {
       "We are still on the project: new stores, product listings, app updates, fixes and improvements."
     ]
   ],
+  "builtTitle": "Built end to end by our team",
+  "builtIntro": "We built the whole solution ourselves, from the first plan to support after launch.",
+  "built": [
+    "Planning and scope",
+    "App and admin panel design",
+    "Mobile shopping app",
+    "Admin panel for stores, products, stock, orders and payments",
+    "Store, product and stock connections",
+    "In-app payment, including Apple Pay",
+    "Product text and translations",
+    "Marketing tools and storefront updates",
+    "Testing",
+    "App Store launch",
+    "Updates, fixes and support"
+  ],
+  "resultTitle": "Where the project stands today",
+  "results": [
+    "Fashion stores and their products are together in one app.",
+    "Customers can order from several stores in one delivery.",
+    "The client's team manages stores, products, orders and payments from one admin panel.",
+    "Product text can be updated without asking a developer.",
+    "The app is live on the App Store, and our team still supports it."
+  ],
   "servicesTitle": "Services behind this project",
   "services": [
     [
@@ -382,6 +405,29 @@ const ar: WorkCopy = {
       "الدعم والتطوير",
       "ما زلنا نعمل على المشروع: متاجر جديدة، وإضافة منتجات، وتحديثات للتطبيق، وإصلاحات وتحسينات."
     ]
+  ],
+  "builtTitle": "بناه فريقنا من البداية إلى النهاية",
+  "builtIntro": "نفّذنا الحل كاملًا بأنفسنا، من أول خطة حتى الدعم بعد الإطلاق.",
+  "built": [
+    "التخطيط وتحديد نطاق العمل",
+    "تصميم التطبيق ولوحة التحكم",
+    "تطبيق التسوق للجوال",
+    "لوحة تحكم للمتاجر والمنتجات والمخزون والطلبات والمدفوعات",
+    "ربط المتاجر والمنتجات والمخزون",
+    "الدفع داخل التطبيق، ومنه Apple Pay",
+    "نصوص المنتجات والترجمة",
+    "أدوات التسويق وتحديث واجهة التطبيق",
+    "الاختبار",
+    "الإطلاق على App Store",
+    "التحديثات والإصلاحات والدعم"
+  ],
+  "resultTitle": "أين وصل المشروع اليوم",
+  "results": [
+    "متاجر الأزياء ومنتجاتها مجتمعة في تطبيق واحد.",
+    "يمكن للعميل الطلب من عدة متاجر في توصيلة واحدة.",
+    "يدير فريق العميل المتاجر والمنتجات والطلبات والمدفوعات من لوحة تحكم واحدة.",
+    "يمكن تحديث نصوص المنتجات دون الحاجة إلى مطور.",
+    "التطبيق متاح على App Store، وما زال فريقنا يدعمه."
   ],
   "servicesTitle": "الخدمات التي قدمناها في هذا المشروع",
   "services": [

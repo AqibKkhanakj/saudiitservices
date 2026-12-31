@@ -1,3 +1,4 @@
+import { TechStack } from "@/components/home/TechStack";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { IndustryGrid } from "@/components/home/IndustryGrid";
@@ -112,6 +113,8 @@ export default function HomePage() {
       </section>
 
       <WorkSection lang="en" />
+
+      <TechStack lang="en" />
 
       <section className="py-20">
         <Container className="grid gap-10 lg:grid-cols-2">

@@ -1,3 +1,4 @@
+import { WorkLink } from "@/components/work/WorkCard";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getIndustry, industries } from "@/data/industries";
@@ -173,6 +174,7 @@ export default async function IndustryDetailPage({
           <FaqList faqs={faqs} />
         </Container>
       </section>
+      {["retail", "ecommerce"].includes(industry.slug) && <WorkLink lang="en" />}
       <GuideLinks lang="en" title="Helpful guides" services={industry.relatedServices} />
       <CtaBand title={`Discuss ${industry.title.toLowerCase()} systems for your organisation`} />
     </>

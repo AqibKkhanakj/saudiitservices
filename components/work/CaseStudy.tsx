@@ -5,7 +5,7 @@ import { FaqList } from "@/components/sections/FaqList";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Container } from "@/components/ui/Container";
-import { Graphic, WorkPreview } from "@/components/work/WorkGraphics";
+import { Photo, WorkPreview } from "@/components/work/WorkGraphics";
 import { work, workPath, workServicePaths } from "@/data/work";
 import type { Locale } from "@/lib/i18n";
 import { breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
@@ -13,7 +13,7 @@ import { absoluteUrl, siteConfig } from "@/lib/site";
 
 const h2 = "font-display text-3xl leading-tight sm:text-4xl";
 const flowIcons = [Store, Layers, Smartphone];
-const panelGraphics = ["products", "orders", "translations"] as const;
+const panelPhotos = ["products", "orders", "team"] as const;
 
 export function CaseStudy({ lang }: { lang: Locale }) {
   const copy = work[lang];
@@ -113,7 +113,7 @@ export function CaseStudy({ lang }: { lang: Locale }) {
       <section id="built" className="scroll-mt-20 bg-navy py-16 text-white sm:py-20">
         <Container>
           <div className="grid items-center gap-12 lg:grid-cols-2">
-            <Graphic lang={lang} name="appScreens" />
+            <Photo name="shopper" alt={copy.photoAlts.shopper} />
             <div>
               <h2 className={h2}>{copy.appTitle}</h2>
               <p className="mt-4 text-lg leading-8 text-sand/80">{copy.app}</p>
@@ -136,9 +136,9 @@ export function CaseStudy({ lang }: { lang: Locale }) {
             ))}
           </div>
           <div className="mt-12 grid gap-8 md:grid-cols-3">
-            {panelGraphics.map((name, index) => (
+            {panelPhotos.map((name, index) => (
               <figure key={name}>
-                <Graphic lang={lang} name={name} />
+                <Photo name={name} alt={copy.photoAlts[name]} />
                 <figcaption className="mt-3 text-sm leading-6 text-sand/85">{copy.captions[index]}</figcaption>
               </figure>
             ))}
@@ -201,6 +201,7 @@ export function CaseStudy({ lang }: { lang: Locale }) {
             </div>
             <div>
               <h2 className={`${h2} text-navy`}>{copy.resultTitle}</h2>
+              <p className="mt-4 text-lg leading-8 text-muted">{copy.resultIntro}</p>
               <ul className="mt-6 space-y-4">
                 {copy.results.map((item) => (
                   <li key={item} className="border-s-2 border-gold ps-4 leading-7 text-navy">{item}</li>

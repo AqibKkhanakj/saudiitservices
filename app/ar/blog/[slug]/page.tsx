@@ -27,7 +27,7 @@ export default async function Page({ params }: Props) {
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: "الرئيسية", path: "/ar/" }, { name: "المقالات", path: "/ar/blog/" }, { name: article.shortTitle, path: `/ar/blog/${slug}/` }])} />
-      <PageHero title={article.title} description={article.intro} breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "المقالات", href: "/ar/blog/" }, { name: article.shortTitle }]}>
+      <PageHero photo={slug} title={article.title} description={article.intro} breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "المقالات", href: "/ar/blog/" }, { name: article.shortTitle }]}>
         <ArActions />
       </PageHero>
       <ArticleBody article={article} path={`/ar/blog/${slug}/`} lang="ar" />

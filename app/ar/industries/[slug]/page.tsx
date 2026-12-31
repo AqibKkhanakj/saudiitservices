@@ -1,3 +1,4 @@
+import { WorkLink } from "@/components/work/WorkCard";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getArService } from "@/data/ar";
@@ -80,6 +81,7 @@ export default async function Page({ params }: Props) {
           <FaqList faqs={faqs} />
         </Container>
       </section>
+      {["retail", "ecommerce"].includes(i.slug) && <WorkLink lang="ar" />}
       <GuideLinks lang="ar" title="أدلة مفيدة" services={related.map((s) => s.slug)} />
       <ArCta />
     </>

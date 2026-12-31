@@ -90,3 +90,40 @@ h3,
     animation: none;
   }
 }
+
+/* Home page */
+.home :is(h1, h2, h3) {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.home[dir="rtl"] :is(h1, h2, h3) {
+  font-family: inherit;
+  letter-spacing: 0;
+}
+.home-hero,
+.home-dark {
+  background:
+    radial-gradient(900px 500px at 88% 8%, rgb(46 111 255 / 0.42), transparent 65%),
+    radial-gradient(700px 500px at 0% 100%, rgb(20 200 185 / 0.28), transparent 65%),
+    var(--navy);
+}
+.home-shade {
+  background: linear-gradient(180deg, rgb(7 21 38 / 0.05) 10%, rgb(7 21 38 / 0.95) 85%);
+}
+.home-badge {
+  background: linear-gradient(135deg, #2e6fff, #0b8f86);
+}
+.home-float {
+  animation: home-bob 5s ease-in-out infinite;
+}
+@keyframes home-bob {
+  50% {
+    transform: translateY(-8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-float {
+    animation: none;
+  }
+}

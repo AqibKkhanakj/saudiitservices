@@ -1,12 +1,14 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
+import { HomeHero } from "@/components/home/HomeHero";
+import { ServiceMosaic } from "@/components/home/ServiceMosaic";
+import { HomeSteps } from "@/components/home/HomeSteps";
 import { services } from "@/data/services";
 import { industries } from "@/data/industries";
 import { createMetadata, faqJsonLd, itemListJsonLd } from "@/lib/seo";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { ServiceIcon } from "@/components/icons/ServiceIcon";
 import { GuideLinks } from "@/components/blog/GuideLinks";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -39,7 +41,7 @@ const outcomes = [
 
 export default function HomePage() {
   return (
-    <>
+    <div className="home">
       <JsonLd
         data={[
           faqJsonLd(homeFaqs),
@@ -52,16 +54,15 @@ export default function HomePage() {
           ),
         ]}
       />
-      <section className="relative overflow-hidden bg-navy text-white">
-        <div className="pattern-grid absolute inset-0 opacity-70" />
-        <div className="absolute -right-24 top-10 h-72 w-72 rounded-full bg-gold/10 blur-3xl" />
-        <Container className="relative grid items-center gap-12 pt-6 pb-16 lg:grid-cols-2 lg:pt-8 lg:pb-20">
-          <div className="reveal">
+      <HomeHero
+        imageAlt="Business data dashboard on a laptop"
+        chips={[["Web & Mobile Apps", "iOS, Android and web"], ["ERP & CRM", "Connected operations"]]}
+      >
             <Breadcrumbs items={[{ name: "Home" }]} light />
             <p className="mt-6 text-xs font-semibold tracking-wide text-gold">
               IT Company in the Kingdom of Saudi Arabia
             </p>
-            <h1 className="mt-5 text-balance font-display text-4xl leading-tight sm:text-5xl">
+            <h1 className="mt-5 text-balance text-4xl leading-tight sm:text-5xl lg:text-6xl">
               Software Development and IT Services in Saudi Arabia
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-sand/80">
@@ -77,18 +78,21 @@ export default function HomePage() {
                 Explore services
               </Button>
             </div>
-          </div>
-          <div className="reveal rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm">
-            <p className="text-xl font-semibold text-gold">What organisations ask us to improve</p>
-            <ul className="mt-6 space-y-5">
+      </HomeHero>
+
+      <section className="pt-12">
+        <Container>
+          <div className="rounded-3xl border border-line bg-white p-7 shadow-lg sm:p-9">
+            <h2 className="text-2xl text-navy">What organisations ask us to improve</h2>
+            <ul className="mt-6 grid gap-4 sm:grid-cols-2">
               {outcomes.map((item) => (
-                <li key={item} className="flex gap-3 text-base leading-7 text-sand/85">
-                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
+                <li key={item} className="flex gap-3 leading-7 text-navy">
+                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-gold-deep" />
                   {item}
                 </li>
               ))}
             </ul>
-            <p className="mt-6 text-sm leading-6 text-sand/70">
+            <p className="mt-6 text-sm leading-6 text-muted">
               Engagements start with a consultation. Scope, timeline, and
               commercial terms are confirmed in writing before delivery begins.
             </p>
@@ -103,25 +107,7 @@ export default function HomePage() {
             title="IT services, explained in full"
             description="Each service page covers the stack, tools, delivery process, outputs, business benefits, industry use, and worked examples so buyers can evaluate the work before a consultation."
           />
-          <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-            {services.map((service) => (
-              <Link
-                key={service.slug}
-                href={`/services/${service.slug}/`}
-                className="group rounded-3xl border border-line bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-gold/50 hover:shadow-md"
-              >
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-sand text-navy">
-                  <ServiceIcon name={service.icon} />
-                </span>
-                <h2 className="mt-5 font-display text-2xl text-navy">{service.title}</h2>
-                <p className="mt-3 text-sm leading-6 text-muted">{service.summary}</p>
-                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-navy">
-                  View service
-                  <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
-                </span>
-              </Link>
-            ))}
-          </div>
+          <ServiceMosaic items={services} base="/services/" more="View service →" />
         </Container>
       </section>
 
@@ -182,28 +168,22 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <section className="bg-navy py-20 text-white">
-        <Container className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
+      <section className="home-dark py-20 text-white">
+        <Container>
           <SectionHeading
             light
             eyebrow="How we work"
             title="A delivery path that stays close to the business problem"
             description="Whether the request is a website, a mobile app, or a wider transformation programme, the work starts with the operating need."
           />
-          <ol className="grid gap-4 sm:grid-cols-2">
-            {[
-              ["01", "Discover", "Clarify users, processes, constraints, and the commercial result required."],
-              ["02", "Define", "Agree scope, architecture, content, integrations, and success measures."],
-              ["03", "Deliver", "Build in reviewable increments with testing across devices and workflows."],
-              ["04", "Improve", "Support launch, adoption, and the next set of priorities."],
-            ].map(([step, title, text]) => (
-              <li key={step} className="rounded-3xl border border-white/10 bg-white/5 p-5">
-                <p className="text-sm font-semibold text-gold">{step}</p>
-                <h3 className="mt-2 text-xl font-semibold">{title}</h3>
-                <p className="mt-2 text-sm leading-6 text-sand/75">{text}</p>
-              </li>
-            ))}
-          </ol>
+          <HomeSteps
+            items={[
+              ["Discover", "Clarify users, processes, constraints, and the commercial result required."],
+              ["Define", "Agree scope, architecture, content, integrations, and success measures."],
+              ["Deliver", "Build in reviewable increments with testing across devices and workflows."],
+              ["Improve", "Support launch, adoption, and the next set of priorities."],
+            ]}
+          />
         </Container>
       </section>
 
@@ -220,6 +200,6 @@ export default function HomePage() {
 
       <GuideLinks lang="en" title="Guides for Saudi businesses" />
       <CtaBand />
-    </>
+    </div>
   );
 }

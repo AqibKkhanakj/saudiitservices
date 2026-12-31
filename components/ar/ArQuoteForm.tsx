@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { arServices } from "@/data/ar";
 import { siteConfig } from "@/lib/site";
+import { assetPath } from "@/lib/asset";
 
 const field = "mt-2 w-full rounded-xl border border-line bg-cream px-3 py-3 text-base text-ink outline-none ring-gold focus:ring-2";
 const label = "block text-sm font-medium text-navy";
@@ -61,6 +62,7 @@ export function ArQuoteForm() {
         <textarea name="message" required rows={5} placeholder="اذكر احتياج العمل والمدة المطلوبة وأي أنظمة تستخدمونها حالياً." className={field} />
       </label>
       <input type="text" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />
+      <p className="text-xs leading-6 text-muted">نستخدم هذه البيانات للرد على استفسارك فقط. اقرأ <a className="font-semibold text-navy underline" href={assetPath("/ar/privacy/")}>سياسة الخصوصية</a>.</p>
       <button type="submit" disabled={status === "sending"} className="inline-flex w-full items-center justify-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-navy-mid disabled:opacity-70 sm:w-auto">
         {status === "sending" ? "جارٍ الإرسال..." : "إرسال الطلب"}
       </button>

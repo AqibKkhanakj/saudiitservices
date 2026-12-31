@@ -5,11 +5,11 @@ import { Container } from "@/components/ui/Container";
 
 const nav = [
   ["/ar/", "الرئيسية"],
+  ["/ar/about/", "من نحن"],
   ["/ar/services/", "الخدمات"],
   ["/ar/work/", "أعمالنا"],
   ["/ar/industries/", "القطاعات"],
   ["/ar/blog/", "المقالات"],
-  ["/ar/about/", "من نحن"],
   ["/ar/contact/", "تواصل معنا"],
 ];
 

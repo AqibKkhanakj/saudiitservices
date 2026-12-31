@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { services } from "@/data/services";
 import { siteConfig } from "@/lib/site";
+import { assetPath } from "@/lib/asset";
 
 type Status = "idle" | "sending" | "sent" | "failed";
 
@@ -89,6 +90,7 @@ export function ContactForm({
           placeholder="Tell us about the business need, timeline, and any systems already in use."
         />
       </label>
+      <p className="text-xs leading-5 text-muted">We use these details only to reply to your enquiry. Read our <a className="font-semibold text-navy underline" href={assetPath("/privacy/")}>privacy policy</a>.</p>
       <button
         type="submit"
         disabled={status === "sending"}

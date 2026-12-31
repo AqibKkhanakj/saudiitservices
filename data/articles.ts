@@ -11,6 +11,7 @@ export type Article = {
   shortTitle: string;
   seoTitle: string;
   description: string;
+  keywords?: string[];
   published: string;
   intro: string;
   sections: { heading: string; blocks: ArticleBlock[] }[];
@@ -30,6 +31,12 @@ const code = (...lines: string[]): ArticleBlock => ({ type: "code", lines });
 
 const published = "2026-12-29";
 const links = {
+  pdplLaw: "https://sdaia.gov.sa/en/SDAIA/about/Documents/PersonalDataProtectionLaw.pdf",
+  pdplRegs: "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulation.pdf",
+  pdplPrivacy: "https://sdaia.gov.sa/Documents/PrivacyPolicyGuideline.pdf",
+  pdplEnforce: "https://www.clydeco.com/es/insights/2026/03/enforcement-of-the-saudi-pdp-law",
+  pdplDraft: "https://www.clydeco.com/en/insights/2026/10/sdaia-publishes-draft-amendments-to-the-pdpl",
+  pdplForm: "https://securiti.ai/blog/ksa-pdpl-what-organizations-need-to-know/",
   cms: "https://cms.law/en/int/expert-guides/ai-regulation-scanner/kingdom-of-saudi-arabia",
   gowling: "https://gowlingwlg.com/en/insights-resources/articles/2026/saudi-arabias-proposed-pdpl-amendments",
   zatca: "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx",
@@ -56,6 +63,73 @@ const links = {
 };
 
 export const articlesEn: Article[] = [
+  {
+    slug: "pdpl-website-app-checklist",
+    title: "Saudi PDPL: is your website or app ready? A checklist for 2027",
+    shortTitle: "PDPL checklist",
+    seoTitle: "Saudi PDPL Checklist for Websites and Apps (2027)",
+    description: "What Saudi Arabia's data protection law asks of a website or app: privacy notice, consent, 30-day requests, 72-hour breach reports, fines and a checklist.",
+    keywords: ["Saudi PDPL", "PDPL checklist", "PDPL compliance Saudi Arabia", "Personal Data Protection Law Saudi Arabia", "PDPL privacy policy", "SDAIA", "website data protection Saudi Arabia", "PDPL for mobile apps"],
+    published: "2026-12-31",
+    intro: "If your website or app takes a name, a phone number, or an email from someone in Saudi Arabia, the Personal Data Protection Law (PDPL) applies to you. It has been enforceable since 14 September 2024, and the regulator has already issued decisions. The basics are not difficult. Most of them are things you can check this week.",
+    sections: [
+      { heading: "Does it apply to a small business?", blocks: [
+        p("Yes. The law looks at what you do with personal data, not at how big you are. It also covers companies outside the Kingdom that handle data about people who live here."),
+        p("Personal data is more than a national ID. A contact form, a delivery address, a WhatsApp order, a customer account, a job application, and cookie data that identifies a visitor can all count."),
+      ] },
+      { heading: "Why now?", blocks: [
+        p("In January 2026 the Saudi Data and AI Authority (SDAIA) announced 48 decisions confirming violations of the law. In July 2026 it began sending a compliance verification form to registered organisations, asking for evidence and not only a policy."),
+        p("In October 2026 SDAIA also published draft changes to the rules, including storing personal data inside the Kingdom by default. The comment period closed on 5 November 2026. When we checked, the changes were still a draft, so follow the current rules and watch for the final text."),
+      ] },
+      { heading: "Ten checks for your website or app", blocks: [
+        table(["Check", "What good looks like"],
+          ["1. Privacy notice", "People can read it before they give any data"],
+          ["2. What you collect", "Only the fields you need for the job"],
+          ["3. Reason", "Each use has a lawful reason you can name"],
+          ["4. Marketing", "Its own unticked box, and an easy way to stop"],
+          ["5. Cookies and analytics", "Named in the notice, with a choice where consent is your reason"],
+          ["6. Customer requests", "One person owns them and answers within 30 days"],
+          ["7. Deleting data", "You know when and how old data is removed"],
+          ["8. Security", "HTTPS, separate staff logins, and tested backups"],
+          ["9. Outside services", "You know where your hosting, email, and analytics keep data"],
+          ["10. Breach plan", "Staff know who to tell on the first day"]),
+      ] },
+      { heading: "What your privacy notice must say", blocks: [
+        p("Article 12 of the law asks for it to be available before collection. Write it for a customer, not for a lawyer, and cover at least:"),
+        list("Why you collect the data.", "Which data you collect, and how.", "How you use it, store it, and destroy it.", "What rights the person has, and how to use them."),
+        p("Copying another company's notice is risky. It describes their tools and their promises, not yours. If your site is in Arabic and English, give the notice in both."),
+      ] },
+      { heading: "Marketing messages: the easy mistake", blocks: [
+        p("A customer who gives a phone number for delivery has not asked for offers. Ask for marketing consent separately, keep a record of when and how it was given, and let people stop the messages easily. Sensitive data, such as health information, must not be used for marketing."),
+        table(["Weak", "Better"],
+          ["By ordering you agree to receive offers", "An empty box: Send me offers on WhatsApp"],
+          ["No way to stop", "Reply STOP, or one tap to unsubscribe"],
+          ["Nobody knows who agreed", "Date, time, and source saved with the customer"]),
+      ] },
+      { heading: "Requests and data breaches: the two clocks", blocks: [
+        table(["Event", "Time limit"],
+          ["A person asks to see, copy, correct, or destroy their data", "30 days. Up to 30 more in limited cases, and tell the person why."],
+          ["A breach that may harm people or their data", "Tell SDAIA within 72 hours of becoming aware. Tell affected people without undue delay."]),
+        p("72 hours includes the weekend. Decide today who reports, and who can switch off an account or a server."),
+      ] },
+      { heading: "What are the penalties?", blocks: [
+        p("For most violations the law allows a warning or a fine of up to SAR 5 million, and a repeated violation can double the fine. These are maximums, not the usual amount. Publishing sensitive data to harm someone or to gain a benefit is a crime, with up to two years in prison, a fine of up to SAR 3 million, or both."),
+      ] },
+      { heading: "If someone is building your website or app", blocks: [
+        list("Where will the data be stored, and can that be changed later?", "Can we export or delete one customer's data without a developer?", "Is marketing consent saved separately, with the date?", "Which outside services receive our customers' data?", "Who can see customer records, and is it logged?"),
+        p("These are cheap to plan before building and expensive to add afterwards."),
+      ] },
+    ],
+    faqs: [
+      { question: "Is a privacy policy page enough?", answer: "No. The page has to match what your system really does, and you also need a way to answer requests, protect data, and report breaches." },
+      { question: "Do I need a data protection officer?", answer: "Only certain organisations must appoint one, depending on the kind and scale of processing. Check SDAIA's rules for your activity." },
+      { question: "Can my data be hosted outside Saudi Arabia?", answer: "Transfers abroad are possible under conditions set in the law and its transfer rules. Proposed changes would make storage inside the Kingdom the default, so check before you choose a host." },
+      { question: "Is this legal advice?", answer: "No. It is a general guide for business owners. For health, finance, children's data, or a real breach, speak to a qualified adviser." },
+    ],
+    service: { label: "See our web development service", slug: "web-development" },
+    alsoFor: ["mobile-app-development", "custom-software-development", "crm-development"],
+    sources: [{ label: "SDAIA: Personal Data Protection Law", href: links.pdplLaw }, { label: "SDAIA: Implementing Regulation", href: links.pdplRegs }, { label: "SDAIA: Privacy policy guideline", href: links.pdplPrivacy }, { label: "Clyde & Co: PDPL enforcement, 2026", href: links.pdplEnforce }, { label: "Securiti: compliance verification form, 2026", href: links.pdplForm }, { label: "Clyde & Co: draft amendments, October 2026", href: links.pdplDraft }],
+  },
   {
     slug: "zatca-wave-25-e-invoicing",
     title: "ZATCA Wave 25: does your business have to connect by 1 February 2027?",
@@ -459,6 +533,73 @@ export const articlesEn: Article[] = [
 ];
 
 export const articlesAr: Article[] = [
+  {
+    slug: "pdpl-website-app-checklist",
+    title: "نظام حماية البيانات الشخصية: هل موقعك أو تطبيقك جاهز؟ قائمة تحقق لعام 2027",
+    shortTitle: "قائمة حماية البيانات",
+    seoTitle: "قائمة التزام المواقع والتطبيقات بنظام حماية البيانات",
+    description: "ماذا يطلب نظام حماية البيانات الشخصية السعودي من موقعك أو تطبيقك: إشعار الخصوصية، الموافقة، مهلة 30 يومًا، الإبلاغ خلال 72 ساعة، العقوبات وقائمة تحقق.",
+    keywords: ["نظام حماية البيانات الشخصية", "نظام حماية البيانات الشخصية السعودي", "الالتزام بنظام حماية البيانات", "سياسة الخصوصية للمواقع", "سدايا", "حماية البيانات للمتاجر الإلكترونية", "حماية البيانات في التطبيقات"],
+    published: "2026-12-31",
+    intro: "إذا كان موقعك أو تطبيقك يأخذ اسمًا أو رقم جوال أو بريدًا إلكترونيًا من شخص في المملكة، فإن نظام حماية البيانات الشخصية يشملك. النظام نافذ منذ 14 سبتمبر 2024، وقد صدرت قرارات بالمخالفة فعلًا. الأساسيات ليست صعبة، ويمكنك مراجعة أغلبها هذا الأسبوع.",
+    sections: [
+      { heading: "هل يشمل المنشآت الصغيرة؟", blocks: [
+        p("نعم. ينظر النظام إلى ما تفعله بالبيانات الشخصية لا إلى حجم منشأتك. ويشمل أيضًا الجهات خارج المملكة التي تعالج بيانات أشخاص مقيمين فيها."),
+        p("البيانات الشخصية أوسع من رقم الهوية: نموذج التواصل، وعنوان التوصيل، وطلب واتساب، وحساب العميل، وطلب التوظيف، وبيانات ملفات الارتباط التي تحدد هوية الزائر."),
+      ] },
+      { heading: "لماذا الآن؟", blocks: [
+        p("في يناير 2026 أعلنت الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) صدور 48 قرارًا بثبوت مخالفات للنظام. وفي يوليو 2026 بدأت بإرسال نموذج للتحقق من الالتزام إلى الجهات المسجلة، يطلب أدلة لا مجرد سياسة مكتوبة."),
+        p("وفي أكتوبر 2026 نشرت سدايا مسودة تعديلات على اللائحة، منها أن يكون حفظ البيانات داخل المملكة هو الأصل. انتهت مهلة المرئيات في 5 نوفمبر 2026، وكانت التعديلات عند مراجعتنا ما تزال مسودة، فالتزم بالقواعد الحالية وتابع النص النهائي."),
+      ] },
+      { heading: "عشر نقاط تراجعها في موقعك أو تطبيقك", blocks: [
+        table(["النقطة", "الوضع الصحيح"],
+          ["1. إشعار الخصوصية", "يقرؤه الشخص قبل أن يقدم أي بيانات"],
+          ["2. ما تجمعه", "الحقول التي تحتاجها فقط"],
+          ["3. السبب", "لكل استخدام مسوغ نظامي تستطيع ذكره"],
+          ["4. التسويق", "خانة مستقلة غير محددة مسبقًا، وطريقة سهلة للإيقاف"],
+          ["5. ملفات الارتباط والتحليلات", "مذكورة في الإشعار، مع خيار حين يكون الاعتماد على الموافقة"],
+          ["6. طلبات العملاء", "موظف مسؤول عنها ويرد خلال 30 يومًا"],
+          ["7. إتلاف البيانات", "تعرف متى وكيف تحذف البيانات القديمة"],
+          ["8. الحماية", "اتصال HTTPS، وحساب مستقل لكل موظف، ونسخ احتياطية مجربة"],
+          ["9. الخدمات الخارجية", "تعرف أين تحفظ الاستضافة والبريد والتحليلات بياناتك"],
+          ["10. خطة التسرب", "يعرف الموظفون من يبلغون في اليوم الأول"]),
+      ] },
+      { heading: "ماذا يجب أن يتضمن إشعار الخصوصية؟", blocks: [
+        p("تشترط المادة 12 إتاحته قبل جمع البيانات. اكتبه بلغة يفهمها العميل، ووضح على الأقل:"),
+        list("لماذا تجمع البيانات.", "ما البيانات التي تجمعها، وبأي وسيلة.", "كيف تعالجها وتحفظها وتتلفها.", "ما حقوق صاحب البيانات، وكيف يمارسها."),
+        p("نسخ إشعار منشأة أخرى فيه خطر، لأنه يصف أدواتها ووعودها لا أدواتك. وإذا كان موقعك بالعربية والإنجليزية فقدم الإشعار باللغتين."),
+      ] },
+      { heading: "الرسائل التسويقية: الخطأ الأسهل", blocks: [
+        p("العميل الذي أعطاك رقمه للتوصيل لم يطلب العروض. اطلب موافقة التسويق بشكل مستقل، واحتفظ بتاريخها وطريقتها، واجعل الإيقاف سهلًا. ولا يجوز استخدام البيانات الحساسة، كالبيانات الصحية، لأغراض تسويقية."),
+        table(["ضعيف", "أفضل"],
+          ["بإتمام الطلب فأنت توافق على استقبال العروض", "خانة فارغة: أرسلوا لي العروض على واتساب"],
+          ["لا توجد طريقة للإيقاف", "إيقاف برد واحد أو بضغطة واحدة"],
+          ["لا أحد يعرف من وافق", "التاريخ والوقت والمصدر محفوظة مع سجل العميل"]),
+      ] },
+      { heading: "الطلبات وتسرب البيانات: مهلتان لا تنتظران", blocks: [
+        table(["الحالة", "المهلة"],
+          ["طلب الاطلاع أو الحصول على نسخة أو التصحيح أو الإتلاف", "30 يومًا، ويمكن تمديدها 30 يومًا في حالات محددة مع إبلاغ صاحب الطلب بالسبب"],
+          ["تسرب قد يضر بالأشخاص أو ببياناتهم", "إشعار سدايا خلال 72 ساعة من العلم به، وإبلاغ المتضررين دون تأخير"]),
+        p("الاثنتان والسبعون ساعة تشمل عطلة نهاية الأسبوع. حدد من الآن من يتولى الإبلاغ، ومن يستطيع إيقاف حساب أو خادم."),
+      ] },
+      { heading: "ما العقوبات؟", blocks: [
+        p("في أغلب المخالفات يجيز النظام الإنذار أو غرامة تصل إلى 5 ملايين ريال، ويمكن مضاعفة الغرامة عند التكرار. هذه حدود عليا وليست المبلغ المعتاد. أما نشر البيانات الحساسة بقصد الإضرار أو تحقيق منفعة فجريمة عقوبتها السجن حتى سنتين أو غرامة حتى 3 ملايين ريال أو بهما معًا."),
+      ] },
+      { heading: "إذا كان هناك من يبني موقعك أو تطبيقك", blocks: [
+        list("أين ستحفظ البيانات، وهل يمكن تغيير المكان لاحقًا؟", "هل نستطيع تصدير بيانات عميل أو حذفها دون مبرمج؟", "هل تحفظ موافقة التسويق بشكل مستقل مع تاريخها؟", "ما الخدمات الخارجية التي تصلها بيانات عملائنا؟", "من يطلع على سجلات العملاء، وهل يُسجل ذلك؟"),
+        p("هذه أمور قليلة التكلفة قبل البناء، ومكلفة بعده."),
+      ] },
+    ],
+    faqs: [
+      { question: "هل تكفي صفحة سياسة الخصوصية؟", answer: "لا. يجب أن تطابق ما يفعله نظامك فعلًا، وتحتاج أيضًا إلى طريقة للرد على الطلبات وحماية البيانات والإبلاغ عن التسرب." },
+      { question: "هل أحتاج إلى مسؤول حماية بيانات؟", answer: "يلزم تعيينه لدى جهات معينة بحسب طبيعة المعالجة وحجمها. راجع قواعد سدايا بحسب نشاطك." },
+      { question: "هل يمكن استضافة البيانات خارج المملكة؟", answer: "النقل إلى الخارج ممكن بشروط يحددها النظام ولائحة النقل. والتعديلات المقترحة تجعل الحفظ داخل المملكة هو الأصل، فتأكد قبل اختيار الاستضافة." },
+      { question: "هل هذا استشارة قانونية؟", answer: "لا. هذا دليل عام لأصحاب الأعمال. في البيانات الصحية أو المالية أو بيانات الأطفال أو عند وقوع تسرب، استشر مختصًا." },
+    ],
+    service: { label: "اطلع على خدمة تطوير المواقع", slug: "web-development" },
+    alsoFor: ["mobile-app-development", "custom-software-development", "crm-development"],
+    sources: [{ label: "سدايا: نظام حماية البيانات الشخصية", href: links.pdplLaw }, { label: "سدايا: اللائحة التنفيذية", href: links.pdplRegs }, { label: "سدايا: دليل إعداد سياسة الخصوصية", href: links.pdplPrivacy }, { label: "Clyde & Co: تطبيق النظام 2026", href: links.pdplEnforce }, { label: "Securiti: نموذج التحقق من الالتزام 2026", href: links.pdplForm }, { label: "Clyde & Co: مسودة التعديلات، أكتوبر 2026", href: links.pdplDraft }],
+  },
   {
     slug: "zatca-wave-25-e-invoicing",
     title: "المجموعة 25 من الفوترة الإلكترونية: هل يجب أن ترتبط منشأتك قبل 1 فبراير 2027؟",

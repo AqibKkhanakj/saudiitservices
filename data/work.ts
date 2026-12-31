@@ -24,7 +24,7 @@ const en = {
   "seeWork": "See what we built",
   "whatsapp": "Message us on WhatsApp",
   "imageAlt": "Home screen of the fashion shopping app, with a new season banner and new arrivals",
-  "imageNote": "Based on the real app home screen. Names, text and photos are changed to keep the client private. The dashboard uses demo content.",
+  "imageNote": "Based on the real app home screen. Names and text are changed and the photos are stock photos, to keep the client private. The dashboard uses demo content.",
   "facts": [
     [
       "Industry",
@@ -239,7 +239,7 @@ const ar: WorkCopy = {
   "seeWork": "شاهد ما أنجزناه",
   "whatsapp": "تواصل معنا عبر واتساب",
   "imageAlt": "الشاشة الرئيسية لتطبيق تسوق الأزياء مع المنتجات الجديدة",
-  "imageNote": "الشاشة مبنية على الصفحة الرئيسية الحقيقية للتطبيق، مع تغيير الأسماء والنصوص والصور حفاظًا على خصوصية العميل. لوحة التحكم تعرض بيانات تجريبية.",
+  "imageNote": "الشاشة مبنية على الصفحة الرئيسية الحقيقية للتطبيق، مع تغيير الأسماء والنصوص واستخدام صور توضيحية حفاظًا على خصوصية العميل. لوحة التحكم تعرض بيانات تجريبية.",
   "facts": [
     [
       "القطاع",

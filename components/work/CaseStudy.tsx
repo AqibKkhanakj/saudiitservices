@@ -189,6 +189,26 @@ export function CaseStudy({ lang }: { lang: Locale }) {
             ))}
           </ol>
 
+          <div className="mt-16 grid gap-x-16 gap-y-12 border-t border-line pt-12 lg:grid-cols-2">
+            <div>
+              <h2 className={`${h2} text-navy`}>{copy.builtTitle}</h2>
+              <p className="mt-4 text-lg leading-8 text-muted">{copy.builtIntro}</p>
+              <ul className="mt-6 divide-y divide-line border-y border-line">
+                {copy.built.map((item) => (
+                  <li key={item} className="py-3 text-navy">{item}</li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h2 className={`${h2} text-navy`}>{copy.resultTitle}</h2>
+              <ul className="mt-6 space-y-4">
+                {copy.results.map((item) => (
+                  <li key={item} className="border-s-2 border-gold ps-4 leading-7 text-navy">{item}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
           <h2 className={`${h2} mt-16 text-navy`}>{copy.servicesTitle}</h2>
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {copy.services.map(([name, text], index) => (

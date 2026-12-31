@@ -215,7 +215,7 @@ const en = {
     ]
   ],
   "ctaTitle": "Have an app or marketplace in mind?",
-  "cta": "Tell us what you want to build. We provide mobile app and software development across Saudi Arabia, from the first plan to support after launch.",
+  "cta": "Tell us what you want to build. We provide mobile app and software development across Saudi Arabia, including Riyadh, from the first plan to support after launch.",
   "workTitle": "Our work",
   "workIntro": "Real projects, built by our team. We keep client names private and show what each project needed and what we made.",
   "cardTitle": "Fashion marketplace app",
@@ -227,7 +227,7 @@ const en = {
   "seoTitle": "Marketplace App Development Case Study",
   "seoDescription": "See how our team built a multi-vendor fashion marketplace app and admin panel, from planning to launch and support. For businesses across Saudi Arabia.",
   "workSeoTitle": "Our Work: App and Software Projects",
-  "workSeoDescription": "See app and software projects built by Earthscape IT Solutions, including a multi-vendor fashion marketplace app with a full admin system."
+  "workSeoDescription": "See app and software projects built by Earthscapes IT Solutions, including a multi-vendor fashion marketplace app with a full admin system."
 };
 
 export type WorkCopy = typeof en;
@@ -430,7 +430,7 @@ const ar: WorkCopy = {
     ]
   ],
   "ctaTitle": "هل لديك فكرة تطبيق أو سوق إلكتروني؟",
-  "cta": "أخبرنا بما تريد بناءه. نقدم خدمات تصميم وتطوير تطبيقات الجوال والبرمجيات في جميع أنحاء السعودية، من التخطيط حتى الدعم بعد الإطلاق.",
+  "cta": "أخبرنا بما تريد بناءه. نقدم خدمات تصميم وتطوير تطبيقات الجوال والبرمجيات في جميع أنحاء السعودية بما فيها الرياض، من التخطيط حتى الدعم بعد الإطلاق.",
   "workTitle": "أعمالنا",
   "workIntro": "مشاريع حقيقية نفذها فريقنا. نحافظ على سرية أسماء العملاء، ونعرض ما احتاجه كل مشروع وما أنجزناه.",
   "cardTitle": "تطبيق سوق إلكتروني للأزياء",
@@ -446,3 +446,25 @@ const ar: WorkCopy = {
 };
 
 export const work = { en, ar };
+
+/** Search terms for the page keywords tag. */
+export const workKeywords = {
+  en: [
+    "mobile app development company in Saudi Arabia",
+    "app development company in Riyadh",
+    "multi vendor marketplace app development",
+    "ecommerce app development Saudi Arabia",
+    "fashion app development",
+    "marketplace admin panel development",
+    "software development company Saudi Arabia",
+  ],
+  ar: [
+    "شركة تطوير تطبيقات في السعودية",
+    "شركة برمجة تطبيقات في الرياض",
+    "تصميم تطبيقات الجوال",
+    "تطوير تطبيق متعدد البائعين",
+    "تصميم تطبيق متجر إلكتروني",
+    "برمجة سوق إلكتروني",
+    "شركة برمجيات في السعودية",
+  ],
+};

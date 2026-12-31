@@ -27,7 +27,7 @@ export default async function Page({ params }: Props) {
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Articles", path: "/blog/" }, { name: article.shortTitle, path: `/blog/${slug}/` }])} />
-      <PageHero title={article.title} description={article.intro} breadcrumbs={[{ name: "Home", href: "/" }, { name: "Articles", href: "/blog/" }, { name: article.shortTitle }]}>
+      <PageHero photo={slug} title={article.title} description={article.intro} breadcrumbs={[{ name: "Home", href: "/" }, { name: "Articles", href: "/blog/" }, { name: article.shortTitle }]}>
         <a href={whatsappUrl} className="mt-8 inline-flex rounded-full bg-gold px-5 py-3 text-sm font-semibold text-navy">Ask on WhatsApp</a>
       </PageHero>
       <ArticleBody article={article} path={`/blog/${slug}/`} lang="en" />

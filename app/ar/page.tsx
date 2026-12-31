@@ -43,7 +43,6 @@ export default function Page() {
       </section>
       <WorkSection lang="ar" />
 
-      <TechStack lang="ar" />
       <section className="py-14">
         <Container>
           <h2 className="text-3xl text-navy">المدن التي نخدمها</h2>
@@ -74,6 +73,7 @@ export default function Page() {
         </Container>
       </section>
       <GuideLinks lang="ar" title="أدلة ومقالات" />
+      <TechStack lang="ar" />
       <ArCta />
     </div>
   );

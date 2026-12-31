@@ -114,16 +114,3 @@ h3,
 .home-badge {
   background: linear-gradient(135deg, #2e6fff, #0b8f86);
 }
-.home-float {
-  animation: home-bob 5s ease-in-out infinite;
-}
-@keyframes home-bob {
-  50% {
-    transform: translateY(-8px);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .home-float {
-    animation: none;
-  }
-}

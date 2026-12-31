@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
+import { IndustryGrid } from "@/components/home/IndustryGrid";
 import { HomeHero } from "@/components/home/HomeHero";
 import { ServiceMosaic } from "@/components/home/ServiceMosaic";
 import { HomeSteps } from "@/components/home/HomeSteps";
@@ -56,7 +57,6 @@ export default function HomePage() {
       />
       <HomeHero
         imageAlt="Business data dashboard on a laptop"
-        chips={[["Web & Mobile Apps", "iOS, Android and web"], ["ERP & CRM", "Connected operations"]]}
       >
             <Breadcrumbs items={[{ name: "Home" }]} light />
             <p className="mt-6 text-xs font-semibold tracking-wide text-gold">
@@ -153,18 +153,7 @@ export default function HomePage() {
             title="IT solutions for major industries"
             description="Retail, logistics, healthcare, hospitality, manufacturing, construction, education, energy services, finance, e-commerce, food and beverage, automotive, and professional services each have distinct operating pressures."
           />
-          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {industries.map((industry) => (
-              <Link
-                key={industry.slug}
-                href={`/industries/${industry.slug}/`}
-                className="rounded-3xl border border-line bg-white p-6 transition hover:border-gold/50"
-              >
-                <h3 className="font-display text-2xl text-navy">{industry.title}</h3>
-                <p className="mt-3 text-sm leading-6 text-muted">{industry.summary}</p>
-              </Link>
-            ))}
-          </div>
+          <IndustryGrid items={industries} base="/industries/" />
         </Container>
       </section>
 

@@ -1,9 +1,9 @@
-import Link from "next/link";
 import { arIndustries } from "@/data/ar-industries";
 import { arHomeFaqs, arServices, arSteps } from "@/data/ar";
 import { faqJsonLd } from "@/lib/seo";
 import { createArMetadata } from "@/lib/seo-ar";
 import { ArCta, ArActions } from "@/components/ar/ArBlocks";
+import { IndustryGrid } from "@/components/home/IndustryGrid";
 import { HomeHero } from "@/components/home/HomeHero";
 import { ServiceMosaic } from "@/components/home/ServiceMosaic";
 import { HomeSteps } from "@/components/home/HomeSteps";
@@ -27,7 +27,6 @@ export default function Page() {
       <JsonLd data={faqJsonLd(arHomeFaqs)} />
       <HomeHero
         imageAlt="لوحة بيانات للأعمال على حاسوب محمول"
-        chips={[["تطبيقات الويب والجوال", "iOS و Android والويب"], ["أنظمة ERP و CRM", "عمليات مترابطة"]]}
       >
         <Breadcrumbs items={[{ name: "الرئيسية" }]} light />
         <p className="mt-6 text-sm font-semibold text-gold">خدمات تقنية المعلومات</p>
@@ -56,13 +55,7 @@ export default function Page() {
       <section className="pt-14">
         <Container>
           <h2 className="text-3xl text-navy">القطاعات التي نخدمها</h2>
-          <ul className="mt-6 flex flex-wrap gap-3">
-            {arIndustries.map((i) => (
-              <li key={i.slug}>
-                <Link href={`/ar/industries/${i.slug}/`} className="block rounded-full border border-line bg-white px-4 py-2 font-semibold text-navy hover:border-gold/50">{i.title}</Link>
-              </li>
-            ))}
-          </ul>
+          <IndustryGrid items={arIndustries} base="/ar/industries/" />
         </Container>
       </section>
       <section className="home-dark mt-14 py-16 text-white">

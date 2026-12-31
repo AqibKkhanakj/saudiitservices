@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const article = articles.find((item) => item.slug === slug);
   if (!article) return {};
-  return createArMetadata(article.seoTitle, article.description, `/blog/${slug}/`);
+  return createArMetadata(article.seoTitle, article.description, `/blog/${slug}/`, article.keywords);
 }
 
 export default async function Page({ params }: Props) {

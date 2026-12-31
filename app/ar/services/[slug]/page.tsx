@@ -51,7 +51,7 @@ export default async function Page({ params }: Props) {
           faqJsonLd(faqs),
         ]}
       />
-      <PageHero title={`${s.title} في السعودية`} description={s.summary} breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "الخدمات", href: "/ar/services/" }, { name: s.title }]}>
+      <PageHero photo={s.slug} title={`${s.title} في السعودية`} description={s.summary} breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "الخدمات", href: "/ar/services/" }, { name: s.title }]}>
         <ArActions />
       </PageHero>
       <Container className="pt-14">

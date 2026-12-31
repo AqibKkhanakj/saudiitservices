@@ -13,7 +13,7 @@ export const metadata = createArMetadata(
 export default function Page() {
   return (
     <>
-      <PageHero title="خدمات تقنية المعلومات للشركات" description="اختر الخدمة لمعرفة ما تشمله وكيف يبدأ العمل." breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "الخدمات" }]} />
+      <PageHero photo="custom-software-development" title="خدمات تقنية المعلومات للشركات" description="اختر الخدمة لمعرفة ما تشمله وكيف يبدأ العمل." breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "الخدمات" }]} />
       <section className="pb-16"><Container><h2 className="sr-only">قائمة الخدمات</h2><ArServiceGrid /></Container></section>
       <ArCta />
     </>

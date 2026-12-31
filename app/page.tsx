@@ -114,8 +114,6 @@ export default function HomePage() {
 
       <WorkSection lang="en" />
 
-      <TechStack lang="en" />
-
       <section className="py-20">
         <Container className="grid gap-10 lg:grid-cols-2">
           <SectionHeading
@@ -191,6 +189,7 @@ export default function HomePage() {
       </section>
 
       <GuideLinks lang="en" title="Guides for Saudi businesses" />
+      <TechStack lang="en" />
       <CtaBand />
     </div>
   );

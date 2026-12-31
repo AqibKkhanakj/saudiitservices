@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Container";
 const nav = [
   ["/ar/", "الرئيسية"],
   ["/ar/services/", "الخدمات"],
+  ["/ar/work/", "أعمالنا"],
   ["/ar/industries/", "القطاعات"],
   ["/ar/blog/", "المقالات"],
   ["/ar/about/", "من نحن"],

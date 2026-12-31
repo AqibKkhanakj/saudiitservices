@@ -18,6 +18,8 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { ServiceIcon } from "@/components/icons/ServiceIcon";
 import { StackDiagram } from "@/components/sections/StackDiagram";
 import { OutcomeChart } from "@/components/sections/OutcomeChart";
+import { WorkLink } from "@/components/work/WorkCard";
+import { workServiceSlugs } from "@/data/work";
 import { FaqList } from "@/components/sections/FaqList";
 
 export const dynamicParams = false;
@@ -208,6 +210,8 @@ export default async function ServiceDetailPage({
           <FaqList faqs={service.faqs} />
         </Container>
       </section>
+
+      {workServiceSlugs.includes(service.slug) && <WorkLink lang="en" />}
 
       {guides.length > 0 && (
         <section className="pb-16">

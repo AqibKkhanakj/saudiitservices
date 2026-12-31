@@ -76,6 +76,7 @@ export default async function ServiceDetailPage({
         ]}
       />
       <PageHero
+        photo={service.slug}
         eyebrow="Service"
         title={service.h1}
         description={service.summary}

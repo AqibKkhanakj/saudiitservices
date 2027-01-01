@@ -9,7 +9,7 @@ import { absoluteUrl } from "@/lib/site";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-12-30");
+  const lastModified = new Date("2027-01-01");
 
   const articleDates = new Map(articlesEn.map((article) => [`/blog/${article.slug}/`, new Date(article.published)]));
 

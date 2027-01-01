@@ -21,7 +21,7 @@ import { WorkSection } from "@/components/work/WorkCard";
 import { FaqList } from "@/components/sections/FaqList";
 
 export const metadata = createMetadata({
-  title: "IT Company in Saudi Arabia | Software Development",
+  title: "IT Company in Riyadh, Saudi Arabia | IT Services",
   description:
     "IT company serving Riyadh, Jeddah, Dammam, Al Khobar, and all of Saudi Arabia. Websites, mobile apps, custom software, ERP, CRM, Power BI, and IT consulting.",
   path: "/",
@@ -30,6 +30,11 @@ export const metadata = createMetadata({
     "software development company",
     "IT consulting company",
     "IT services company",
+    "IT services Saudi Arabia",
+    "IT company in Riyadh",
+    "IT services Riyadh",
+    "IT solutions Jeddah",
+    "software company Dammam",
     "digital transformation company",
     "SEO company in Saudi Arabia",
     "ecommerce development company",
@@ -121,7 +126,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Where we work"
             title="IT services across Saudi Arabia"
-            description="We are a Saudi-registered IT company with offices in Riyadh and Al Khobar. From these offices we serve businesses in all major Saudi cities, and we also deliver software and consulting internationally."
+            description="We are a Saudi-registered IT company with offices in Riyadh and Al Khobar, serving Jeddah, Dammam and all major Saudi cities with website design, mobile apps, ERP, CRM, SEO and IT consulting. We also deliver internationally."
           />
           <div className="lg:col-start-1">
             <h3 className="font-semibold text-navy">Cities we serve</h3>

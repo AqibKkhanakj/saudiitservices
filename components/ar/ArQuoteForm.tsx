@@ -24,6 +24,7 @@ export function ArQuoteForm() {
       await sendEnquiry(data);
       form.reset();
       setStatus("sent");
+      window.location.assign(assetPath("/ar/thank-you/"));
     } catch {
       setStatus("failed");
     }
@@ -35,7 +36,7 @@ export function ArQuoteForm() {
         <label className={label}>الاسم الكامل<input name="name" required autoComplete="name" className={field} /></label>
         <label className={label}>الشركة<input name="company" autoComplete="organization" className={field} /></label>
         <label className={label}>البريد الإلكتروني<input name="email" type="email" required autoComplete="email" dir="ltr" className={field} /></label>
-        <label className={label}>رقم الهاتف<input name="phone" type="tel" autoComplete="tel" dir="ltr" className={field} /></label>
+        <label className={label}>رقم الهاتف<input name="phone" type="tel" required autoComplete="tel" dir="ltr" className={field} /></label>
       </div>
       <label className={label}>
         الخدمة المطلوبة

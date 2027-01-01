@@ -3,6 +3,7 @@ import { Container } from "@/components/ui/Container";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PageHero } from "@/components/sections/PageHero";
 import { ContactForm } from "@/components/forms/ContactForm";
+import { OfficeMap } from "@/components/sections/OfficeMap";
 
 export const metadata = createMetadata({
   title: "Contact Us | Riyadh and Al Khobar",
@@ -32,6 +33,11 @@ export default function ContactPage() {
       <section className="py-16">
         <Container className="max-w-3xl">
           <ContactForm intent="consultation" />
+        </Container>
+      </section>
+      <section className="pb-16">
+        <Container>
+          <OfficeMap titles={["Head Office – Riyadh", "Eastern Province Office – Al Khobar"]} />
         </Container>
       </section>
     </>

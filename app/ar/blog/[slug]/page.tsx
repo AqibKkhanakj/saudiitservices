@@ -7,6 +7,8 @@ import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/seo";
 import { createArMetadata } from "@/lib/seo-ar";
+import { zatca, zatcaArticle } from "@/data/zatca";
+import { assetPath } from "@/lib/asset";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -31,6 +33,11 @@ export default async function Page({ params }: Props) {
         <ArActions />
       </PageHero>
       <ArticleBody article={article} path={`/ar/blog/${slug}/`} lang="ar" />
+      {slug === zatcaArticle && (
+        <p className="mx-auto w-full max-w-3xl px-5 pb-10">
+          <a href={assetPath("/ar/zatca-e-invoicing/")} className="font-semibold text-navy underline">{zatca.ar.linkLabel}</a>
+        </p>
+      )}
       <GuideLinks lang="ar" title="اقرأ أيضاً" exclude={slug} />
       <ArCta />
     </>

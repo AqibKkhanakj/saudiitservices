@@ -5,7 +5,7 @@ import { PageHero } from "@/components/sections/PageHero";
 import { Container } from "@/components/ui/Container";
 
 export const metadata = createArMetadata(
-  "خدمات تقنية المعلومات للشركات",
+  "خدمات تقنية المعلومات في الرياض والسعودية",
   "جميع خدماتنا التقنية للشركات في السعودية: المواقع والتطبيقات والبرمجيات وERP وCRM والأتمتة والبيانات والاستشارات.",
   "/services/",
 );

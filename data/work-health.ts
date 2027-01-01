@@ -4,8 +4,8 @@ export const healthPath = `/work/${healthSlug}/`;
 
 const en = {
   "eyebrow": "Case study: healthcare website development",
-  "title": "A health facility website, from first plan to launch",
-  "intro": "A health facility needed a website that patients can use easily. Our team handled the whole project: planning, design, web development, search engine optimisation, testing and launch.",
+  "title": "A health facility website and management system",
+  "intro": "A health facility needed a website for its patients and a system for its daily work. Our team handled the whole project: healthcare website development with patient scheduling, doctor logins and records of supplies used in operations, from planning to launch.",
   "seeWork": "See what we built",
   "whatsapp": "Message us on WhatsApp",
   "mainAlt": "Doctor talking with a patient in a hospital room",
@@ -24,7 +24,7 @@ const en = {
     ],
     [
       "What we delivered",
-      "Complete website"
+      "Website and management system"
     ],
     [
       "Scope",
@@ -51,14 +51,14 @@ const en = {
       "Has one online place to introduce its work and receive enquiries."
     ]
   ],
-  "solTitle": "The solution: a clear, mobile-friendly website",
-  "sol": "We built the website around the questions a visitor asks first: what do you offer, and how do I reach you?",
+  "solTitle": "The solution: one website, with the daily work behind it",
+  "sol": "Patients see a clear, mobile-friendly website. Behind it, the facility's team and doctors work in their own secure system. It is clinic website design built around how a health facility really works.",
   "solItems": [
-    "Layout that adapts to phones, tablets and computers",
-    "Services organised so they are easy to scan",
-    "Contact details within easy reach",
-    "Pages prepared for search engines",
-    "Checked before launch"
+    "Patient appointment scheduling",
+    "Separate access for doctors",
+    "Doctors add the equipment and supplies used in operations",
+    "Website that adapts to phones, tablets and computers",
+    "Pages prepared for search engines"
   ],
   "shotsTitle": "Designed around the patient's visit",
   "captions": [
@@ -86,7 +86,7 @@ const en = {
     ]
   ],
   "processTitle": "Our website development process",
-  "process": "These are the steps from the first discussion to the finished website.",
+  "process": "These are the steps from the first discussion to the finished website and system.",
   "steps": [
     [
       "Plan",
@@ -118,37 +118,49 @@ const en = {
     "Planning and page structure",
     "Website design",
     "Web development",
+    "Patient scheduling",
+    "Doctor access and logins",
+    "Operation equipment and supplies records",
     "Mobile-friendly layout",
-    "Search engine optimisation basics",
-    "Testing",
-    "Website launch"
+    "Search engine optimisation",
+    "Testing and launch"
   ],
   "hardTitle": "What the website had to get right",
   "hardLabel": "How we handled it",
   "hard": [
     [
-      "Visitors are usually on a phone",
+      "Booking patients without confusion",
+      "Appointments kept in different places are easy to miss or double.",
+      "We built patient scheduling into the system, so appointments are kept in one place."
+    ],
+    [
+      "Knowing what is used in operations",
+      "Equipment and supplies used in each operation need to be recorded.",
+      "Doctors add them through their own access."
+    ],
+    [
+      "Giving each person the right access",
+      "Doctors need their own area, separate from what the public sees.",
+      "Doctors sign in with their own access, and visitors see only the public website."
+    ],
+    [
+      "Patients on their phones",
       "A long or crowded page is hard to use on a small screen.",
       "We built a layout that adapts to the screen, with short sections and clear buttons."
     ],
     [
-      "Health services need plain language",
-      "Visitors may not know medical terms or which service they need.",
-      "We organised the services under clear headings, so each one is easy to find and read."
-    ],
-    [
       "Being found on Google",
       "A new website does not explain itself to search engines.",
-      "We prepared page titles, descriptions and structure, and built the pages to load quickly."
+      "We prepared page titles, descriptions and structure for search engines."
     ]
   ],
-  "resultTitle": "The result: a website that is ready for patients",
-  "resultIntro": "The website was planned, designed, developed and launched by our team, from the first discussion to the finished pages.",
+  "resultTitle": "The result: website and daily work in one place",
+  "resultIntro": "The website and system were planned, designed, developed and launched by our team.",
   "results": [
-    "The facility has its own website that presents its services clearly.",
-    "Visitors can use it on phones, tablets and computers.",
-    "Contact details are easy to reach.",
-    "Pages are prepared for search engines."
+    "Patients have a clear website to learn about the facility and reach it.",
+    "Patient appointments are scheduled in the system.",
+    "Doctors use their own access to add what is used in operations.",
+    "The facility's daily needs are handled in one place."
   ],
   "servicesTitle": "Services behind this project",
   "services": [
@@ -172,6 +184,10 @@ const en = {
   "faqTitle": "Questions about clinic websites",
   "faqs": [
     [
+      "Can you build a patient appointment scheduling system for a clinic?",
+      "Yes. We build clinic management systems with patient scheduling, doctor access and supplies records, based on how your facility works."
+    ],
+    [
       "How long does a clinic website take?",
       "It depends on the number of pages and features. After we understand your needs, we give you a written plan with a timeline."
     ],
@@ -188,20 +204,20 @@ const en = {
       "The cost depends on pages, features and content. We study your needs first, then send a written quote."
     ]
   ],
-  "ctaTitle": "Need a website for your clinic?",
-  "cta": "We provide healthcare website design and development across Saudi Arabia, including Riyadh and Al Khobar.",
-  "workCard": "A mobile-friendly website for a health facility, planned, designed, developed and launched by our team.",
-  "cardTitle": "Health facility website",
-  "cardTags": "Web design, web development, SEO",
+  "ctaTitle": "Need a website or system for your clinic?",
+  "cta": "We offer medical website design in Saudi Arabia, clinic management systems and patient appointment scheduling systems. Talk to us for website design in Riyadh, website design in Al Khobar and web development across Saudi Arabia.",
+  "workCard": "A health facility website with patient scheduling, doctor access and operation supplies records, built by our team.",
+  "cardTitle": "Health facility website and system",
+  "cardTags": "Website, patient scheduling, clinic system",
   "cardLink": "View project",
-  "seoTitle": "Healthcare Website Development Case Study",
-  "seoDescription": "See how our team planned, designed and developed a health facility website, from first idea to launch. Clinic website development in Saudi Arabia."
+  "seoTitle": "Healthcare Website Development and Clinic System",
+  "seoDescription": "Health facility website and clinic management system with patient appointment scheduling, doctor access and supplies records. Web development in Saudi Arabia."
 };
 
 const ar: typeof en = {
   "eyebrow": "دراسة حالة: تطوير موقع للرعاية الصحية",
-  "title": "موقع لمنشأة صحية، من التخطيط إلى الإطلاق",
-  "intro": "احتاجت منشأة صحية إلى موقع يسهل على المرضى استخدامه. تولى فريقنا المشروع كاملًا: التخطيط والتصميم وتطوير الموقع وتحسينه لمحركات البحث ثم الاختبار والإطلاق.",
+  "title": "موقع ونظام إدارة لمنشأة صحية",
+  "intro": "احتاجت منشأة صحية إلى موقع لمرضاها ونظام لعملها اليومي. تولى فريقنا المشروع كاملًا: تطوير موقع مركز طبي مع جدولة المرضى ودخول خاص للأطباء وتسجيل مستلزمات العمليات، من التخطيط إلى الإطلاق.",
   "seeWork": "شاهد ما أنجزناه",
   "whatsapp": "تواصل معنا عبر واتساب",
   "mainAlt": "طبيب يتحدث مع مريضة في غرفة بالمستشفى",
@@ -220,7 +236,7 @@ const ar: typeof en = {
     ],
     [
       "ما قدمناه",
-      "موقع إلكتروني متكامل"
+      "موقع ونظام إدارة"
     ],
     [
       "نطاق العمل",
@@ -247,14 +263,14 @@ const ar: typeof en = {
       "لديها مكان واحد على الإنترنت للتعريف بعملها واستقبال الاستفسارات."
     ]
   ],
-  "solTitle": "الحل: موقع واضح ومناسب للجوال",
-  "sol": "بنينا الموقع حول أول سؤالين للزائر: ماذا تقدمون؟ وكيف أتواصل معكم؟",
+  "solTitle": "الحل: موقع واحد، وخلفه العمل اليومي",
+  "sol": "يرى المرضى موقعًا واضحًا يناسب الجوال، ويعمل فريق المنشأة وأطباؤها في نظام خاص بهم. إنه تصميم موقع عيادة مبني على طريقة عمل المنشأة الصحية.",
   "solItems": [
-    "تصميم يتكيف مع الجوال والجهاز اللوحي والحاسوب",
-    "خدمات منظمة يسهل تصفحها",
-    "بيانات التواصل في متناول الزائر",
-    "صفحات مهيأة لمحركات البحث",
-    "فحص الموقع قبل الإطلاق"
+    "جدولة مواعيد المرضى",
+    "دخول خاص للأطباء",
+    "يضيف الأطباء الأجهزة والمستلزمات المستخدمة في العمليات",
+    "موقع يتكيف مع الجوال والجهاز اللوحي والحاسوب",
+    "صفحات مهيأة لمحركات البحث"
   ],
   "shotsTitle": "تصميم يراعي رحلة المريض",
   "captions": [
@@ -282,7 +298,7 @@ const ar: typeof en = {
     ]
   ],
   "processTitle": "خطوات تطوير الموقع",
-  "process": "هذه هي الخطوات من أول نقاش حتى اكتمال الموقع.",
+  "process": "هذه هي الخطوات من أول نقاش حتى اكتمال الموقع والنظام.",
   "steps": [
     [
       "التخطيط",
@@ -314,37 +330,49 @@ const ar: typeof en = {
     "التخطيط وبنية الصفحات",
     "تصميم الموقع",
     "تطوير الموقع",
+    "جدولة المرضى",
+    "دخول الأطباء",
+    "سجلات أجهزة ومستلزمات العمليات",
     "تصميم مناسب للجوال",
-    "أساسيات تحسين محركات البحث",
-    "الاختبار",
-    "إطلاق الموقع"
+    "تحسين محركات البحث",
+    "الاختبار والإطلاق"
   ],
   "hardTitle": "ما كان على الموقع أن يحققه",
   "hardLabel": "كيف تعاملنا معه",
   "hard": [
     [
-      "أغلب الزوار يستخدمون الجوال",
+      "حجز المرضى دون ارتباك",
+      "المواعيد المحفوظة في أماكن متفرقة يسهل أن تُنسى أو تتكرر.",
+      "أضفنا جدولة المرضى إلى النظام لتبقى المواعيد في مكان واحد."
+    ],
+    [
+      "معرفة ما يُستخدم في العمليات",
+      "يجب تسجيل الأجهزة والمستلزمات المستخدمة في كل عملية.",
+      "يضيفها الأطباء من خلال دخولهم الخاص."
+    ],
+    [
+      "منح كل شخص الصلاحية المناسبة",
+      "يحتاج الأطباء إلى قسم خاص بهم منفصل عما يراه الجمهور.",
+      "يدخل الأطباء بحساباتهم، ولا يرى الزوار إلا الموقع العام."
+    ],
+    [
+      "المرضى على الجوال",
       "الصفحات الطويلة أو المزدحمة يصعب استخدامها على شاشة صغيرة.",
       "بنينا تصميمًا يتكيف مع حجم الشاشة، بأقسام قصيرة وأزرار واضحة."
     ],
     [
-      "الخدمات الصحية تحتاج إلى لغة بسيطة",
-      "قد لا يعرف الزائر المصطلحات الطبية أو الخدمة التي يحتاجها.",
-      "نظمنا الخدمات تحت عناوين واضحة ليسهل العثور على كل خدمة وقراءتها."
-    ],
-    [
       "الظهور في Google",
       "الموقع الجديد لا يعرّف نفسه لمحركات البحث من تلقاء ذاته.",
-      "جهزنا عناوين الصفحات وأوصافها وبنيتها، وبنينا الصفحات لتفتح بسرعة."
+      "جهزنا عناوين الصفحات وأوصافها وبنيتها لمحركات البحث."
     ]
   ],
-  "resultTitle": "النتيجة: موقع جاهز لاستقبال المرضى",
-  "resultIntro": "خطط فريقنا الموقع وصممه وطوره وأطلقه، من أول نقاش حتى اكتمال الصفحات.",
+  "resultTitle": "النتيجة: الموقع والعمل اليومي في مكان واحد",
+  "resultIntro": "خطط فريقنا الموقع والنظام وصممهما وطورهما وأطلقهما.",
   "results": [
-    "للمنشأة موقعها الخاص الذي يعرض خدماتها بوضوح.",
-    "يمكن للزوار استخدامه على الجوال والجهاز اللوحي والحاسوب.",
-    "بيانات التواصل في متناول الزائر.",
-    "الصفحات مهيأة لمحركات البحث."
+    "للمرضى موقع واضح للتعرف على المنشأة والتواصل معها.",
+    "تُجدول مواعيد المرضى في النظام.",
+    "يضيف الأطباء ما يُستخدم في العمليات من خلال دخولهم الخاص.",
+    "احتياجات المنشأة اليومية في مكان واحد."
   ],
   "servicesTitle": "الخدمات المرتبطة بالمشروع",
   "services": [
@@ -368,6 +396,10 @@ const ar: typeof en = {
   "faqTitle": "أسئلة حول مواقع العيادات",
   "faqs": [
     [
+      "هل يمكنكم بناء نظام حجز مواعيد المرضى لعيادة؟",
+      "نعم. نبني أنظمة لإدارة العيادات مع جدولة المرضى ودخول الأطباء وسجلات المستلزمات حسب طريقة عمل منشأتكم."
+    ],
+    [
       "كم يستغرق إنشاء موقع عيادة؟",
       "يعتمد على عدد الصفحات والمزايا. بعد فهم احتياجك نقدم خطة مكتوبة بجدول زمني."
     ],
@@ -384,14 +416,14 @@ const ar: typeof en = {
       "تعتمد على الصفحات والمزايا والمحتوى. ندرس احتياجك أولًا ثم نرسل عرض سعر مكتوبًا."
     ]
   ],
-  "ctaTitle": "هل تحتاج موقعًا لعيادتك؟",
-  "cta": "نقدم تصميم وتطوير المواقع الطبية في جميع أنحاء المملكة العربية السعودية، ومنها الرياض والخبر.",
-  "workCard": "موقع مناسب للجوال لمنشأة صحية، خطط له فريقنا وصممه وطوره وأطلقه.",
-  "cardTitle": "موقع لمنشأة صحية",
-  "cardTags": "تصميم المواقع، تطوير المواقع، تحسين محركات البحث",
+  "ctaTitle": "هل تحتاج موقعًا أو نظامًا لعيادتك؟",
+  "cta": "نقدم تصميم مواقع طبية ونظام إدارة العيادات ونظام حجز مواعيد المرضى. تواصل معنا في خدمات تصميم مواقع الرياض و تصميم مواقع الخبر و تصميم مواقع في السعودية.",
+  "workCard": "موقع لمنشأة صحية مع جدولة المرضى ودخول الأطباء وسجلات مستلزمات العمليات، من تنفيذ فريقنا.",
+  "cardTitle": "موقع ونظام لمنشأة صحية",
+  "cardTags": "موقع إلكتروني، جدولة المرضى، نظام عيادة",
   "cardLink": "عرض المشروع",
-  "seoTitle": "دراسة حالة: تطوير موقع لمنشأة صحية",
-  "seoDescription": "كيف خطط فريقنا وصمم وطور موقعًا لمنشأة صحية من الفكرة إلى الإطلاق. تصميم مواقع العيادات والمراكز الطبية في السعودية."
+  "seoTitle": "تطوير موقع مركز طبي ونظام إدارة العيادات",
+  "seoDescription": "موقع لمنشأة صحية ونظام إدارة عيادة مع جدولة مواعيد المرضى ودخول الأطباء وسجلات المستلزمات. تطوير المواقع في السعودية."
 };
 
 export const health = { en, ar };
@@ -399,15 +431,19 @@ export const healthKeywords = {
   "en": [
     "healthcare website development",
     "clinic website design",
-    "medical website design Saudi Arabia",
-    "web development Saudi Arabia",
-    "website design Riyadh",
-    "website design Al Khobar"
+    "medical website design in Saudi Arabia",
+    "clinic management system",
+    "patient appointment scheduling system",
+    "web development across Saudi Arabia",
+    "website design in Riyadh",
+    "website design in Al Khobar"
   ],
   "ar": [
+    "تطوير موقع مركز طبي",
     "تصميم موقع عيادة",
     "تصميم مواقع طبية",
-    "تطوير موقع مركز طبي",
+    "نظام إدارة العيادات",
+    "نظام حجز مواعيد المرضى",
     "تصميم مواقع في السعودية",
     "تصميم مواقع الرياض",
     "تصميم مواقع الخبر"

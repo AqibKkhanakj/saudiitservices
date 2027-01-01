@@ -39,9 +39,15 @@ export function ContactDetails({
       </div>
       <div className="flex gap-2.5">
         <Mail className={iconClass} aria-hidden="true" />
-        <a href={`mailto:${siteConfig.email}`} className={linkClass}>
-          {siteConfig.email}
-        </a>
+        <ul className="space-y-1 break-all">
+          {[siteConfig.email, siteConfig.surveyEmail].map((email) => (
+            <li key={email}>
+              <a href={`mailto:${email}`} className={linkClass}>
+                {email}
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   );

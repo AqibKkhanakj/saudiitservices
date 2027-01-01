@@ -27,7 +27,15 @@ export default function Page() {
             </span>
           ))}
         </p>
-        <p>البريد الإلكتروني: <a className="font-semibold text-navy" href={`mailto:${siteConfig.email}`}><bdi>{siteConfig.email}</bdi></a></p>
+        <p>
+          البريد الإلكتروني:{" "}
+          {[siteConfig.email, siteConfig.surveyEmail].map((email, index) => (
+            <span key={email}>
+              {index > 0 ? " / " : null}
+              <a className="font-semibold text-navy" href={`mailto:${email}`}><bdi>{email}</bdi></a>
+            </span>
+          ))}
+        </p>
         <p><a className="font-semibold text-navy underline" href={assetPath("/ar/quote/")}>نموذج طلب عرض السعر</a></p>
       </Container>
     </>

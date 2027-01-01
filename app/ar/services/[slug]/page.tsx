@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articlesAr } from "@/data/articles";
 import { arServices, arSteps, getArService } from "@/data/ar";
+import { localSearch } from "@/data/local-search";
 import { arServiceDepth } from "@/data/ar-service-depth";
 import { arIndustries } from "@/data/ar-industries";
 import { industries } from "@/data/industries";
@@ -23,7 +24,9 @@ export const generateStaticParams = () => arServices.map(({ slug }) => ({ slug }
 
 export async function generateMetadata({ params }: Props) {
   const s = getArService((await params).slug);
-  return s ? createArMetadata(s.seoTitle, s.description, `/services/${s.slug}/`) : {};
+  if (!s) return {};
+  const local = localSearch[s.slug].ar;
+  return createArMetadata(local.title, local.description, `/services/${s.slug}/`, local.keywords);
 }
 
 export default async function Page({ params }: Props) {
@@ -31,7 +34,7 @@ export default async function Page({ params }: Props) {
   if (!s) notFound();
   const path = `/ar/services/${s.slug}/`;
   const depth = arServiceDepth[s.slug];
-  const faqs = [...s.faqs, ...depth.faqs];
+  const faqs = [...s.faqs, ...depth.faqs, localSearch[s.slug].ar.faq];
   const guides = articlesAr.filter((a) => a.service.slug === s.slug || a.alsoFor?.includes(s.slug));
   const links = [
     { title: "خدمات مرتبطة", items: (getService(s.slug)?.related ?? []).flatMap((slug) => getArService(slug) ?? []).map((x) => ({ href: `/ar/services/${x.slug}/`, label: x.title })) },

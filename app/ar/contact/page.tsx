@@ -2,6 +2,7 @@ import { createArMetadata } from "@/lib/seo-ar";
 import { siteConfig } from "@/lib/site";
 import { assetPath } from "@/lib/asset";
 import { ArActions } from "@/components/ar/ArBlocks";
+import { OfficeMap } from "@/components/sections/OfficeMap";
 import { PageHero } from "@/components/sections/PageHero";
 import { Container } from "@/components/ui/Container";
 
@@ -37,6 +38,9 @@ export default function Page() {
           ))}
         </p>
         <p><a className="font-semibold text-navy underline" href={assetPath("/ar/quote/")}>نموذج طلب عرض السعر</a></p>
+      </Container>
+      <Container className="pb-16">
+        <OfficeMap lang="ar" titles={["المكتب الرئيسي – الرياض", "مكتب المنطقة الشرقية – الخبر"]} />
       </Container>
     </>
   );

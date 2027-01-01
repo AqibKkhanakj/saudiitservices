@@ -32,6 +32,7 @@ export default function PrivacyPage() {
           <ul className="list-disc space-y-2 ps-5">
             <li>Web3Forms delivers the form to our email.</li>
             <li>Cloudflare hosts this website and gives us visit statistics. We found no cookies set by this website.</li>
+            <li>The contact page shows Google Maps. Google receives technical data, such as your IP address, when the map loads and may set its own cookies.</li>
             <li>WhatsApp is used only if you choose a WhatsApp button.</li>
           </ul>
           <p>These providers have their own terms, and they may process data outside Saudi Arabia.</p>

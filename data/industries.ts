@@ -90,6 +90,7 @@ export const industries: Industry[] = [
       },
     ],
     relatedServices: [
+      "ecommerce-development",
       "web-development",
       "crm-development",
       "business-intelligence",
@@ -828,6 +829,8 @@ export const industries: Industry[] = [
       },
     ],
     relatedServices: [
+      "ecommerce-development",
+      "seo-services",
       "web-development",
       "api-development-integration",
       "crm-development",

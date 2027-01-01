@@ -1903,6 +1903,244 @@ const serviceRecords: BaseService[] = [
       "custom-software-development",
     ],
   },
+  {
+  "slug": "seo-services",
+  "title": "SEO Services",
+  "shortTitle": "SEO",
+  "icon": "chart",
+  "summary": "Technical SEO, Arabic and English content, and local search work that helps buyers find your business on Google.",
+  "seoTitle": "SEO Services",
+  "seoDescription": "SEO services for businesses.",
+  "keywords": [
+    "SEO services"
+  ],
+  "intro": [
+    "Most buyers search before they call. If your pages are missing, slow, or unclear, that search ends at a competitor. SEO is the ongoing work of making your website easy for Google to read and useful for the person searching.",
+    "Earthscapes IT Solutions handles search engine optimisation for businesses in Saudi Arabia: a technical audit, keyword research in Arabic and English, page improvements, local search, and plain reporting. Because we also build websites, technical fixes do not wait for a third party."
+  ],
+  "capabilities": [
+    {
+      "title": "Technical SEO audit",
+      "description": "Crawling, indexing, speed, mobile usability, duplicate pages, redirects, sitemap, and structured data, listed in order of impact."
+    },
+    {
+      "title": "Arabic and English keyword research",
+      "description": "The terms buyers actually type in each language, grouped by service, city, and intent. Arabic terms are researched separately, not translated."
+    },
+    {
+      "title": "On-page and content work",
+      "description": "Titles, headings, service pages, articles, and internal links written for people first."
+    },
+    {
+      "title": "Local SEO",
+      "description": "Google Business Profile setup and accuracy, consistent company details, and city-focused pages where you really serve those cities."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "SEO for a new website",
+      "description": "Page structure, URLs, and metadata planned before launch, so the site can be indexed cleanly from the first day."
+    },
+    {
+      "title": "Recovery of an existing website",
+      "description": "Find why pages are not showing or traffic has dropped, then fix the causes."
+    },
+    {
+      "title": "E-commerce SEO",
+      "description": "Category and product pages, filters, duplicate content, and product structured data for online stores."
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Enquiries that do not stop with the ad budget",
+      "description": "Organic visits can keep arriving after the work is done, although results build over months."
+    },
+    {
+      "title": "A clearer website",
+      "description": "Fixes for search usually make the site faster and easier for customers too."
+    },
+    {
+      "title": "Decisions from real data",
+      "description": "Search Console and analytics show what people searched, what they opened, and what they did next."
+    }
+  ],
+  "technologies": [
+    "Google Search Console",
+    "Google Analytics",
+    "Google Business Profile",
+    "Bing Webmaster Tools",
+    "Schema.org structured data",
+    "PageSpeed Insights"
+  ],
+  "process": [
+    {
+      "title": "Audit",
+      "description": "Review the website, current visibility, competitors, and the searches that matter to your sales."
+    },
+    {
+      "title": "Plan",
+      "description": "Agree priority pages, keywords, fixes, content, and how progress will be measured."
+    },
+    {
+      "title": "Implement",
+      "description": "Apply technical fixes, improve pages, publish content, and submit changes to search engines."
+    },
+    {
+      "title": "Report and adjust",
+      "description": "Review queries, pages, and enquiries each month and set the next actions."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Contractor or industrial supplier",
+      "description": "Appear when procurement teams search for a specific capability in a specific city."
+    },
+    {
+      "title": "Clinic or education centre",
+      "description": "Make services, location, hours, and booking easy to find on mobile search."
+    },
+    {
+      "title": "Online store",
+      "description": "Bring buyers to category and product pages without paying for every click."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can you guarantee the first position on Google?",
+      "answer": "No. Nobody can honestly guarantee a ranking. We commit to clear work, correct technical foundations, useful content, and transparent reporting."
+    },
+    {
+      "question": "How long does SEO take?",
+      "answer": "Technical fixes can be picked up within days or weeks, while competitive keywords usually take several months. Competition and the age of the website affect the timeline."
+    }
+  ],
+  "related": [
+    "web-development",
+    "ecommerce-development",
+    "business-intelligence"
+  ]
+},
+  {
+  "slug": "ecommerce-development",
+  "title": "E-commerce Development",
+  "shortTitle": "E-commerce",
+  "icon": "package",
+  "summary": "Online stores in Arabic and English, built on Salla, Zid, Shopify, WooCommerce, or custom code, with payments, delivery, and stock connected.",
+  "seoTitle": "E-commerce Development",
+  "seoDescription": "E-commerce development for businesses.",
+  "keywords": [
+    "ecommerce development"
+  ],
+  "intro": [
+    "An online store is more than a product list. Buyers need to find the item, trust the seller, pay the way they prefer, and receive the order. The business needs stock, invoices, and delivery to stay in step.",
+    "Earthscapes IT Solutions builds and improves online stores for businesses in Saudi Arabia. We help you choose between a hosted platform such as Salla, Zid, or Shopify and a custom build, then handle design, setup, integrations, launch, and support."
+  ],
+  "capabilities": [
+    {
+      "title": "Store design and setup",
+      "description": "Arabic and English storefronts with right-to-left layout, clear categories, and a short checkout on mobile."
+    },
+    {
+      "title": "Payments and delivery",
+      "description": "Connection of mada, cards, Apple Pay, instalment services, cash on delivery, and courier services through the providers you sign up with."
+    },
+    {
+      "title": "Catalogue and stock",
+      "description": "Products, variants, prices, and stock levels, connected to ERP or POS where needed."
+    },
+    {
+      "title": "Mobile shopping apps",
+      "description": "iOS and Android apps for stores and multi-vendor marketplaces, with an admin system."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Salla, Zid, or Shopify store",
+      "description": "A faster start for standard retail needs, set up and customised around your brand."
+    },
+    {
+      "title": "WooCommerce or custom store",
+      "description": "For rules, integrations, or ownership needs that hosted platforms do not cover."
+    },
+    {
+      "title": "Multi-vendor marketplace",
+      "description": "Several sellers in one app or website, with orders, commissions, and reporting managed centrally."
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Sales outside opening hours",
+      "description": "Customers can order at any time from a phone."
+    },
+    {
+      "title": "Fewer manual errors",
+      "description": "Orders, stock, and invoices do not have to be retyped between systems."
+    },
+    {
+      "title": "Clear numbers",
+      "description": "See which products, campaigns, and cities produce orders."
+    }
+  ],
+  "technologies": [
+    "Salla",
+    "Zid",
+    "Shopify",
+    "WooCommerce",
+    "Next.js",
+    "React Native",
+    "Flutter",
+    "Payment gateway APIs",
+    "Courier APIs",
+    "ZATCA e-invoicing"
+  ],
+  "process": [
+    {
+      "title": "Discovery",
+      "description": "Products, order volume, payment and delivery needs, languages, and existing systems."
+    },
+    {
+      "title": "Platform and design",
+      "description": "Choose the platform, plan the pages and checkout, and agree the design."
+    },
+    {
+      "title": "Build and connect",
+      "description": "Set up the catalogue, payments, delivery, invoicing, and analytics."
+    },
+    {
+      "title": "Launch and support",
+      "description": "Test real orders, train your team, publish, and improve from results."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Fashion retailer",
+      "description": "A mobile app or store with sizes, colours, offers, and order tracking."
+    },
+    {
+      "title": "Food or specialty producer",
+      "description": "Delivery areas, repeat orders, and stock that matches what can be shipped."
+    },
+    {
+      "title": "Wholesaler",
+      "description": "Business customer prices, minimum quantities, and quotation requests."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should we use Salla, Zid, Shopify, or a custom store?",
+      "answer": "A hosted platform is usually the sensible start for standard selling. A custom store fits special rules, several vendors, or deep integration. We compare cost and limits before you decide."
+    },
+    {
+      "question": "What do we need before selling online in Saudi Arabia?",
+      "answer": "You generally need a commercial registration or freelance document and a bank account, plus accounts with your payment and delivery providers. Confirm current requirements with the official authorities."
+    }
+  ],
+  "related": [
+    "web-development",
+    "mobile-app-development",
+    "seo-services"
+  ]
+},
 ];
 
 export const services: Service[] = serviceRecords.map((service) => {

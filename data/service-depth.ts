@@ -1,6 +1,263 @@
 import type { ServiceDepth } from "@/data/services";
 
 export const serviceDepth: Record<string, ServiceDepth> = {
+  "seo-services": {
+  "h1": "SEO services in Saudi Arabia",
+  "seoTitle": "SEO Company in Saudi Arabia | SEO Services in Riyadh",
+  "seoDescription": "SEO services in Saudi Arabia: technical SEO, Arabic and English keyword research, content, local SEO, and clear monthly reporting for businesses in Riyadh, Al Khobar, Jeddah and Dammam.",
+  "keywords": [
+    "SEO services in Saudi Arabia",
+    "SEO company in Riyadh",
+    "SEO agency Saudi Arabia",
+    "Arabic SEO",
+    "local SEO Riyadh",
+    "technical SEO audit",
+    "ecommerce SEO",
+    "SEO Al Khobar",
+    "SEO Jeddah",
+    "SEO Dammam"
+  ],
+  "introExtra": [
+    "Saudi buyers search in Arabic, in English, and often in a mix of both. A page that ranks for one language can be invisible in the other, so we plan both from the start and connect each Arabic page with its English version."
+  ],
+  "stack": [
+    {
+      "name": "Technical foundation",
+      "purpose": "Let search engines crawl, understand, and index the site.",
+      "tools": [
+        "XML sitemap",
+        "Canonical and hreflang tags",
+        "Structured data",
+        "Core Web Vitals"
+      ]
+    },
+    {
+      "name": "Content and keywords",
+      "purpose": "Answer what buyers search for.",
+      "tools": [
+        "Keyword research",
+        "Service pages",
+        "Articles",
+        "Internal linking"
+      ]
+    },
+    {
+      "name": "Measurement",
+      "purpose": "Show what changed and what to do next.",
+      "tools": [
+        "Search Console",
+        "Analytics",
+        "Enquiry tracking"
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Audit report",
+      "description": "Problems found, their effect, and the order to fix them."
+    },
+    {
+      "title": "Keyword and page map",
+      "description": "Which page targets which search, in Arabic and English."
+    },
+    {
+      "title": "Implemented improvements",
+      "description": "Fixes and content applied to the website, not only recommended."
+    },
+    {
+      "title": "Monthly summary",
+      "description": "Queries, pages, enquiries, work done, and next steps in plain language."
+    }
+  ],
+  "industryFit": [
+    {
+      "title": "Retail and e-commerce",
+      "description": "Category and product visibility."
+    },
+    {
+      "title": "Healthcare and education",
+      "description": "Local searches and clear service information."
+    },
+    {
+      "title": "Construction and industrial",
+      "description": "Capability and city searches by buyers."
+    },
+    {
+      "title": "Professional services",
+      "description": "Trust-building pages and articles."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Service company with an invisible website",
+      "context": "The site is online but only appears when someone types the company name.",
+      "output": "A page for each service and city really covered, corrected titles, and a submitted sitemap.",
+      "benefit": "The business can be found by people who do not yet know its name."
+    },
+    {
+      "title": "Bilingual store with duplicate pages",
+      "context": "Filters create many near-identical pages and Arabic pages compete with English ones.",
+      "output": "Clean URLs, canonical and language tags, and rewritten category content.",
+      "benefit": "Search engines can choose the right page for each buyer."
+    }
+  ],
+  "outcomeBars": [
+    {
+      "label": "Pages search engines cannot use properly",
+      "before": 80,
+      "after": 30
+    },
+    {
+      "label": "Service searches with no matching page",
+      "before": 75,
+      "after": 35
+    },
+    {
+      "label": "Enquiries with unknown source",
+      "before": 70,
+      "after": 25
+    }
+  ],
+  "faqsExtra": [
+    {
+      "question": "Do you work on websites you did not build?",
+      "answer": "Yes. We need access to the website and Search Console, and we confirm what the platform allows before quoting."
+    },
+    {
+      "question": "Is SEO different for Arabic?",
+      "answer": "The method is the same, but the words, spelling variations, and search habits are different, so Arabic needs its own research and writing."
+    }
+  ]
+},
+  "ecommerce-development": {
+  "h1": "E-commerce website and app development in Saudi Arabia",
+  "seoTitle": "E-commerce Development Company in Saudi Arabia | Online Stores",
+  "seoDescription": "E-commerce development in Saudi Arabia: online stores and apps on Salla, Zid, Shopify, WooCommerce or custom, with mada payments, delivery, stock and ZATCA invoicing. Riyadh and Al Khobar.",
+  "keywords": [
+    "ecommerce development company in Saudi Arabia",
+    "online store design Riyadh",
+    "ecommerce website Saudi Arabia",
+    "Salla store setup",
+    "Zid store setup",
+    "Shopify developer Saudi Arabia",
+    "WooCommerce development",
+    "mada payment integration",
+    "ecommerce app development",
+    "multi vendor marketplace development"
+  ],
+  "introExtra": [
+    "For sellers in the Kingdom, local detail matters: Arabic product content, mada payments, delivery addresses, and e-invoicing where it applies. We plan these at the start instead of adding them after launch."
+  ],
+  "stack": [
+    {
+      "name": "Storefront",
+      "purpose": "What the buyer sees and uses.",
+      "tools": [
+        "Salla",
+        "Zid",
+        "Shopify",
+        "WooCommerce",
+        "Next.js"
+      ]
+    },
+    {
+      "name": "Payments and fulfilment",
+      "purpose": "Take money and deliver orders.",
+      "tools": [
+        "mada",
+        "Apple Pay",
+        "Instalment providers",
+        "Courier APIs"
+      ]
+    },
+    {
+      "name": "Operations",
+      "purpose": "Keep the business records correct.",
+      "tools": [
+        "ERP or POS integration",
+        "ZATCA e-invoicing",
+        "Analytics"
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Working store or app",
+      "description": "Catalogue, cart, checkout, and order management."
+    },
+    {
+      "title": "Connected services",
+      "description": "The agreed payment, delivery, invoicing, and stock links."
+    },
+    {
+      "title": "Search and analytics setup",
+      "description": "Product and category metadata, sitemap, and order tracking."
+    },
+    {
+      "title": "Training and handover",
+      "description": "How to add products, manage orders, and run offers."
+    }
+  ],
+  "industryFit": [
+    {
+      "title": "Retail and fashion",
+      "description": "Catalogues, variants, offers, and apps."
+    },
+    {
+      "title": "Food and beverage",
+      "description": "Delivery areas and repeat orders."
+    },
+    {
+      "title": "Wholesale and distribution",
+      "description": "Account prices and bulk orders."
+    },
+    {
+      "title": "Automotive and spare parts",
+      "description": "Search by part, model, and availability."
+    }
+  ],
+  "examples": [
+    {
+      "title": "Shop that sells through chat messages",
+      "context": "Orders arrive by message and stock is checked by hand.",
+      "output": "An online store with products, payment, delivery options, and an order screen.",
+      "benefit": "Staff spend less time confirming details one by one."
+    },
+    {
+      "title": "Store that oversells",
+      "context": "The website and the warehouse keep separate stock records.",
+      "output": "Stock synchronisation between store and ERP, with alerts.",
+      "benefit": "Fewer cancelled orders and clearer purchasing."
+    }
+  ],
+  "outcomeBars": [
+    {
+      "label": "Orders handled by hand",
+      "before": 85,
+      "after": 30
+    },
+    {
+      "label": "Checkout steps that lose buyers",
+      "before": 70,
+      "after": 35
+    },
+    {
+      "label": "Stock mismatches",
+      "before": 65,
+      "after": 25
+    }
+  ],
+  "faqsExtra": [
+    {
+      "question": "Can you improve our existing store?",
+      "answer": "Yes. We review speed, checkout, product content, search visibility, and integrations, then propose fixes in order of value."
+    },
+    {
+      "question": "How much does an online store cost?",
+      "answer": "It depends on the platform, number of products, design, and integrations. We give a written quotation after understanding your needs. Platform and payment fees are separate."
+    }
+  ]
+},
   "web-development": {
     h1: "Web development company in Saudi Arabia",
     seoTitle: "Web Development Company in Saudi Arabia",

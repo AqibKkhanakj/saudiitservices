@@ -12,6 +12,7 @@ import { createArMetadata } from "@/lib/seo-ar";
 import { ArActions, ArCards, ArCta } from "@/components/ar/ArBlocks";
 import { HealthCard, WorkLink } from "@/components/work/WorkCard";
 import { workServiceSlugs } from "@/data/work";
+import { zatca } from "@/data/zatca";
 import { FaqList } from "@/components/sections/FaqList";
 import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -99,6 +100,15 @@ export default async function Page({ params }: Props) {
         </div>
       )}
       {workServiceSlugs.includes(s.slug) && <WorkLink lang="ar" />}
+      {["erp-solutions", "api-development-integration"].includes(s.slug) && (
+        <section className="pb-16">
+          <Container>
+            <Link href="/ar/zatca-e-invoicing/" className="font-semibold text-navy underline">
+              {zatca.ar.linkLabel}
+            </Link>
+          </Container>
+        </section>
+      )}
       {guides.length > 0 && (
         <section className="pb-16">
           <Container>

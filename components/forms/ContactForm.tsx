@@ -27,6 +27,7 @@ export function ContactForm({
       await sendEnquiry(formData);
       form.reset();
       setStatus("sent");
+      window.location.assign(assetPath("/thank-you/"));
     } catch {
       setStatus("failed");
     }
@@ -40,7 +41,7 @@ export function ContactForm({
         <Field label="Full name" name="name" required />
         <Field label="Company" name="company" />
         <Field label="Work email" name="email" type="email" required />
-        <Field label="Phone" name="phone" type="tel" />
+        <Field label="Phone" name="phone" type="tel" required />
       </div>
       <label className="block text-sm font-medium text-navy">
         Service of interest

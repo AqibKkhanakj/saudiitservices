@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { services } from "@/data/services";
+import { sendEnquiry } from "@/lib/enquiry";
 import { siteConfig } from "@/lib/site";
 import { assetPath } from "@/lib/asset";
 
@@ -21,17 +22,9 @@ export function ContactForm({
     const form = event.currentTarget;
     const formData = new FormData(form);
     formData.append("subject", `Website ${intent} request`);
-    formData.append("access_key", siteConfig.web3formsKey);
     setStatus("sending");
     try {
-      const response = await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: { Accept: "application/json" },
-        body: formData,
-        signal: AbortSignal.timeout(20000),
-      });
-      const result = (await response.json()) as { success?: boolean };
-      if (!response.ok || !result.success) throw new Error("not sent");
+      await sendEnquiry(formData);
       form.reset();
       setStatus("sent");
     } catch {

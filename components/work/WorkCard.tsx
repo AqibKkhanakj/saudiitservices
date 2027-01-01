@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { WorkPreview } from "@/components/work/WorkGraphics";
+import { HealthPreview } from "@/components/work/HealthPreview";
+import { health, healthPath } from "@/data/work-health";
 import { work, workPath } from "@/data/work";
 import type { Locale } from "@/lib/i18n";
 
@@ -26,6 +28,26 @@ export function WorkCard({ lang }: { lang: Locale }) {
   );
 }
 
+export function HealthCard({ lang }: { lang: Locale }) {
+  const copy = health[lang];
+  return (
+    <article className="grid overflow-hidden rounded-3xl border border-line bg-white shadow-sm lg:grid-cols-[1.1fr_0.9fr]">
+      <div className="flex items-center bg-navy-soft p-6 sm:p-10">
+        <HealthPreview lang={lang} />
+      </div>
+      <div className="flex flex-col items-start justify-center gap-4 p-7 sm:p-10">
+        <h3 className="font-display text-3xl leading-tight text-navy">{copy.cardTitle}</h3>
+        <p className="leading-7 text-muted">{copy.workCard}</p>
+        <p className="text-sm font-semibold text-navy">{copy.cardTags}</p>
+        <Link href={lang === "ar" ? `/ar${healthPath}` : healthPath} className="mt-2 rounded-full bg-navy px-6 py-3 text-sm font-semibold text-white hover:bg-navy-mid">
+          {copy.cardLink}
+          <span className="sr-only">: {copy.cardTitle}</span>
+        </Link>
+      </div>
+    </article>
+  );
+}
+
 export function WorkSection({ lang }: { lang: Locale }) {
   const copy = work[lang];
   return (
@@ -35,6 +57,9 @@ export function WorkSection({ lang }: { lang: Locale }) {
         <p className="mt-4 max-w-3xl leading-7 text-muted">{copy.workIntro}</p>
         <div className="mt-10">
           <WorkCard lang={lang} />
+          <div className="mt-8">
+            <HealthCard lang={lang} />
+          </div>
         </div>
       </div>
     </section>

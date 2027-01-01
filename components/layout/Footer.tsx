@@ -61,6 +61,16 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/it-services-riyadh/" className="text-sand/75 hover:text-white">
+                IT company in Riyadh
+              </Link>
+            </li>
+            <li>
+              <Link href="/it-services-al-khobar/" className="text-sand/75 hover:text-white">
+                IT company in Al Khobar
+              </Link>
+            </li>
+            <li>
               <Link href="/zatca-e-invoicing/" className="text-sand/75 hover:text-white">
                 ZATCA e-invoicing
               </Link>

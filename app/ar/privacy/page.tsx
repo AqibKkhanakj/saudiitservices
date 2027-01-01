@@ -23,6 +23,7 @@ export default function Page() {
           <h2 className="pt-4 font-display text-2xl text-navy">الخدمات التي نعتمد عليها</h2>
           <ul className="list-disc space-y-2 ps-5">
             <li>خدمة Web3Forms توصل النموذج إلى بريدنا.</li>
+            <li>تعرض صفحة التواصل خرائط Google. وعند تحميل الخريطة تستلم Google بيانات تقنية مثل عنوان IP، وقد تضع ملفات تعريف الارتباط الخاصة بها.</li>
             <li>شركة Cloudflare تستضيف الموقع وتزودنا بإحصاءات الزيارات. ولم نجد أي ملفات ارتباط يضعها هذا الموقع.</li>
             <li>لا يُستخدم واتساب إلا إذا ضغطت أحد أزرار واتساب.</li>
           </ul>

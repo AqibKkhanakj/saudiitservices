@@ -20,6 +20,7 @@ import { StackDiagram } from "@/components/sections/StackDiagram";
 import { OutcomeChart } from "@/components/sections/OutcomeChart";
 import { HealthCard, WorkLink } from "@/components/work/WorkCard";
 import { workServiceSlugs } from "@/data/work";
+import { zatca } from "@/data/zatca";
 import { FaqList } from "@/components/sections/FaqList";
 
 export const dynamicParams = false;
@@ -218,6 +219,15 @@ export default async function ServiceDetailPage({
         </div>
       )}
       {workServiceSlugs.includes(service.slug) && <WorkLink lang="en" />}
+      {["erp-solutions", "api-development-integration"].includes(service.slug) && (
+        <section className="pb-16">
+          <Container>
+            <Link href="/zatca-e-invoicing/" className="font-semibold text-navy underline">
+              {zatca.en.linkLabel}
+            </Link>
+          </Container>
+        </section>
+      )}
 
       {guides.length > 0 && (
         <section className="pb-16">

@@ -18,7 +18,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { ServiceIcon } from "@/components/icons/ServiceIcon";
 import { StackDiagram } from "@/components/sections/StackDiagram";
 import { OutcomeChart } from "@/components/sections/OutcomeChart";
-import { WorkLink } from "@/components/work/WorkCard";
+import { HealthCard, WorkLink } from "@/components/work/WorkCard";
 import { workServiceSlugs } from "@/data/work";
 import { FaqList } from "@/components/sections/FaqList";
 
@@ -212,6 +212,11 @@ export default async function ServiceDetailPage({
         </Container>
       </section>
 
+      {service.slug === "web-development" && (
+        <div className="mx-auto w-full max-w-6xl px-5 pb-16 sm:px-8">
+          <HealthCard lang="en" />
+        </div>
+      )}
       {workServiceSlugs.includes(service.slug) && <WorkLink lang="en" />}
 
       {guides.length > 0 && (

@@ -3,6 +3,7 @@ import { articlesEn } from "@/data/articles";
 import { industries } from "@/data/industries";
 import { services } from "@/data/services";
 import { workPath } from "@/data/work";
+import { healthPath } from "@/data/work-health";
 import { absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -19,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/industries/",
     "/work/",
     workPath,
+    healthPath,
     "/blog/",
     ...articlesEn.map((article) => `/blog/${article.slug}/`),
     "/contact/",

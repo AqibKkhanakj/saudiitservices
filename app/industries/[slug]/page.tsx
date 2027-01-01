@@ -1,4 +1,4 @@
-import { WorkLink } from "@/components/work/WorkCard";
+import { HealthCard, WorkLink } from "@/components/work/WorkCard";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getIndustry, industries } from "@/data/industries";
@@ -174,6 +174,11 @@ export default async function IndustryDetailPage({
           <FaqList faqs={faqs} />
         </Container>
       </section>
+      {industry.slug === "healthcare" && (
+        <div className="mx-auto w-full max-w-6xl px-5 pb-16 sm:px-8">
+          <HealthCard lang="en" />
+        </div>
+      )}
       {["retail", "ecommerce"].includes(industry.slug) && <WorkLink lang="en" />}
       <GuideLinks lang="en" title="Helpful guides" services={industry.relatedServices} />
       <CtaBand title={`Discuss ${industry.title.toLowerCase()} systems for your organisation`} />

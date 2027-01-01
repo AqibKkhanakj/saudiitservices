@@ -9,8 +9,11 @@ export const siteConfig = {
   locale: "en_SA",
   language: "en",
   email: "info@earthscapesitsolutions.com",
-  // Public Web3Forms form id (safe in client code). Form enquiries go to the inbox set in that Web3Forms account.
-  web3formsKey: "83c681c8-21b0-4168-8d00-445681c8bc89",
+  // Public Web3Forms form ids (safe in client code). Every enquiry is sent to each one.
+  web3formsKeys: [
+    "83c681c8-21b0-4168-8d00-445681c8bc89", // info@earthscapesurvey.com
+    "178c3e55-2230-4f6d-8952-7fbbab1d189d", // info@earthscapesitsolutions.com
+  ],
   phones: [
     { display: "+966 56 853 2603", tel: "+966568532603" },
     { display: "+966 55 679 8661", tel: "+966556798661" },

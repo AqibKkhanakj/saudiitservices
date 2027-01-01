@@ -14,11 +14,11 @@ for (const file of pages("out/ar")) {
   if (fixed === html) throw new Error(`lang not set: ${file}`);
   writeFileSync(file, fixed);
   const url = html.match(/<link rel="canonical" href="([^"]+)"/)[1];
-  urls.push(url);
+  if (!html.includes('content="noindex')) urls.push(url);
   const enFile = file.replace(join("out", "ar"), "out");
   if (!existsSync(enFile)) throw new Error(`no English page: ${enFile}`);
   const en = readFileSync(enFile, "utf8");
-  if (!/<link rel="alternate" hreflang="ar"/i.test(en))
+  if (!/<link rel="alternate" hreflang="ar"/i.test(en) && !en.includes('content="noindex'))
     writeFileSync(enFile, en.replace("</head>", `<link rel="alternate" hrefLang="ar" href="${url}"/></head>`));
 }
 const map = readFileSync("out/sitemap.xml", "utf8");

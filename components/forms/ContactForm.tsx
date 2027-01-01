@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { services } from "@/data/services";
 import { sendEnquiry } from "@/lib/enquiry";
+import { track } from "@/lib/analytics";
 import { siteConfig } from "@/lib/site";
 import { assetPath } from "@/lib/asset";
 
@@ -27,6 +28,7 @@ export function ContactForm({
       await sendEnquiry(formData);
       form.reset();
       setStatus("sent");
+      track("generate_lead");
       window.location.assign(assetPath("/thank-you/"));
     } catch {
       setStatus("failed");

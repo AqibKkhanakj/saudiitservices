@@ -9,7 +9,7 @@ import { absoluteUrl } from "@/lib/site";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2027-01-01");
+  const lastModified = new Date("2027-01-02");
 
   const articleDates = new Map(articlesEn.map((article) => [`/blog/${article.slug}/`, new Date(article.published)]));
 
@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     workPath,
     healthPath,
     "/blog/",
+    "/zatca-e-invoicing/",
     ...articlesEn.map((article) => `/blog/${article.slug}/`),
     "/contact/",
     "/quote/",

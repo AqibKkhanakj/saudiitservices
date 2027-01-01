@@ -65,8 +65,10 @@ export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": ["Organization", "ProfessionalService"],
+    "@id": `${siteConfig.url}/#organization`,
     name: siteConfig.name,
     legalName: siteConfig.legalName,
+    foundingDate: "2024",
     url: siteConfig.url,
     sameAs: ["https://www.linkedin.com/company/earthscape-it-solutions/"],
     email: siteConfig.email,

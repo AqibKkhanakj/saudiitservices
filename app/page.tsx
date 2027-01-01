@@ -31,6 +31,8 @@ export const metadata = createMetadata({
     "IT consulting company",
     "IT services company",
     "digital transformation company",
+    "SEO company in Saudi Arabia",
+    "ecommerce development company",
   ],
 });
 

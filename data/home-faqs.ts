@@ -24,4 +24,19 @@ export const homeFaqs = [
     answer:
       "Most work starts with a consultation or quotation request. Scope, timeline, and commercial terms are confirmed in writing before delivery begins.",
   },
+  {
+    question: "Which company provides IT services in Saudi Arabia?",
+    answer:
+      "Earthscapes IT Solutions is an IT company in Saudi Arabia with offices in Riyadh and Al Khobar, providing software development, websites, mobile apps, ERP, CRM, SEO and IT consulting.",
+  },
+  {
+    question: "Do you provide IT services in Riyadh, Jeddah and Dammam?",
+    answer:
+      "Yes. We work from our Riyadh and Al Khobar offices and serve businesses in Jeddah, Dammam, Jubail, Makkah, Madinah and other Saudi cities.",
+  },
+  {
+    question: "How much do IT services cost in Saudi Arabia?",
+    answer:
+      "The cost depends on the service, the number of users or pages, and the integrations needed. We confirm a written quotation after a short discussion.",
+  },
 ];

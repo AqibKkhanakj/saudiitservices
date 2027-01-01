@@ -1,3 +1,4 @@
+import { localSearch } from "@/data/local-search";
 import { serviceDepth } from "@/data/service-depth";
 
 export type ServiceIconName =
@@ -2145,6 +2146,7 @@ const serviceRecords: BaseService[] = [
 
 export const services: Service[] = serviceRecords.map((service) => {
   const depth = serviceDepth[service.slug];
+  const local = localSearch[service.slug].en;
   if (!depth) {
     throw new Error(`Missing SEO depth content for service: ${service.slug}`);
   }
@@ -2152,16 +2154,16 @@ export const services: Service[] = serviceRecords.map((service) => {
   return {
     ...service,
     h1: depth.h1,
-    seoTitle: depth.seoTitle,
-    seoDescription: depth.seoDescription,
-    keywords: depth.keywords,
+    seoTitle: local.title,
+    seoDescription: local.description,
+    keywords: [...new Set([...depth.keywords, ...local.keywords])],
     intro: [...service.intro, ...depth.introExtra],
     stack: depth.stack,
     deliverables: depth.deliverables,
     industryFit: depth.industryFit,
     examples: depth.examples,
     outcomeBars: depth.outcomeBars,
-    faqs: [...service.faqs, ...depth.faqsExtra],
+    faqs: [...service.faqs, ...depth.faqsExtra, local.faq],
     technologies: Array.from(
       new Set([
         ...service.technologies,

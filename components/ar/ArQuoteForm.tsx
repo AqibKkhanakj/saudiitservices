@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { arServices } from "@/data/ar";
+import { sendEnquiry } from "@/lib/enquiry";
 import { siteConfig } from "@/lib/site";
 import { assetPath } from "@/lib/asset";
 
@@ -18,17 +19,9 @@ export function ArQuoteForm() {
     const form = event.currentTarget;
     const data = new FormData(form);
     data.append("subject", "Website quotation request (Arabic)");
-    data.append("access_key", siteConfig.web3formsKey);
     setStatus("sending");
     try {
-      const response = await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: { Accept: "application/json" },
-        body: data,
-        signal: AbortSignal.timeout(20000),
-      });
-      const result = (await response.json()) as { success?: boolean };
-      if (!response.ok || !result.success) throw new Error("not sent");
+      await sendEnquiry(data);
       form.reset();
       setStatus("sent");
     } catch {

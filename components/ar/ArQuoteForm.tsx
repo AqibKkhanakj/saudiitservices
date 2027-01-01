@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { ChevronDown } from "lucide-react";
 import { arServices } from "@/data/ar";
 import { sendEnquiry } from "@/lib/enquiry";
+import { track } from "@/lib/analytics";
 import { siteConfig } from "@/lib/site";
 import { assetPath } from "@/lib/asset";
 
@@ -24,6 +25,7 @@ export function ArQuoteForm() {
       await sendEnquiry(data);
       form.reset();
       setStatus("sent");
+      track("generate_lead");
       window.location.assign(assetPath("/ar/thank-you/"));
     } catch {
       setStatus("failed");

@@ -23,6 +23,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     healthPath,
     "/blog/",
     "/zatca-e-invoicing/",
+    "/it-services-riyadh/",
+    "/it-services-al-khobar/",
     ...articlesEn.map((article) => `/blog/${article.slug}/`),
     "/contact/",
     "/quote/",

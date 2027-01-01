@@ -9,7 +9,7 @@ import { getService } from "@/data/services";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { createArMetadata } from "@/lib/seo-ar";
 import { ArActions, ArCards, ArCta } from "@/components/ar/ArBlocks";
-import { WorkLink } from "@/components/work/WorkCard";
+import { HealthCard, WorkLink } from "@/components/work/WorkCard";
 import { workServiceSlugs } from "@/data/work";
 import { FaqList } from "@/components/sections/FaqList";
 import { PageHero } from "@/components/sections/PageHero";
@@ -90,6 +90,11 @@ export default async function Page({ params }: Props) {
           <FaqList faqs={faqs} />
         </Container>
       </section>
+      {s.slug === "web-development" && (
+        <div className="mx-auto w-full max-w-6xl px-5 pb-16 sm:px-8">
+          <HealthCard lang="ar" />
+        </div>
+      )}
       {workServiceSlugs.includes(s.slug) && <WorkLink lang="ar" />}
       {guides.length > 0 && (
         <section className="pb-16">

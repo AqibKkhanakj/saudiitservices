@@ -2,7 +2,7 @@ export const homeFaqs = [
   {
     question: "What IT services does Earthscapes IT Solutions provide?",
     answer:
-      "We provide web development, mobile app development, custom software, business process automation, CRM, ERP support, business intelligence, data platforms, IT business analysis, IT project management, product management, API integration, and digital transformation consulting.",
+      "We provide web development, mobile app development, custom software, business process automation, CRM, ERP support, business intelligence, data platforms, IT business analysis, IT project management, product management, API integration, SEO, e-commerce development, and digital transformation consulting.",
   },
   {
     question: "Do you work only with local companies?",

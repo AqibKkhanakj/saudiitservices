@@ -16,6 +16,8 @@ export const metadata = createMetadata({
     "IT services",
     "software services company",
     "IT solutions",
+    "SEO services",
+    "ecommerce development",
   ],
 });
 
@@ -40,14 +42,14 @@ export default function ServicesPage() {
       <PageHero photo="custom-software-development"
         eyebrow="Services"
         title="Software development and IT consulting"
-        description="We deliver software development and IT consulting locally, across the region, and worldwide: web and mobile apps, custom software, ERP, CRM, automation, data analytics, and digital transformation."
+        description="We deliver software development and IT consulting locally, across the region, and worldwide: web and mobile apps, custom software, ERP, CRM, automation, data analytics, SEO, e-commerce, and digital transformation."
         breadcrumbs={[
           { name: "Home", href: "/" },
           { name: "Services" },
         ]}
       />
       <section className="py-16">
-        <Container className="grid gap-5 md:grid-cols-2">
+        <Container className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {services.map((service) => (
             <PhotoCard key={service.slug} slug={service.slug} href={`/services/${service.slug}/`}>
               <h2 className="font-display text-2xl text-white">{service.title}</h2>

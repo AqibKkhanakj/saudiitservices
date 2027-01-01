@@ -1,10 +1,11 @@
 import { siteConfig } from "@/lib/site";
 
 /** Google map of each office, loaded only when scrolled into view. */
-export function OfficeMap({ titles, lang = "en" }: { titles: string[]; lang?: "en" | "ar" }) {
+export function OfficeMap({ titles, lang = "en", city }: { titles: string[]; lang?: "en" | "ar"; city?: string }) {
+  const offices = siteConfig.offices.filter((office) => !city || office.city === city);
   return (
     <div className="grid gap-6 md:grid-cols-2">
-      {siteConfig.offices.map((office, index) => (
+      {offices.map((office, index) => (
         <figure key={office.city}>
           <iframe
             title={titles[index]}

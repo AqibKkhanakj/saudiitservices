@@ -3,7 +3,7 @@ import { arServices } from "@/data/ar";
 
 export function ArServiceGrid() {
   return (
-    <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+    <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
       {arServices.map((s) => (
         <PhotoCard key={s.slug} slug={s.slug} href={`/ar/services/${s.slug}/`}>
           <h3 className="text-xl font-semibold text-white">{s.title}</h3>

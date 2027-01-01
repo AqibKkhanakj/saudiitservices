@@ -29,6 +29,7 @@ export default function ArabicLayout({ children }: { children: ReactNode }) {
           </p>
           <p className="mt-4 flex flex-wrap gap-x-6">
             <a className="hover:text-white" href={assetPath("/ar/quote/")}>طلب عرض سعر</a>
+            <a className="hover:text-white" href={assetPath("/ar/zatca-e-invoicing/")}>ربط الفاتورة الإلكترونية</a>
             <a className="hover:text-white" href={assetPath("/ar/privacy/")}>سياسة الخصوصية</a>
             <a className="hover:text-white" href={assetPath("/ar/terms/")}>شروط الاستخدام</a>
           </p>

@@ -69,6 +69,11 @@ export function Footer() {
                 Industries
               </Link>
             </li>
+            <li>
+              <Link href="/zatca-e-invoicing/" className="text-sand/75 hover:text-white">
+                ZATCA e-invoicing
+              </Link>
+            </li>
             {footerNav.legal.map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="text-sand/75 hover:text-white">

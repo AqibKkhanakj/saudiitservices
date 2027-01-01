@@ -17,9 +17,10 @@ import { siteConfig } from "@/lib/site";
 import { Container } from "@/components/ui/Container";
 
 export const metadata = createArMetadata(
-  "شركة تقنية معلومات وتطوير برمجيات في السعودية",
+  "شركة تقنية معلومات في الرياض | خدمات تقنية وبرمجيات في السعودية",
   "شركة برمجيات تخدم الرياض وجدة والدمام والخبر وجميع مدن السعودية: تصميم مواقع، تصميم تطبيقات، استشارات تقنية، وأنظمة ERP وCRM. تواصل معنا.",
   "/",
+  ["شركة تقنية معلومات", "خدمات تقنية المعلومات في السعودية", "شركة برمجيات في الرياض", "شركة تقنية في جدة", "شركة برمجة في الدمام"],
 );
 
 export default function Page() {
@@ -46,7 +47,7 @@ export default function Page() {
       <section className="py-14">
         <Container>
           <h2 className="text-3xl text-navy">المدن التي نخدمها</h2>
-          <p className="mt-4 leading-8 text-muted">من مكتبينا في الرياض والخبر نخدم الشركات في المدن الرئيسية في السعودية.</p>
+          <p className="mt-4 leading-8 text-muted">شركة تقنية معلومات لها مكاتب في الرياض والخبر، تخدم جدة والدمام وجميع المدن الرئيسية بتصميم المواقع وتطبيقات الجوال وأنظمة ERP وCRM والسيو والاستشارات التقنية.</p>
           <ul className="mt-6 flex flex-wrap gap-2">
             {siteConfig.cities.map((city) => (
               <li key={city.en} className="rounded-full border border-line bg-white px-4 py-2 text-navy">{city.ar}</li>

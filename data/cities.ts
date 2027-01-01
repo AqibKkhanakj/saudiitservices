@@ -23,7 +23,7 @@ export const cities = {
       "eyebrow": "Head office",
       "h1": "IT company in Riyadh",
       "lead": "Our head office is in Al Malaz, Riyadh. We build and connect the websites, apps and business systems that companies in the capital run on.",
-      "whyTitle": "What Riyadh businesses usually ask us for",
+      "whyTitle": "What we build for Riyadh businesses",
       "why": [
         [
           "Head offices and multi-branch firms",
@@ -56,6 +56,18 @@ export const cities = {
         {
           "question": "How much does a project cost?",
           "answer": "It depends on the scope. Send your requirement and we reply with a written quotation."
+        },
+        {
+          "question": "Do you build Arabic websites and apps?",
+          "answer": "Yes. We build in Arabic, English or both, with right-to-left layouts for Arabic."
+        },
+        {
+          "question": "How long does a project take?",
+          "answer": "It depends on the scope. The timeline is written in the quotation before work starts."
+        },
+        {
+          "question": "Do you support ZATCA e-invoicing?",
+          "answer": "Yes. We set up and connect invoicing systems to ZATCA's Fatoora platform."
         }
       ]
     },
@@ -75,7 +87,7 @@ export const cities = {
       "eyebrow": "المقر الرئيسي",
       "h1": "شركة تقنية معلومات في الرياض",
       "lead": "مقرنا الرئيسي في حي الملز بالرياض. نبني ونربط المواقع والتطبيقات وأنظمة الأعمال التي تعتمد عليها الشركات في العاصمة.",
-      "whyTitle": "ما تطلبه منشآت الرياض عادةً",
+      "whyTitle": "ما نبنيه لمنشآت الرياض",
       "why": [
         [
           "الإدارات الرئيسية والشركات متعددة الفروع",
@@ -108,9 +120,29 @@ export const cities = {
         {
           "question": "كم تكلفة المشروع؟",
           "answer": "تعتمد على نطاق العمل. أرسل احتياجك ونرد عليك بعرض سعر مكتوب."
+        },
+        {
+          "question": "هل تبنون مواقع وتطبيقات بالعربية؟",
+          "answer": "نعم. نبني بالعربية أو الإنجليزية أو باللغتين، مع تصميم من اليمين إلى اليسار للعربية."
+        },
+        {
+          "question": "كم يستغرق المشروع؟",
+          "answer": "يعتمد على نطاق العمل، ونحدد المدة كتابياً في عرض السعر قبل البدء."
+        },
+        {
+          "question": "هل تدعمون الفاتورة الإلكترونية (زاتكا)؟",
+          "answer": "نعم. نجهز أنظمة الفوترة ونربطها بمنصة فاتورة التابعة لهيئة الزكاة والضريبة والجمارك."
         }
       ]
-    }
+    },
+    "industries": [
+      "retail",
+      "healthcare",
+      "construction-real-estate",
+      "professional-services",
+      "education",
+      "hospitality"
+    ]
   },
   "al-khobar": {
     "office": "Al Khobar",
@@ -135,7 +167,7 @@ export const cities = {
       "eyebrow": "Eastern Province office",
       "h1": "IT company in Al Khobar and Dammam",
       "lead": "Our Eastern Province operations office is in Ath Thuqbah, Al Khobar. From here we work with companies in Khobar, Dammam, Dhahran and Jubail.",
-      "whyTitle": "What Eastern Province businesses usually ask us for",
+      "whyTitle": "What we build for Eastern Province businesses",
       "why": [
         [
           "Oil and gas service contractors",
@@ -168,6 +200,18 @@ export const cities = {
         {
           "question": "Can you connect our existing software?",
           "answer": "In most cases yes. Tell us which systems you use and we check what can be integrated."
+        },
+        {
+          "question": "Do you build Arabic websites and apps?",
+          "answer": "Yes. We build in Arabic, English or both, with right-to-left layouts for Arabic."
+        },
+        {
+          "question": "How long does a project take?",
+          "answer": "It depends on the scope. The timeline is written in the quotation before work starts."
+        },
+        {
+          "question": "Do you support ZATCA e-invoicing?",
+          "answer": "Yes. We set up and connect invoicing systems to ZATCA's Fatoora platform."
         }
       ]
     },
@@ -188,7 +232,7 @@ export const cities = {
       "eyebrow": "مكتب المنطقة الشرقية",
       "h1": "شركة تقنية معلومات في الخبر والدمام",
       "lead": "مكتب العمليات في المنطقة الشرقية يقع في حي الثقبة بالخبر، ومنه نعمل مع الشركات في الخبر والدمام والظهران والجبيل.",
-      "whyTitle": "ما تطلبه منشآت المنطقة الشرقية عادةً",
+      "whyTitle": "ما نبنيه لمنشآت المنطقة الشرقية",
       "why": [
         [
           "مقاولو خدمات النفط والغاز",
@@ -221,9 +265,29 @@ export const cities = {
         {
           "question": "هل يمكنكم ربط برامجنا الحالية؟",
           "answer": "في أغلب الحالات نعم. أخبرنا بالأنظمة المستخدمة لديكم لنتحقق مما يمكن ربطه."
+        },
+        {
+          "question": "هل تبنون مواقع وتطبيقات بالعربية؟",
+          "answer": "نعم. نبني بالعربية أو الإنجليزية أو باللغتين، مع تصميم من اليمين إلى اليسار للعربية."
+        },
+        {
+          "question": "كم يستغرق المشروع؟",
+          "answer": "يعتمد على نطاق العمل، ونحدد المدة كتابياً في عرض السعر قبل البدء."
+        },
+        {
+          "question": "هل تدعمون الفاتورة الإلكترونية (زاتكا)؟",
+          "answer": "نعم. نجهز أنظمة الفوترة ونربطها بمنصة فاتورة التابعة لهيئة الزكاة والضريبة والجمارك."
         }
       ]
-    }
+    },
+    "industries": [
+      "energy",
+      "manufacturing",
+      "logistics",
+      "construction-real-estate",
+      "retail",
+      "healthcare"
+    ]
   }
 } as const;
 
@@ -231,12 +295,90 @@ export const cityText = {
   "en": {
     "servicesTitle": "Our services",
     "zatca": "ZATCA e-invoicing integration",
-    "mapTitle": "Our office"
+    "mapTitle": "Our office",
+    "industriesTitle": "Industries we serve",
+    "stepsTitle": "How a project works",
+    "reasonsTitle": "Why work with us",
+    "steps": [
+      [
+        "Discovery",
+        "We learn your users, process, limits and the result you need."
+      ],
+      [
+        "Scope",
+        "We agree scope, timeline and commercial terms in writing."
+      ],
+      [
+        "Build",
+        "We deliver in stages you can review and test."
+      ],
+      [
+        "Support",
+        "We support the launch and plan the next priorities."
+      ]
+    ],
+    "reasons": [
+      [
+        "Offices in Riyadh and Al Khobar",
+        "You can reach us by phone, WhatsApp or a meeting."
+      ],
+      [
+        "Arabic and English",
+        "Websites and systems can be built in both languages."
+      ],
+      [
+        "Written quotation",
+        "Scope and price are confirmed before work starts."
+      ],
+      [
+        "One team for connected systems",
+        "Website, app, ERP and integrations planned together."
+      ]
+    ]
   },
   "ar": {
     "servicesTitle": "خدماتنا",
     "zatca": "ربط الفاتورة الإلكترونية (زاتكا)",
-    "mapTitle": "مكتبنا"
+    "mapTitle": "مكتبنا",
+    "industriesTitle": "القطاعات التي نخدمها",
+    "stepsTitle": "كيف يسير المشروع",
+    "reasonsTitle": "لماذا تعمل معنا",
+    "steps": [
+      [
+        "الاستكشاف",
+        "نفهم المستخدمين والإجراءات والقيود والنتيجة المطلوبة."
+      ],
+      [
+        "التحديد",
+        "نتفق كتابياً على النطاق والجدول الزمني والشروط التجارية."
+      ],
+      [
+        "التنفيذ",
+        "نبني على مراحل قابلة للمراجعة والاختبار."
+      ],
+      [
+        "الدعم",
+        "ندعم الإطلاق ثم نرتب الأولويات التالية."
+      ]
+    ],
+    "reasons": [
+      [
+        "مكتبان في الرياض والخبر",
+        "يمكنك التواصل معنا بالهاتف أو واتساب أو باجتماع."
+      ],
+      [
+        "العربية والإنجليزية",
+        "يمكن بناء المواقع والأنظمة باللغتين."
+      ],
+      [
+        "عرض سعر مكتوب",
+        "نؤكد النطاق والسعر قبل بدء العمل."
+      ],
+      [
+        "فريق واحد للأنظمة المترابطة",
+        "نخطط الموقع والتطبيق ونظام ERP والربط معاً."
+      ]
+    ]
   }
 } as const;
 
@@ -244,41 +386,57 @@ export const cityServices = [
   {
     "slug": "web-development",
     "en": "Web development",
-    "ar": "تطوير المواقع الإلكترونية"
+    "ar": "تطوير المواقع الإلكترونية",
+    "enText": "Company websites, online stores and portals in Arabic and English.",
+    "arText": "مواقع الشركات والمتاجر الإلكترونية والبوابات بالعربية والإنجليزية."
   },
   {
     "slug": "mobile-app-development",
     "en": "Mobile app development",
-    "ar": "تطوير تطبيقات الجوال"
+    "ar": "تطوير تطبيقات الجوال",
+    "enText": "Apps for customers and field staff on Android and iOS.",
+    "arText": "تطبيقات للعملاء والموظفين الميدانيين على أندرويد وiOS."
   },
   {
     "slug": "custom-software-development",
     "en": "Custom software",
-    "ar": "البرمجيات المخصصة"
+    "ar": "البرمجيات المخصصة",
+    "enText": "Systems built around your approvals and rules when ready software does not fit.",
+    "arText": "أنظمة مبنية على اعتماداتكم وقواعد عملكم عندما لا يناسبكم البرنامج الجاهز."
   },
   {
     "slug": "erp-solutions",
     "en": "ERP solutions",
-    "ar": "أنظمة تخطيط الموارد ERP"
+    "ar": "أنظمة تخطيط الموارد ERP",
+    "enText": "Accounts, purchasing, stock and HR in one system, including Odoo.",
+    "arText": "الحسابات والمشتريات والمخزون والموارد البشرية في نظام واحد، ومنها أودو."
   },
   {
     "slug": "crm-development",
     "en": "CRM systems",
-    "ar": "أنظمة إدارة العملاء CRM"
+    "ar": "أنظمة إدارة العملاء CRM",
+    "enText": "Leads, quotations and follow-up in one place.",
+    "arText": "العملاء المحتملون وعروض الأسعار والمتابعة في مكان واحد."
   },
   {
     "slug": "business-process-automation",
     "en": "Business process automation",
-    "ar": "أتمتة إجراءات العمل"
+    "ar": "أتمتة إجراءات العمل",
+    "enText": "Replace paper and spreadsheet steps with tracked approvals.",
+    "arText": "استبدال الخطوات الورقية وجداول إكسل باعتمادات قابلة للتتبع."
   },
   {
     "slug": "business-intelligence",
     "en": "Business intelligence",
-    "ar": "ذكاء الأعمال والتقارير"
+    "ar": "ذكاء الأعمال والتقارير",
+    "enText": "Dashboards and reports from the data you already have.",
+    "arText": "لوحات متابعة وتقارير من البيانات المتوفرة لديكم."
   },
   {
     "slug": "api-development-integration",
     "en": "API integration",
-    "ar": "تكامل الأنظمة وواجهات API"
+    "ar": "تكامل الأنظمة وواجهات API",
+    "enText": "Connect your ERP, store, payment and other systems.",
+    "arText": "ربط نظام ERP والمتجر والدفع وبقية الأنظمة."
   }
 ] as const;

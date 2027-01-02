@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ServiceIconName } from "@/data/services";
+import { FillerCards } from "@/components/ui/FillerCards";
 import { assetPath } from "@/lib/asset";
 
 type Item = { slug: string; title: string; summary: string; icon: ServiceIconName };
@@ -43,6 +44,7 @@ export function ServiceMosaic({ items, base, more }: { items: Item[]; base: stri
           </div>
         </Link>
       ))}
+      <FillerCards count={ordered.length} ar={base.startsWith("/ar")} />
     </div>
   );
 }

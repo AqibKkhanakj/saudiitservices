@@ -17,6 +17,7 @@ export function HomeHero({
           <img
             src={assetPath("/home/bi.webp")}
             alt={imageAlt}
+            fetchPriority="high"
             width={800}
             height={500}
             className="h-72 w-full rounded-[28px] border border-white/15 object-cover shadow-2xl sm:h-[420px] lg:h-[min(372px,max(252px,calc(100svh-198px)))]"

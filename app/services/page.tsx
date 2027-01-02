@@ -1,3 +1,4 @@
+import { AlsoSearched } from "@/components/ui/AlsoSearched";
 import { FillerCards } from "@/components/ui/FillerCards";
 import { PhotoCard } from "@/components/ui/PhotoCard";
 import { ArrowRight } from "lucide-react";
@@ -64,6 +65,7 @@ export default function ServicesPage() {
           <FillerCards count={services.length} />
         </Container>
       </section>
+      <AlsoSearched path="/services/" lang="en" />
       <CtaBand />
     </>
   );

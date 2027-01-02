@@ -39,4 +39,9 @@ export const homeFaqs = [
     answer:
       "The cost depends on the service, the number of users or pages, and the integrations needed. We confirm a written quotation after a short discussion.",
   },
+  {
+    question: "Do you offer IT solutions and digital solutions in Saudi Arabia?",
+    answer:
+      "Yes. Our IT solutions, digital solutions and software solutions cover websites, mobile apps, online stores, ERP, CRM, automation, AI, data dashboards, SEO and IT consulting for businesses in Riyadh, Jeddah, Dammam, Al Khobar and across the Kingdom.",
+  },
 ];

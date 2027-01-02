@@ -1,12 +1,12 @@
 /** Other names people use when searching for each page. Only work the company actually lists. */
 export const synonyms: Record<string, { en: string[]; ar: string[] }> = {
   "/": {
-    en: ["digital solutions", "digital services", "IT solutions company", "software house", "software company", "IT firm"],
-    ar: ["حلول رقمية", "خدمات رقمية", "شركة حلول تقنية", "شركة برمجة", "شركة برمجيات", "شركة تقنية"],
+    en: ["IT services", "IT solutions", "digital solutions", "digital services", "software solutions", "technology solutions", "IT solutions company", "software house", "software company", "IT firm"],
+    ar: ["خدمات تقنية المعلومات", "حلول تقنية المعلومات", "حلول رقمية", "خدمات رقمية", "حلول برمجية", "حلول تقنية", "شركة حلول تقنية", "شركة برمجة", "شركة برمجيات", "شركة تقنية"],
   },
   "/services/": {
-    en: ["IT solutions", "digital solutions", "digital services", "software services", "technology services"],
-    ar: ["حلول تقنية المعلومات", "الحلول الرقمية", "الخدمات الرقمية", "خدمات البرمجة", "الخدمات التقنية"],
+    en: ["IT services", "IT solutions", "digital solutions", "digital services", "software solutions", "software services", "technology services", "business solutions"],
+    ar: ["خدمات تقنية المعلومات", "حلول تقنية المعلومات", "الحلول الرقمية", "الخدمات الرقمية", "الحلول البرمجية", "خدمات البرمجة", "الخدمات التقنية", "حلول الأعمال"],
   },
   "/services/web-development/": {
     en: ["website design", "web design company", "website development", "corporate website", "company website", "web application development"],

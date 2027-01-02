@@ -63,5 +63,7 @@ export function pageKeywords(path: string, lang: "en" | "ar", own: string[] = []
     lang === "en"
       ? [`${t} Saudi Arabia`, `${t} Riyadh`, `${t} Jeddah`, `${t} Dammam`, `${t} Al Khobar`, `${t} KSA`]
       : [`${t} السعودية`, `${t} الرياض`, `${t} جدة`, `${t} الدمام`, `${t} الخبر`];
-  return [...new Set([...own, ...other, t, ...extra])];
+  const places = lang === "en" ? ["Saudi Arabia", "Riyadh", "Jeddah", "Dammam", "Al Khobar", "KSA"] : ["السعودية", "الرياض", "جدة", "الدمام", "الخبر"];
+  const combos = other.flatMap((word) => places.map((place) => `${word} ${place}`));
+  return [...new Set([...own, ...other, t, ...extra, ...combos])];
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageKeywords } from "@/data/keywords";
 import { absoluteUrl, siteConfig } from "@/lib/site";
 
 type PageSeo = {
@@ -24,7 +25,7 @@ export function createMetadata({
   return {
     title: pageTitle(title),
     description,
-    keywords,
+    keywords: pageKeywords(path, "en", keywords),
     alternates: {
       canonical: url,
       languages: {

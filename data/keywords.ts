@@ -25,6 +25,7 @@ const topics: Record<string, [string, string]> = {
   "/services/digital-transformation-consulting/": ["digital transformation consulting", "استشارات التحول الرقمي"],
   "/services/seo-services/": ["SEO services", "خدمات تحسين محركات البحث"],
   "/services/ecommerce-development/": ["ecommerce development", "تطوير المتاجر الإلكترونية"],
+  "/services/ai-solutions/": ["AI solutions", "حلول الذكاء الاصطناعي"],
   "/industries/retail/": ["retail software", "برنامج محلات التجزئة"],
   "/industries/logistics/": ["logistics software", "برنامج النقل والخدمات اللوجستية"],
   "/industries/healthcare/": ["healthcare software", "برنامج العيادات"],

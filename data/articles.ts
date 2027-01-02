@@ -203,7 +203,7 @@ export const articlesEn: Article[] = [
       { question: "Do we need new software first?", answer: "Not always. The agent does need clean data it can reach, such as a current price list. If that lives in paper or in one person's head, fix that first." },
     ],
     service: { label: "See our business process automation service", slug: "business-process-automation" },
-    alsoFor: ["custom-software-development", "api-development-integration", "crm-development", "digital-transformation-consulting"],
+    alsoFor: ["ai-solutions", "custom-software-development", "api-development-integration", "crm-development", "digital-transformation-consulting"],
     sources: [{ label: "Sabq: SDAIA AI First policy, December 2026", href: links.aiFirst }, { label: "Clifford Chance: draft Responsible AI Policy, November 2026", href: links.raiDraft }, { label: "Gartner: agentic AI prediction, June 2025", href: links.gartnerAgents }, { label: "respond.io: WhatsApp AI policy 2026", href: links.waAi }, { label: "SDAIA: Personal Data Protection Law", href: links.pdplLaw }],
   },
   {
@@ -808,7 +808,7 @@ export const articlesAr: Article[] = [
       { question: "هل نحتاج إلى برنامج جديد أولًا؟", answer: "ليس دائمًا، لكن الوكيل يحتاج إلى بيانات مرتبة يصل إليها، مثل قائمة أسعار محدثة. إن كانت على الورق أو في ذهن موظف واحد فابدأ بإصلاح ذلك." },
     ],
     service: { label: "اطلع على خدمة أتمتة إجراءات الأعمال", slug: "business-process-automation" },
-    alsoFor: ["custom-software-development", "api-development-integration", "crm-development", "digital-transformation-consulting"],
+    alsoFor: ["ai-solutions", "custom-software-development", "api-development-integration", "crm-development", "digital-transformation-consulting"],
     sources: [{ label: "سبق: سياسة الذكاء الاصطناعي أولاً، ديسمبر 2026", href: links.aiFirst }, { label: "Clifford Chance: مسودة سياسة الذكاء الاصطناعي المسؤول، نوفمبر 2026", href: links.raiDraft }, { label: "Gartner: توقعات مشاريع الوكلاء، يونيو 2025", href: links.gartnerAgents }, { label: "respond.io: سياسة واتساب للذكاء الاصطناعي 2026", href: links.waAi }, { label: "سدايا: نظام حماية البيانات الشخصية", href: links.pdplLaw }],
   },
   {

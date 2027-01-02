@@ -14,6 +14,18 @@ const local = (title: string, description: string, keywords: string, question: s
 });
 
 export const localSearch: Record<string, { en: Local; ar: Local }> = {
+  "ai-solutions": {
+    en: local("AI Company in Riyadh | AI Solutions in Saudi Arabia",
+      "AI solutions in Riyadh and Al Khobar, serving Jeddah and Dammam: Arabic chatbots, AI automation, document processing and forecasting.",
+      "AI company in Riyadh|AI solutions Saudi Arabia|artificial intelligence company|AI chatbot Saudi Arabia|WhatsApp chatbot Riyadh|AI automation Jeddah|AI consultant Dammam|AI services price",
+      "Can you build an AI chatbot for a business in Riyadh?",
+      "Yes. We start with your real customer questions, set it up in Arabic and English, and decide when it hands over to your staff."),
+    ar: local("شركة ذكاء اصطناعي في الرياض | حلول الذكاء الاصطناعي",
+      "حلول الذكاء الاصطناعي في الرياض والخبر وجدة والدمام: شات بوت بالعربية، استخراج البيانات من المستندات، التنبؤ بالطلب، والبحث الذكي.",
+      "شركة ذكاء اصطناعي|حلول الذكاء الاصطناعي|شركة ذكاء اصطناعي في الرياض|شات بوت عربي|برمجة شات بوت|روبوت محادثة للشركات|أتمتة بالذكاء الاصطناعي|خدمات الذكاء الاصطناعي في السعودية",
+      "هل تبنون شات بوت بالذكاء الاصطناعي لنشاط في الرياض؟",
+      "نعم، نبدأ من أسئلة عملائكم الفعلية ونجهزه بالعربية والإنجليزية ونحدد متى يحول المحادثة إلى موظف."),
+  },
   "web-development": {
     en: local("Web Design & Development Company in Riyadh, Saudi Arabia",
       "Website design and web development company in Riyadh and Al Khobar, also serving Jeddah and Dammam. Arabic and English company websites. Request a quote.",

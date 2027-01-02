@@ -1,6 +1,132 @@
 import type { ServiceDepth } from "@/data/services";
 
 export const serviceDepth: Record<string, ServiceDepth> = {
+  "ai-solutions": {
+  "h1": "AI solutions for businesses in Saudi Arabia",
+  "seoTitle": "AI Company in Saudi Arabia | AI Solutions in Riyadh",
+  "seoDescription": "AI solutions in Saudi Arabia: Arabic chatbots, document data extraction, forecasting and company search.",
+  "keywords": [
+    "AI solutions in Saudi Arabia",
+    "AI company in Riyadh",
+    "artificial intelligence services Saudi Arabia",
+    "Arabic chatbot",
+    "AI chatbot for business",
+    "AI agents for business",
+    "document processing AI",
+    "AI automation Saudi Arabia",
+    "AI development company Jeddah",
+    "AI Dammam"
+  ],
+  "introExtra": [
+    "Company and customer data needs care. Before any build we agree what the AI may read, where the data is processed, and who can see the results, with Saudi personal data protection rules (PDPL) in mind."
+  ],
+  "stack": [
+    {
+      "name": "Your data",
+      "purpose": "Approved documents and records the solution may use.",
+      "tools": [
+        "Documents",
+        "ERP and CRM data",
+        "FAQs"
+      ]
+    },
+    {
+      "name": "AI layer",
+      "purpose": "Understands text and produces answers or fields.",
+      "tools": [
+        "Large language model APIs",
+        "OCR",
+        "Forecasting models"
+      ]
+    },
+    {
+      "name": "Control",
+      "purpose": "Keeps use safe and measurable.",
+      "tools": [
+        "User permissions",
+        "Human review",
+        "Activity logs"
+      ]
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "Use case and test plan",
+      "description": "The task, sample data, and the accuracy you expect."
+    },
+    {
+      "title": "Working solution",
+      "description": "The assistant or feature connected to your systems."
+    },
+    {
+      "title": "Rules and review screen",
+      "description": "What is automatic and what waits for approval."
+    },
+    {
+      "title": "Training and handover",
+      "description": "How to use it, update its content, and check results."
+    }
+  ],
+  "industryFit": [
+    {
+      "title": "Retail and e-commerce",
+      "description": "Product questions, order status, and demand estimates."
+    },
+    {
+      "title": "Healthcare and education",
+      "description": "Appointment and admission questions from approved content."
+    },
+    {
+      "title": "Logistics",
+      "description": "Data capture from delivery and shipping documents."
+    },
+    {
+      "title": "Professional services",
+      "description": "Search across proposals, contracts, and policies."
+    }
+  ],
+  "examples": [
+    {
+      "title": "A team answering the same messages all day",
+      "context": "Customers ask about prices, hours, and order status.",
+      "output": "An assistant for routine questions with handover to staff.",
+      "benefit": "Staff spend time on the cases that need them."
+    },
+    {
+      "title": "Invoices typed by hand",
+      "context": "Supplier invoices arrive as PDF files and photos.",
+      "output": "Fields extracted and shown for checking before posting.",
+      "benefit": "Less retyping and easier follow-up."
+    }
+  ],
+  "outcomeBars": [
+    {
+      "label": "Routine questions handled by staff",
+      "before": 85,
+      "after": 35
+    },
+    {
+      "label": "Manual data entry",
+      "before": 80,
+      "after": 30
+    },
+    {
+      "label": "Time spent searching for documents",
+      "before": 70,
+      "after": 30
+    }
+  ],
+  "faqsExtra": [
+    {
+      "question": "How should we start with AI?",
+      "answer": "Start with one repeated task that has clear examples. A small pilot shows the value and the limits before a larger budget."
+    },
+    {
+      "question": "Is our data used to train public models?",
+      "answer": "That depends on the provider and the plan. We check the terms with you before connecting any company data."
+    }
+  ]
+},
   "seo-services": {
   "h1": "SEO services in Saudi Arabia",
   "seoTitle": "SEO Company in Saudi Arabia | SEO Services in Riyadh",

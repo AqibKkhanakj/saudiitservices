@@ -2142,6 +2142,121 @@ const serviceRecords: BaseService[] = [
     "seo-services"
   ]
 },
+  {
+  "slug": "ai-solutions",
+  "title": "AI Solutions",
+  "shortTitle": "AI Solutions",
+  "icon": "workflow",
+  "summary": "Practical AI for business: Arabic and English chatbots, document data extraction, forecasting, and search across company files.",
+  "seoTitle": "AI Solutions",
+  "seoDescription": "AI solutions for businesses.",
+  "keywords": [
+    "AI solutions"
+  ],
+  "intro": [
+    "Artificial intelligence is useful when it removes a real piece of work: answering the same customer questions, typing figures from invoices, or searching through hundreds of files for one answer.",
+    "Earthscapes IT Solutions helps businesses in Saudi Arabia choose one such task, test AI on it with real examples, and connect it to the systems already in use, with a person checking what matters."
+  ],
+  "capabilities": [
+    {
+      "title": "Chatbots and assistants",
+      "description": "Answer common questions in Arabic and English on your website or messaging channels, and hand over to a person when needed."
+    },
+    {
+      "title": "Document data extraction",
+      "description": "Read invoices, forms, and orders, then send the fields to your ERP or database for review."
+    },
+    {
+      "title": "Forecasting",
+      "description": "Use past sales, stock, or demand data to estimate what is likely to be needed next."
+    },
+    {
+      "title": "Search across company files",
+      "description": "Ask a question in plain language and get an answer that points to the source document."
+    }
+  ],
+  "solutions": [
+    {
+      "title": "AI inside an existing system",
+      "description": "Add one AI feature to your ERP, CRM, website, or app through an API."
+    },
+    {
+      "title": "A focused assistant",
+      "description": "A tool for one team, such as customer service, sales, or HR, limited to approved content."
+    },
+    {
+      "title": "A short pilot",
+      "description": "Test one use case on a small scale, measure the result, then decide whether to continue."
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Faster replies",
+      "description": "Customers get answers to routine questions at any hour."
+    },
+    {
+      "title": "Less typing",
+      "description": "Staff review extracted data instead of entering it by hand."
+    },
+    {
+      "title": "Better planning",
+      "description": "Estimates give purchasing and operations an earlier warning."
+    }
+  ],
+  "technologies": [
+    "Large language model APIs",
+    "Python",
+    "OCR",
+    "REST APIs"
+  ],
+  "process": [
+    {
+      "title": "Choose the task",
+      "description": "Pick a repeated task and agree how success will be measured."
+    },
+    {
+      "title": "Test with your data",
+      "description": "Try the approach on real examples and record where it gets things wrong."
+    },
+    {
+      "title": "Build and connect",
+      "description": "Add permissions, human review, logging, and links to your systems."
+    },
+    {
+      "title": "Launch and monitor",
+      "description": "Train the team, watch accuracy and cost, and adjust."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Customer service",
+      "description": "Replies to frequent questions about orders, hours, and services."
+    },
+    {
+      "title": "Accounts",
+      "description": "Invoice details captured and prepared for checking before posting."
+    },
+    {
+      "title": "Operations",
+      "description": "Stock and demand estimates to support purchasing."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does the chatbot work in Arabic?",
+      "answer": "Yes, it can be set up for Arabic and English. We test it with your own questions first, because dialects and product names affect accuracy."
+    },
+    {
+      "question": "Can AI make mistakes?",
+      "answer": "Yes. That is why we keep a person in the loop for payments, legal matters, and anything a customer relies on."
+    }
+  ],
+  "related": [
+    "business-process-automation",
+    "data-platform-development",
+    "api-development-integration"
+  ]
+},
 ];
 
 export const services: Service[] = serviceRecords.map((service) => {

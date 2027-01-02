@@ -25,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/zatca-e-invoicing/",
     "/it-services-riyadh/",
     "/it-services-al-khobar/",
+    "/it-services-jeddah/",
     ...articlesEn.map((article) => `/blog/${article.slug}/`),
     "/contact/",
     "/quote/",

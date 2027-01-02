@@ -95,7 +95,7 @@ export default function HomePage() {
             <ul className="mt-6 grid gap-4 sm:grid-cols-2">
               {outcomes.map((item) => (
                 <li key={item} className="flex gap-3 leading-7 text-navy">
-                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-gold-deep" />
+                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#7d6027]" />
                   {item}
                 </li>
               ))}

@@ -1,3 +1,4 @@
+import { AlsoSearched } from "@/components/ui/AlsoSearched";
 import { createArMetadata } from "@/lib/seo-ar";
 import { ArCta } from "@/components/ar/ArBlocks";
 import { ArServiceGrid } from "@/components/ar/ArServiceGrid";
@@ -15,6 +16,7 @@ export default function Page() {
     <>
       <PageHero photo="custom-software-development" title="خدمات تقنية المعلومات للشركات" description="اختر الخدمة لمعرفة ما تشمله وكيف يبدأ العمل." breadcrumbs={[{ name: "الرئيسية", href: "/ar/" }, { name: "الخدمات" }]} />
       <section className="pb-16"><Container><h2 className="sr-only">قائمة الخدمات</h2><ArServiceGrid /></Container></section>
+      <AlsoSearched path="/services/" lang="ar" />
       <ArCta />
     </>
   );

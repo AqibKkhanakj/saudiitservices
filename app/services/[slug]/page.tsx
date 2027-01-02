@@ -1,3 +1,4 @@
+import { AlsoSearched } from "@/components/ui/AlsoSearched";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articlesEn } from "@/data/articles";
@@ -280,6 +281,7 @@ export default async function ServiceDetailPage({
           </div>
         </Container>
       </section>
+      <AlsoSearched path={`/services/${service.slug}/`} lang="en" />
       <CtaBand title={`Discuss ${service.shortTitle} for your organisation`} />
     </>
   );

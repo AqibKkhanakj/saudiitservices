@@ -1,3 +1,4 @@
+import { FillerCards } from "@/components/ui/FillerCards";
 import { PhotoCard } from "@/components/ui/PhotoCard";
 import { ArrowRight } from "lucide-react";
 import { services } from "@/data/services";
@@ -60,6 +61,7 @@ export default function ServicesPage() {
               </span>
             </PhotoCard>
           ))}
+          <FillerCards count={services.length} />
         </Container>
       </section>
       <CtaBand />

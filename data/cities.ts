@@ -288,6 +288,171 @@ export const cities = {
       "retail",
       "healthcare"
     ]
+  },
+  "jeddah": {
+    "office": null,
+    "path": "/it-services-jeddah/",
+    "en": {
+      "title": "Software Developers in Jeddah | IT Company",
+      "description": "Software developers serving Jeddah: custom software, websites, mobile apps, ERP, Odoo, CRM and ZATCA integration, in Arabic and English.",
+      "keywords": [
+        "software developers Jeddah",
+        "bespoke software developers Jeddah",
+        "software company in Jeddah",
+        "software development company Jeddah",
+        "custom software Jeddah",
+        "IT company in Jeddah",
+        "IT services Jeddah",
+        "IT solutions Jeddah",
+        "web development Jeddah",
+        "website design company Jeddah",
+        "web designer Jeddah",
+        "mobile app development Jeddah",
+        "app developers Jeddah",
+        "ERP company Jeddah",
+        "ERP software Jeddah",
+        "Odoo Jeddah",
+        "CRM software Jeddah",
+        "online store development Jeddah",
+        "SEO company Jeddah",
+        "Power BI consultant Jeddah",
+        "ZATCA integration Jeddah",
+        "IT consulting Jeddah"
+      ],
+      "name": "Jeddah",
+      "eyebrow": "Serving Jeddah",
+      "h1": "Software developers in Jeddah",
+      "lead": "We build custom software, websites, mobile apps and business systems for companies in Jeddah. Our offices are in Riyadh and Al Khobar, and we work with Jeddah clients remotely.",
+      "whyTitle": "What we build for Jeddah businesses",
+      "why": [
+        [
+          "Importers, traders and logistics firms",
+          "Order, shipment, warehouse and delivery tracking connected to accounts."
+        ],
+        [
+          "Hotels, restaurants and tourism",
+          "Booking, ordering and customer systems, with websites in Arabic and English."
+        ],
+        [
+          "Retail and online stores",
+          "Websites, online stores and stock systems, with invoices that meet ZATCA requirements."
+        ],
+        [
+          "Clinics, schools and service firms",
+          "Bespoke software for appointments, records, approvals and reports."
+        ]
+      ],
+      "areasTitle": "Areas we serve",
+      "areas": "Al Hamra, Al Rawdah, Al Salamah, Al Zahra, Al Andalus, Al Balad and the Jeddah industrial city, as well as Makkah, Taif, Yanbu and Rabigh.",
+      "faqs": [
+        {
+          "question": "Do you have an office in Jeddah?",
+          "answer": "No. Our offices are in Riyadh and Al Khobar. We work with Jeddah companies by online meeting, phone and WhatsApp."
+        },
+        {
+          "question": "Do you build bespoke software for Jeddah companies?",
+          "answer": "Yes. We build custom software around your own process, approvals and reports."
+        },
+        {
+          "question": "Do you develop websites and mobile apps?",
+          "answer": "Yes. We build websites, online stores, and Android and iOS apps."
+        },
+        {
+          "question": "How much does software development cost?",
+          "answer": "It depends on the scope. Send your requirement and we reply with a written quotation."
+        },
+        {
+          "question": "Do you build in Arabic?",
+          "answer": "Yes. We build in Arabic, English or both, with right-to-left layouts for Arabic."
+        },
+        {
+          "question": "Do you support ZATCA e-invoicing?",
+          "answer": "Yes. We set up and connect invoicing systems to ZATCA's Fatoora platform."
+        }
+      ]
+    },
+    "ar": {
+      "title": "شركة برمجة في جدة | تطوير مواقع وتطبيقات",
+      "description": "شركة برمجة تخدم جدة: برمجيات مخصصة ومواقع وتطبيقات جوال وERP وأودو وCRM وربط الفاتورة الإلكترونية، بالعربية والإنجليزية.",
+      "keywords": [
+        "شركة برمجة في جدة",
+        "شركة برمجيات في جدة",
+        "مبرمجين في جدة",
+        "برمجة خاصة جدة",
+        "شركة تقنية معلومات في جدة",
+        "خدمات تقنية المعلومات جدة",
+        "تصميم مواقع جدة",
+        "شركة تصميم مواقع في جدة",
+        "تصميم تطبيقات جدة",
+        "شركة تطبيقات جوال في جدة",
+        "برنامج ERP جدة",
+        "أودو جدة",
+        "برنامج CRM جدة",
+        "تصميم متجر إلكتروني جدة",
+        "شركة سيو في جدة",
+        "ربط الفاتورة الإلكترونية جدة",
+        "استشارات تقنية جدة"
+      ],
+      "name": "جدة",
+      "eyebrow": "نخدم جدة",
+      "h1": "شركة برمجة في جدة",
+      "lead": "نبني البرمجيات المخصصة والمواقع وتطبيقات الجوال وأنظمة الأعمال للشركات في جدة. مكاتبنا في الرياض والخبر، ونعمل مع عملاء جدة عن بُعد.",
+      "whyTitle": "ما نبنيه لمنشآت جدة",
+      "why": [
+        [
+          "المستوردون والتجار وشركات الخدمات اللوجستية",
+          "تتبع الطلبات والشحنات والمستودعات والتوصيل مع ربطها بالحسابات."
+        ],
+        [
+          "الفنادق والمطاعم والسياحة",
+          "أنظمة الحجز والطلبات وخدمة العملاء مع مواقع بالعربية والإنجليزية."
+        ],
+        [
+          "التجزئة والمتاجر الإلكترونية",
+          "مواقع ومتاجر إلكترونية وأنظمة مخزون مع فواتير متوافقة مع متطلبات زاتكا."
+        ],
+        [
+          "العيادات والمدارس وشركات الخدمات",
+          "برمجيات خاصة للمواعيد والسجلات والاعتمادات والتقارير."
+        ]
+      ],
+      "areasTitle": "المناطق التي نخدمها",
+      "areas": "الحمراء والروضة والسلامة والزهراء والأندلس والبلد والمدينة الصناعية بجدة، وكذلك مكة المكرمة والطائف وينبع ورابغ.",
+      "faqs": [
+        {
+          "question": "هل لديكم مكتب في جدة؟",
+          "answer": "لا. مكاتبنا في الرياض والخبر، ونعمل مع شركات جدة عبر الاجتماعات الإلكترونية والهاتف وواتساب."
+        },
+        {
+          "question": "هل تطورون برمجيات خاصة لشركات جدة؟",
+          "answer": "نعم. نبني برمجيات مخصصة حسب إجراءاتكم واعتماداتكم وتقاريركم."
+        },
+        {
+          "question": "هل تصممون المواقع وتطبيقات الجوال؟",
+          "answer": "نعم. نبني المواقع والمتاجر الإلكترونية وتطبيقات أندرويد وiOS."
+        },
+        {
+          "question": "كم تكلفة تطوير البرنامج؟",
+          "answer": "تعتمد على نطاق العمل. أرسل احتياجك ونرد عليك بعرض سعر مكتوب."
+        },
+        {
+          "question": "هل تبنون بالعربية؟",
+          "answer": "نعم. نبني بالعربية أو الإنجليزية أو باللغتين، مع تصميم من اليمين إلى اليسار."
+        },
+        {
+          "question": "هل تدعمون الفاتورة الإلكترونية (زاتكا)؟",
+          "answer": "نعم. نجهز أنظمة الفوترة ونربطها بمنصة فاتورة."
+        }
+      ]
+    },
+    "industries": [
+      "logistics",
+      "hospitality",
+      "retail",
+      "food-beverage",
+      "healthcare",
+      "education"
+    ]
   }
 } as const;
 

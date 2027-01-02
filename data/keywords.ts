@@ -1,3 +1,5 @@
+import { synonyms } from "@/data/synonyms";
+
 /** Topic of each page, used to complete its search keywords in English and Arabic. */
 const topics: Record<string, [string, string]> = {
   "/": ["IT company", "شركة تقنية معلومات"],
@@ -51,11 +53,15 @@ const topics: Record<string, [string, string]> = {
 
 export function pageKeywords(path: string, lang: "en" | "ar", own: string[] = []) {
   const topic = topics[path];
-  if (!topic || own.length >= 8) return own.length ? own : undefined;
+  const other = synonyms[path]?.[lang] ?? [];
+  if (!topic || own.length >= 8) {
+    const all = [...new Set([...own, ...other])];
+    return all.length ? all : undefined;
+  }
   const t = topic[lang === "en" ? 0 : 1];
   const extra =
     lang === "en"
       ? [`${t} Saudi Arabia`, `${t} Riyadh`, `${t} Jeddah`, `${t} Dammam`, `${t} Al Khobar`, `${t} KSA`]
       : [`${t} السعودية`, `${t} الرياض`, `${t} جدة`, `${t} الدمام`, `${t} الخبر`];
-  return [...new Set([...own, t, ...extra])];
+  return [...new Set([...own, ...other, t, ...extra])];
 }

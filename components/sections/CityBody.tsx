@@ -74,8 +74,12 @@ export function CityBody({ city, lang }: { city: keyof typeof cities; lang: "en"
         <Container>
           <h2 className="font-display text-3xl text-navy">{t.areasTitle}</h2>
           <p className="mt-5 max-w-3xl leading-8 text-muted">{t.areas}</p>
-          <h2 className="mt-12 mb-6 font-display text-3xl text-navy">{s.mapTitle}</h2>
-          <OfficeMap titles={[t.h1, t.h1]} lang={lang} city={cities[city].office} />
+          {cities[city].office ? (
+            <>
+              <h2 className="mt-12 mb-6 font-display text-3xl text-navy">{s.mapTitle}</h2>
+              <OfficeMap titles={[t.h1, t.h1]} lang={lang} city={cities[city].office} />
+            </>
+          ) : null}
           <div className="mt-12">
             <FaqList faqs={[...t.faqs]} />
           </div>

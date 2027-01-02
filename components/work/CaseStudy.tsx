@@ -182,7 +182,7 @@ export function CaseStudy({ lang }: { lang: Locale }) {
           <ol className="mt-10 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
             {copy.processSteps.map(([name, text], index) => (
               <li key={name}>
-                <p aria-hidden="true" className="font-display text-3xl font-semibold text-gold-deep">{index + 1}</p>
+                <p aria-hidden="true" className="font-display text-3xl font-semibold text-[#7d6027]">{index + 1}</p>
                 <h3 className="mt-1 text-xl font-semibold text-navy">{name}</h3>
                 <p className="mt-2 leading-7 text-muted">{text}</p>
               </li>

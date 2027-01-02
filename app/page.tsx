@@ -1,3 +1,4 @@
+import { AlsoSearched } from "@/components/ui/AlsoSearched";
 import { TechStack } from "@/components/home/TechStack";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
@@ -197,6 +198,7 @@ export default function HomePage() {
 
       <GuideLinks lang="en" title="Guides for Saudi businesses" />
       <TechStack lang="en" />
+      <AlsoSearched path="/" lang="en" />
       <CtaBand />
     </div>
   );

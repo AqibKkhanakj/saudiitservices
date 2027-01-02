@@ -21,17 +21,18 @@ export default function ArabicLayout({ children }: { children: ReactNode }) {
           </p>
           <p className="mt-4">
             تابعنا على{" "}
-            <a className="text-gold hover:text-white" href="https://www.linkedin.com/company/earthscape-it-solutions/" target="_blank" rel="noopener">لينكد إن</a>
+            <a className="text-gold underline underline-offset-2 hover:text-white" href="https://www.linkedin.com/company/earthscape-it-solutions/" target="_blank" rel="noopener">لينكد إن</a>
           </p>
           <p className="mt-2">
             شركتنا للمساحة:{" "}
-            <a className="text-gold hover:text-white" href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener">إيرث سكيب للمسح الراداري والجيوفيزيائي ومساحة الأراضي</a>
+            <a className="text-gold underline underline-offset-2 hover:text-white" href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener">إيرث سكيب للمسح الراداري والجيوفيزيائي ومساحة الأراضي</a>
           </p>
           <p className="mt-4 flex flex-wrap gap-x-6">
             <a className="hover:text-white" href={assetPath("/ar/quote/")}>طلب عرض سعر</a>
             <a className="hover:text-white" href={assetPath("/ar/zatca-e-invoicing/")}>ربط الفاتورة الإلكترونية</a>
             <a className="hover:text-white" href={assetPath("/ar/it-services-riyadh/")}>شركة تقنية معلومات في الرياض</a>
             <a className="hover:text-white" href={assetPath("/ar/it-services-al-khobar/")}>شركة تقنية معلومات في الخبر</a>
+            <a className="hover:text-white" href={assetPath("/ar/it-services-jeddah/")}>شركة برمجة في جدة</a>
             <a className="hover:text-white" href={assetPath("/ar/privacy/")}>سياسة الخصوصية</a>
             <a className="hover:text-white" href={assetPath("/ar/terms/")}>شروط الاستخدام</a>
           </p>

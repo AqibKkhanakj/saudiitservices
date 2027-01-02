@@ -37,7 +37,7 @@ export function Footer() {
               </li>
             ))}
             <li>
-              <Link href="/services/" className="text-gold hover:text-white">
+              <Link href="/services/" className="text-gold underline underline-offset-2 hover:text-white">
                 All services
               </Link>
             </li>
@@ -68,6 +68,11 @@ export function Footer() {
             <li>
               <Link href="/it-services-al-khobar/" className="text-sand/75 hover:text-white">
                 IT company in Al Khobar
+              </Link>
+            </li>
+            <li>
+              <Link href="/it-services-jeddah/" className="text-sand/75 hover:text-white">
+                Software developers in Jeddah
               </Link>
             </li>
             <li>
@@ -111,13 +116,13 @@ export function Footer() {
         </ul>
         <p className="mt-6 text-sand/75">
           Follow us on{" "}
-          <a href="https://www.linkedin.com/company/earthscape-it-solutions/" target="_blank" rel="noopener" className="text-gold hover:text-white">
+          <a href="https://www.linkedin.com/company/earthscape-it-solutions/" target="_blank" rel="noopener" className="text-gold underline underline-offset-2 hover:text-white">
             LinkedIn
           </a>
         </p>
         <p className="mt-2 text-sand/75">
           Our survey company:{" "}
-          <a href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener" className="text-gold hover:text-white">
+          <a href="https://www.earthscapesurvey.com/" target="_blank" rel="noopener" className="text-gold underline underline-offset-2 hover:text-white">
             Earthscape Surveys – GPR, geophysical and land surveying
           </a>
         </p>

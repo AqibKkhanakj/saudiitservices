@@ -1,4 +1,5 @@
 import { PhotoCard } from "@/components/ui/PhotoCard";
+import { FillerCards } from "@/components/ui/FillerCards";
 import { arServices } from "@/data/ar";
 
 export function ArServiceGrid() {
@@ -10,6 +11,7 @@ export function ArServiceGrid() {
           <p className="mt-3 leading-7 text-white/85">{s.summary}</p>
         </PhotoCard>
       ))}
+      <FillerCards count={arServices.length} ar />
     </div>
   );
 }

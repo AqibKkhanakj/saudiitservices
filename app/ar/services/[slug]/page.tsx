@@ -1,3 +1,4 @@
+import { AlsoSearched } from "@/components/ui/AlsoSearched";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articlesAr } from "@/data/articles";
@@ -139,6 +140,7 @@ export default async function Page({ params }: Props) {
           </Container>
         </section>
       ))}
+      <AlsoSearched path={`/services/${s.slug}/`} lang="ar" />
       <ArCta />
     </>
   );

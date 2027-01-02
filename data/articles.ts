@@ -64,9 +64,74 @@ const links = {
   biBuild: "https://okundata.com/blog/business-intelligence-cost",
   bateel: "https://bateeltech.sa/blog/ecommerce-store-cost-saudi/",
   msLicence: "https://learn.microsoft.com/en-us/power-bi/service-free-vs-pro",
+  msRegion: "https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/",
+  awsRegion: "https://www.businesswire.com/news/home/20240304438993/en",
+  awsDate: "https://www.cnbcarabia.com/156350/2026/31/08/%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86-%D9%88%D9%8A%D8%A8-%D8%B3%D9%8A%D8%B1%D9%81%D9%8A%D8%B3%D8%B2-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A3%D9%88%D9%84-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%B3%D8%AD%D8%A7%D8%A8%D9%8A%D8%A9-%D9%84%D9%87%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-",
+  regionsNow: "https://www.lanternsystems.com/blog/saudi-cloud-regions-regulated-workloads",
 };
 
 export const articlesEn: Article[] = [
+  {
+    slug: "cloud-region-saudi-arabia",
+    title: "Cloud regions in Saudi Arabia: should your business move its data home in 2027?",
+    shortTitle: "Saudi cloud regions 2027",
+    seoTitle: "Cloud Regions in Saudi Arabia: 2027 Business Guide",
+    description: "AWS and Microsoft cloud regions in Saudi Arabia explained: what changes for your business, data residency and PDPL, what to move first and a migration checklist.",
+    keywords: ["cloud regions in Saudi Arabia", "AWS Saudi Arabia region", "Azure Saudi Arabia East", "data residency Saudi Arabia", "cloud migration Saudi Arabia", "cloud computing Saudi Arabia", "PDPL data transfer", "cloud services Riyadh", "cloud hosting Saudi Arabia", "cloud consulting Jeddah"],
+    published: "2027-01-02",
+    intro: "For years, many Saudi companies kept their websites, apps and accounts on servers abroad because there were few choices at home. That has changed. This guide explains the new cloud regions in Saudi Arabia in plain words: what data residency gives you, what it does not, what to move first, and how to move without stopping work.",
+    sections: [
+      { heading: "The short answer", blocks: [
+        p("Move when you have a reason: a customer or regulator asks for data to stay in the Kingdom, your users notice slow systems, or you are replacing an old server anyway. Do not move only because it is news. A badly planned move can cost more and protect nothing."),
+      ] },
+      { heading: "Who runs cloud infrastructure in the Kingdom", blocks: [
+        table(["Provider", "What is published"],
+          ["Microsoft Azure", "Saudi Arabia East, in the Eastern Province with three availability zones, announced to be available in November 2026"],
+          ["Amazon Web Services", "First Saudi region with three availability zones, announced for December 2026"],
+          ["Google Cloud", "Region in Dammam"],
+          ["Oracle", "Regions in Jeddah and Riyadh"]),
+        p("A region being open does not mean every service is in it. Before you plan, check in the provider's own console that the exact services you use are available in the Saudi region today."),
+      ] },
+      { heading: "What data residency means", blocks: [
+        p("A cloud region is a group of data centres in one area. An availability zone is a separate site inside it, so a fault in one does not stop the others. Data residency means your data is stored in a chosen country."),
+        p("Residency is not the same as compliance. Your data can sit in Riyadh while a backup, an email tool, an analytics script or a support team abroad still receives a copy. List every place the data travels, not only where the database lives."),
+      ] },
+      { heading: "What the rules say", blocks: [
+        p("The Personal Data Protection Law (PDPL) sets conditions for moving personal data outside the Kingdom. In October 2026 SDAIA also published draft changes, including storing personal data inside the Kingdom by default. The comment period closed on 5 November 2026. When we checked, they were still a draft, so follow the current rules and watch for the final text."),
+        p("Government, banking, health and telecom work may carry extra rules from their own regulators. This article is general information, not legal advice."),
+      ] },
+      { heading: "What to move first", blocks: [
+        table(["System", "Priority", "Why"],
+          ["Customer database and app backend", "High", "Holds personal data and affects speed"],
+          ["Backups", "High", "Easy to move and often forgotten"],
+          ["Accounting or ERP server in the office", "Medium", "Worth it when the hardware is old"],
+          ["Company website", "Low", "Usually served well from a global network already"],
+          ["Ready software paid monthly", "Ask the supplier", "Only they can choose where it is hosted"]),
+      ] },
+      { heading: "Move in six steps", blocks: [
+        list("List every system, the data it holds and who owns it.", "Mark which data is personal or sensitive.", "Check that the services you need exist in the Saudi region.", "Move one small, low-risk system first and measure speed and cost.", "Run old and new side by side, then switch on a quiet day.", "Keep a tested way back until a full month has closed."),
+      ] },
+      { heading: "Costs that surprise people", blocks: [
+        list("Running two environments during the move.", "Data leaving the provider, charged by volume.", "Servers left switched on that nobody uses.", "Software licences that change price in the cloud.", "Time spent testing, which is often the largest cost."),
+        p("Set a monthly budget alert on the first day, and review the bill every week for the first two months."),
+      ] },
+      { heading: "Security stays your job", blocks: [
+        p("The provider protects the buildings and hardware. You still decide who can sign in and what is public. Switch on two-step sign-in, give each person only the access they need, encrypt backups, and test that you can restore one."),
+      ] },
+      { heading: "Questions to ask before you sign", blocks: [
+        list("In which country are the data and the backups stored?", "Who can access them, and from where?", "What does it cost each month at our real usage?", "How do we take our data out if we leave?", "Who answers when something fails at night?"),
+      ] },
+    ],
+    faqs: [
+      { question: "Do Saudi companies have to keep data inside the Kingdom?", answer: "It depends on the data and the sector. The PDPL sets conditions for transfers abroad, some regulators add their own rules, and proposed changes were still a draft when we checked." },
+      { question: "Is a Saudi region faster?", answer: "Usually for users in the Kingdom, because data travels a shorter distance. Measure it with your own system before and after." },
+      { question: "Is it cheaper?", answer: "Not automatically. Prices differ by region and service, so compare the same setup using the provider's price calculator." },
+      { question: "Can a small business benefit?", answer: "Yes, mainly for backups, customer data and replacing an old office server. Start with one system." },
+    ],
+    service: { label: "See our data platform development service", slug: "data-platform-development" },
+    alsoFor: ["custom-software-development", "api-development-integration", "digital-transformation-consulting", "erp-solutions"],
+    sources: [{ label: "Microsoft: Saudi Arabia East availability, August 2026", href: links.msRegion }, { label: "AWS: Saudi region announcement, March 2024", href: links.awsRegion }, { label: "CNBC Arabia: AWS region date (Arabic)", href: links.awsDate }, { label: "Lantern Systems: cloud regions in the Kingdom", href: links.regionsNow }, { label: "SDAIA: Personal Data Protection Law", href: links.pdplLaw }, { label: "Clyde & Co: draft PDPL amendments, October 2026", href: links.pdplDraft }],
+  },
   {
     slug: "ai-agents-business-saudi-arabia",
     title: "AI agents for business in Saudi Arabia: what to hand over first in 2027",
@@ -611,6 +676,67 @@ export const articlesEn: Article[] = [
 ];
 
 export const articlesAr: Article[] = [
+  {
+    slug: "cloud-region-saudi-arabia",
+    title: "المناطق السحابية في السعودية: هل تنقل شركتك بياناتها إلى داخل المملكة في 2027؟",
+    shortTitle: "السحابة في السعودية 2027",
+    seoTitle: "المناطق السحابية في السعودية: دليل الشركات 2027",
+    description: "دليل المناطق السحابية في السعودية من AWS ومايكروسوفت: ماذا يتغير لشركتك، وتوطين البيانات ونظام حماية البيانات، وما تنقله أولاً وخطوات الانتقال.",
+    keywords: ["المناطق السحابية في السعودية", "أمازون ويب سيرفيسز السعودية", "مايكروسوفت أزور السعودية", "توطين البيانات", "الانتقال إلى السحابة", "الحوسبة السحابية في السعودية", "نقل البيانات خارج المملكة", "خدمات سحابية الرياض", "استضافة سحابية سعودية", "استشارات السحابة جدة"],
+    published: "2027-01-02",
+    intro: "ظلت شركات سعودية كثيرة تستضيف مواقعها وتطبيقاتها وحساباتها على خوادم خارج المملكة لقلة الخيارات المحلية. وقد تغير ذلك. يشرح هذا الدليل المناطق السحابية في السعودية بلغة بسيطة: ماذا يمنحك توطين البيانات، وما الذي لا يمنحه، وما تنقله أولاً، وكيف تنتقل دون أن يتوقف العمل.",
+    sections: [
+      { heading: "الجواب المختصر", blocks: [
+        p("انتقل حين يوجد سبب: عميل أو جهة تنظيمية تطلب بقاء البيانات داخل المملكة، أو مستخدمون يشتكون من البطء، أو خادم قديم ستستبدله على أي حال. لا تنتقل لمجرد أن الخبر منتشر، فالانتقال غير المخطط قد يكلف أكثر ولا يحمي شيئاً."),
+      ] },
+      { heading: "من يقدم البنية السحابية في المملكة", blocks: [
+        table(["المزود", "المعلن"],
+          ["مايكروسوفت أزور", "منطقة Saudi Arabia East في المنطقة الشرقية بثلاث نطاقات توافر، وأُعلن توفرها في نوفمبر 2026"],
+          ["أمازون ويب سيرفيسز", "أول منطقة في السعودية بثلاث نطاقات توافر، وأُعلن موعدها في ديسمبر 2026"],
+          ["جوجل كلاود", "منطقة في الدمام"],
+          ["أوراكل", "منطقتان في جدة والرياض"]),
+        p("افتتاح المنطقة لا يعني توفر كل الخدمات فيها. قبل التخطيط، تأكد من لوحة التحكم لدى المزود أن الخدمات التي تستخدمها متاحة اليوم في المنطقة السعودية."),
+      ] },
+      { heading: "ما معنى توطين البيانات", blocks: [
+        p("المنطقة السحابية مجموعة مراكز بيانات في نطاق جغرافي واحد، ونطاق التوافر موقع مستقل داخلها، فلا يوقف عطلٌ في أحدها البقية. وتوطين البيانات يعني تخزينها في دولة تختارها."),
+        p("التوطين ليس هو الامتثال. قد تكون قاعدة بياناتك في الرياض بينما تصل نسخة منها إلى نسخ احتياطي أو أداة بريد أو تحليلات أو فريق دعم خارج المملكة. احصر كل مكان تنتقل إليه البيانات، لا مكان قاعدة البيانات فقط."),
+      ] },
+      { heading: "ماذا تقول الأنظمة", blocks: [
+        p("يضع نظام حماية البيانات الشخصية شروطاً لنقل البيانات الشخصية خارج المملكة. وفي أكتوبر 2026 نشرت سدايا مسودة تعديلات تشمل تخزين البيانات الشخصية داخل المملكة بشكل افتراضي، وانتهت فترة التعليقات في 5 نوفمبر 2026. وحين راجعنا كانت لا تزال مسودة، فالتزم بالأنظمة الحالية وتابع النص النهائي."),
+        p("قد تخضع أعمال الجهات الحكومية والقطاع المالي والصحي والاتصالات لقواعد إضافية من جهاتها التنظيمية. هذا المقال معلومات عامة وليس استشارة قانونية."),
+      ] },
+      { heading: "ماذا تنقل أولاً", blocks: [
+        table(["النظام", "الأولوية", "السبب"],
+          ["قاعدة العملاء وخوادم التطبيق", "عالية", "تحوي بيانات شخصية وتؤثر في السرعة"],
+          ["النسخ الاحتياطي", "عالية", "سهل النقل وكثيراً ما يُنسى"],
+          ["خادم الحسابات أو ERP في المكتب", "متوسطة", "مجدٍ حين يصبح الجهاز قديماً"],
+          ["موقع الشركة", "منخفضة", "تخدمه غالباً شبكة عالمية بكفاءة"],
+          ["البرامج الجاهزة باشتراك شهري", "اسأل المورد", "هو من يحدد مكان الاستضافة"]),
+      ] },
+      { heading: "الانتقال في ست خطوات", blocks: [
+        list("احصر كل نظام وبياناته والمسؤول عنه.", "حدد البيانات الشخصية أو الحساسة.", "تأكد من توفر الخدمات المطلوبة في المنطقة السعودية.", "انقل نظاماً صغيراً قليل الخطورة أولاً وقِس السرعة والتكلفة.", "شغّل القديم والجديد معاً ثم بدّل في يوم هادئ.", "أبقِ طريقة رجوع مجرّبة حتى يكتمل إقفال شهر."),
+      ] },
+      { heading: "تكاليف تفاجئ أصحاب العمل", blocks: [
+        list("تشغيل بيئتين أثناء الانتقال.", "البيانات الخارجة من المزود وتُحسب حسب الحجم.", "خوادم تعمل دون أن يستخدمها أحد.", "تراخيص برامج يتغير سعرها في السحابة.", "وقت الاختبار، وهو غالباً أكبر تكلفة."),
+        p("ضع تنبيهاً للميزانية الشهرية من أول يوم، وراجع الفاتورة أسبوعياً في الشهرين الأولين."),
+      ] },
+      { heading: "الأمن يبقى مسؤوليتك", blocks: [
+        p("المزود يحمي المباني والأجهزة، وأنت من يحدد من يدخل وما هو متاح للعموم. فعّل التحقق بخطوتين، وامنح كل شخص ما يحتاجه فقط، وشفّر النسخ الاحتياطية، وجرّب استعادة نسخة منها."),
+      ] },
+      { heading: "أسئلة قبل التوقيع", blocks: [
+        list("في أي دولة تُخزن البيانات ونسخها الاحتياطية؟", "من يستطيع الوصول إليها ومن أين؟", "كم التكلفة الشهرية بحجم استخدامنا الفعلي؟", "كيف نستخرج بياناتنا إذا غادرنا؟", "من يستجيب حين يحدث عطل ليلاً؟"),
+      ] },
+    ],
+    faqs: [
+      { question: "هل يجب على الشركات السعودية إبقاء البيانات داخل المملكة؟", answer: "يعتمد على نوع البيانات والقطاع. يضع نظام حماية البيانات شروطاً للنقل إلى الخارج، وتضيف بعض الجهات قواعدها، وكانت التعديلات المقترحة مسودة حين راجعنا." },
+      { question: "هل المنطقة السعودية أسرع؟", answer: "غالباً للمستخدمين داخل المملكة لقصر المسافة. قِس ذلك على نظامك قبل الانتقال وبعده." },
+      { question: "هل هي أرخص؟", answer: "ليس بالضرورة. تختلف الأسعار حسب المنطقة والخدمة، فقارن الإعداد نفسه بحاسبة الأسعار لدى المزود." },
+      { question: "هل تستفيد المنشآت الصغيرة؟", answer: "نعم، خصوصاً في النسخ الاحتياطي وبيانات العملاء واستبدال خادم المكتب القديم. ابدأ بنظام واحد." },
+    ],
+    service: { label: "اطلع على خدمة تطوير منصات البيانات", slug: "data-platform-development" },
+    alsoFor: ["custom-software-development", "api-development-integration", "digital-transformation-consulting", "erp-solutions"],
+    sources: [{ label: "مايكروسوفت: موعد توفر منطقة السعودية، أغسطس 2026", href: links.msRegion }, { label: "AWS: إعلان المنطقة السعودية، مارس 2024", href: links.awsRegion }, { label: "CNBC عربية: موعد منطقة AWS", href: links.awsDate }, { label: "Lantern Systems: المناطق السحابية في المملكة", href: links.regionsNow }, { label: "سدايا: نظام حماية البيانات الشخصية", href: links.pdplLaw }, { label: "Clyde & Co: مسودة تعديلات النظام، أكتوبر 2026", href: links.pdplDraft }],
+  },
   {
     slug: "ai-agents-business-saudi-arabia",
     title: "وكلاء الذكاء الاصطناعي للشركات في السعودية: ما الذي تسلّمه لهم أولًا في 2027",

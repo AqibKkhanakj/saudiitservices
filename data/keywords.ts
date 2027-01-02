@@ -45,6 +45,7 @@ const topics: Record<string, [string, string]> = {
   "/blog/ai-for-business-saudi-arabia/": ["AI for business", "الذكاء الاصطناعي للأعمال"],
   "/blog/erp-cost-saudi-arabia/": ["ERP cost", "تكلفة نظام ERP"],
   "/blog/power-bi-saudi-arabia/": ["Power BI dashboards", "لوحات Power BI"],
+  "/blog/cloud-region-saudi-arabia/": ["cloud regions in Saudi Arabia", "المناطق السحابية في السعودية"],
 };
 
 export function pageKeywords(path: string, lang: "en" | "ar", own: string[] = []) {

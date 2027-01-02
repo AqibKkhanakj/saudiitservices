@@ -24,7 +24,7 @@ import { FaqList } from "@/components/sections/FaqList";
 export const metadata = createMetadata({
   title: "IT Company in Riyadh, Saudi Arabia | IT Services",
   description:
-    "IT company serving Riyadh, Jeddah, Dammam, Al Khobar, and all of Saudi Arabia. Websites, mobile apps, custom software, ERP, CRM, Power BI, and IT consulting.",
+    "IT services, IT solutions and digital solutions in Riyadh, Jeddah, Dammam, Al Khobar and all Saudi Arabia: websites, apps, software, ERP, CRM and AI.",
   path: "/",
   keywords: [
     "IT company in Saudi Arabia",

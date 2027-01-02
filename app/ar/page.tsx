@@ -1,3 +1,4 @@
+import { AlsoSearched } from "@/components/ui/AlsoSearched";
 import { TechStack } from "@/components/home/TechStack";
 import { arIndustries } from "@/data/ar-industries";
 import { arHomeFaqs, arServices, arSteps } from "@/data/ar";
@@ -75,6 +76,7 @@ export default function Page() {
       </section>
       <GuideLinks lang="ar" title="أدلة ومقالات" />
       <TechStack lang="ar" />
+      <AlsoSearched path="/" lang="ar" />
       <ArCta />
     </div>
   );
